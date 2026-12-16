@@ -1,0 +1,182 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "desc": "Navigate up",
+    "click": true,
+    "b": [
+     0,
+     0.0575,
+     0.1361,
+     0.1188
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Import/export",
+    "b": [
+     0.1454,
+     0.0721,
+     0.4824,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "text": "Backing up your data allows moving it to another device",
+    "b": [
+     0.0389,
+     0.1321,
+     0.9611,
+     0.1813
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "dividerExport",
+    "b": [
+     0.0778,
+     0.1988,
+     0.9222,
+     0.2
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "exportOptionTitle",
+    "text": "Export",
+    "b": [
+     0.0389,
+     0.2175,
+     0.9611,
+     0.25
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "exportOptionExplanation",
+    "text": "The data will be written to a location of your choice",
+    "b": [
+     0.0389,
+     0.2546,
+     0.9611,
+     0.3038
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "exportButton",
+    "text": "Export",
+    "click": true,
+    "b": [
+     0.0389,
+     0.3125,
+     0.9611,
+     0.365
+    ]
+   },
+   {
+    "type": "View",
+    "id": "dividerImportFilesystem",
+    "b": [
+     0.0778,
+     0.3825,
+     0.9222,
+     0.3838
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "importOptionFilesystemTitle",
+    "text": "Import from filesystem",
+    "b": [
+     0.0389,
+     0.4013,
+     0.9611,
+     0.4338
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "importOptionFilesystemExplanation",
+    "text": "Choose a specific file from the filesystem",
+    "b": [
+     0.0389,
+     0.4383,
+     0.9611,
+     0.4646
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "importOptionFilesystemButton",
+    "text": "From filesystem",
+    "click": true,
+    "b": [
+     0.0389,
+     0.4733,
+     0.9611,
+     0.5258
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

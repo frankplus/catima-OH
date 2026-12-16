@@ -1,0 +1,82 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d elektita"
+        },
+        {
+          "quantity": "other",
+          "value": "%d elektitaj"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Forigi %d karton"
+        },
+        {
+          "quantity": "other",
+          "value": "Forigi %d kartojn"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Forigi ĉi tiun %d karton daŭre?"
+        },
+        {
+          "quantity": "other",
+          "value": "Forigi ĉi tiujn %d kartojn daŭre?"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punkto"
+        },
+        {
+          "quantity": "other",
+          "value": "%s punktoj"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d karto"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartoj"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d karto (%2$d archived)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kartoj (%2$d archived)"
+        }
+      ]
+    }
+  ]
+}

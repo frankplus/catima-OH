@@ -1,0 +1,106 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Odstrániť %d kartu"
+        },
+        {
+          "quantity": "few",
+          "value": "Odstrániť %d karty"
+        },
+        {
+          "quantity": "other",
+          "value": "Odstrániť %d kariet"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d vybraná karta"
+        },
+        {
+          "quantity": "few",
+          "value": "%d vybrané karty"
+        },
+        {
+          "quantity": "other",
+          "value": "%d vybraných kariet"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d karta"
+        },
+        {
+          "quantity": "few",
+          "value": "%d karty"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kariet"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Naozaj chcete natrvalo odstrániť %d vybranú kartu?"
+        },
+        {
+          "quantity": "few",
+          "value": "Naozaj chcete natrvalo odstrániť %d vybrané karty?"
+        },
+        {
+          "quantity": "other",
+          "value": "Naozaj chcete natrvalo odstrániť %d vybraných kariet?"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s bod"
+        },
+        {
+          "quantity": "few",
+          "value": "%s body"
+        },
+        {
+          "quantity": "other",
+          "value": "%s bodov"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d karta (%2$d archivovaná)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d karty (%2$d archivované)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kariet (%2$d archivovaných)"
+        }
+      ]
+    }
+  ]
+}

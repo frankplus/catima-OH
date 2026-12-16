@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d карта"
+        },
+        {
+          "quantity": "other",
+          "value": "%d карти"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d избрана"
+        },
+        {
+          "quantity": "other",
+          "value": "%d избрани"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Изтриване на %d карта"
+        },
+        {
+          "quantity": "other",
+          "value": "Изтриване на %d карти"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Желаете ли %d карта да бъде премахната?"
+        },
+        {
+          "quantity": "other",
+          "value": "Желаете ли тези %d карти да бъдат премахнати?"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s точка"
+        },
+        {
+          "quantity": "other",
+          "value": "%s точки"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d карта (%2$d архивирана)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d карти (%2$d архивирани)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d отказано устройство"
+        },
+        {
+          "quantity": "other",
+          "value": "%d отказани устройства"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d доверено устройство"
+        },
+        {
+          "quantity": "other",
+          "value": "%d доверени устройства"
+        }
+      ]
+    }
+  ]
+}

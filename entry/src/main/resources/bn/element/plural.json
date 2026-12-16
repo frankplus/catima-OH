@@ -1,0 +1,30 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "এই %d কার্ডটি স্থায়ীভাবে মুছবেন?"
+        },
+        {
+          "quantity": "other",
+          "value": "এই %d কার্ডগুলিকে স্থায়ীভাবে মুছবেন?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d কার্ড মুছুন"
+        },
+        {
+          "quantity": "other",
+          "value": "%d কার্ডগুলো মুছুন"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "plural": [
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s točka"
+        },
+        {
+          "quantity": "two",
+          "value": "%s točki"
+        },
+        {
+          "quantity": "few",
+          "value": "%s točke"
+        },
+        {
+          "quantity": "other",
+          "value": "%s točk"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d izbrana"
+        },
+        {
+          "quantity": "two",
+          "value": "%d izbrani"
+        },
+        {
+          "quantity": "few",
+          "value": "%d izbrane"
+        },
+        {
+          "quantity": "other",
+          "value": "%d izbranih"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Izbriši %d kartico"
+        },
+        {
+          "quantity": "two",
+          "value": "Izbriši %d kartici"
+        },
+        {
+          "quantity": "few",
+          "value": "Izbriši %d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "Izbriši %d kartic"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Izbriši to %d kartico dokončno?"
+        },
+        {
+          "quantity": "two",
+          "value": "Izbriši ti dve %d kartici dokončno?"
+        },
+        {
+          "quantity": "few",
+          "value": "Izbriši te %d kartice dokončno?"
+        },
+        {
+          "quantity": "other",
+          "value": "Izbriši teh %d kartic dokončno?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kartica"
+        },
+        {
+          "quantity": "two",
+          "value": "%d kartici"
+        },
+        {
+          "quantity": "few",
+          "value": "%d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartic"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kartica (%2$d arhivirana)"
+        },
+        {
+          "quantity": "two",
+          "value": "%1$d kartici (%2$d arhivirani)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d kartice (%2$d arhivirane)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kartic (%2$d arhiviranih)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d dovoljena naprava"
+        },
+        {
+          "quantity": "two",
+          "value": "%d dovoljeni napravi"
+        },
+        {
+          "quantity": "few",
+          "value": "%d dovoljene naprave"
+        },
+        {
+          "quantity": "other",
+          "value": "%d dovoljenih naprav"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d blokirana naprava"
+        },
+        {
+          "quantity": "two",
+          "value": "%d blokirani napravi"
+        },
+        {
+          "quantity": "few",
+          "value": "%d blokirane naprave"
+        },
+        {
+          "quantity": "other",
+          "value": "%d blokiranih naprav"
+        }
+      ]
+    }
+  ]
+}

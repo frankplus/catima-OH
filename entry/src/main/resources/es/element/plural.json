@@ -1,0 +1,140 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d tarjeta"
+        },
+        {
+          "quantity": "many",
+          "value": "%d tarjetas"
+        },
+        {
+          "quantity": "other",
+          "value": "%d tarjetas"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d seleccionada"
+        },
+        {
+          "quantity": "many",
+          "value": "%d seleccionadas"
+        },
+        {
+          "quantity": "other",
+          "value": "%d seleccionadas"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "¿Borrar esta tarjeta %d permanentemente?"
+        },
+        {
+          "quantity": "many",
+          "value": "¿Borrar estas tarjetas %d permanentemente?"
+        },
+        {
+          "quantity": "other",
+          "value": "¿Borrar estas tarjetas %d permanentemente?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Borrar %d tarjeta"
+        },
+        {
+          "quantity": "many",
+          "value": "Borrar %d tarjetas"
+        },
+        {
+          "quantity": "other",
+          "value": "Borrar %d tarjetas"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punto"
+        },
+        {
+          "quantity": "many",
+          "value": "%s puntos"
+        },
+        {
+          "quantity": "other",
+          "value": "%s puntos"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d tarjeta (archivada)%2$d"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d tarjetas (archivadas)%2$d"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d tarjetas (archivadas)%2$d"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d dispositivo permitido"
+        },
+        {
+          "quantity": "many",
+          "value": "%d dispositivos permitidos"
+        },
+        {
+          "quantity": "other",
+          "value": "%d dispositivos permitidos"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d dispositivo bloqueado"
+        },
+        {
+          "quantity": "many",
+          "value": "%d dispositivos bloqueados"
+        },
+        {
+          "quantity": "other",
+          "value": "%d dispositivos bloqueados"
+        }
+      ]
+    }
+  ]
+}

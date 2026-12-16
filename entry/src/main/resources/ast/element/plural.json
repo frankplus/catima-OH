@@ -1,0 +1,17 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d na seleición"
+        },
+        {
+          "quantity": "other",
+          "value": "%d na seleición"
+        }
+      ]
+    }
+  ]
+}

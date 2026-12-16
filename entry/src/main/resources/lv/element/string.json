@@ -1,0 +1,1260 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "Meklēt"
+    },
+    {
+      "name": "action_add",
+      "value": "Pievienot"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Klikšķināt pogu \"+\", lai pievienotu karti, vai ievietot no ⋮izvēlnes"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Nekas netika atrasts. Jāmēģina mainīt savu vaicājumu."
+    },
+    {
+      "name": "storeName",
+      "value": "Nosaukums"
+    },
+    {
+      "name": "note",
+      "value": "Piezīme"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Svītrkoda veids"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Nav svītrkoda"
+    },
+    {
+      "name": "star",
+      "value": "Pievienot izlasei"
+    },
+    {
+      "name": "unstar",
+      "value": "Noņemt no izlases"
+    },
+    {
+      "name": "cancel",
+      "value": "Atcelt"
+    },
+    {
+      "name": "save",
+      "value": "Saglabāt"
+    },
+    {
+      "name": "edit",
+      "value": "Labot"
+    },
+    {
+      "name": "delete",
+      "value": "Dzēst"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Pārvietot svītrkodu uz ekrāna augšdaļu"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Nevarēja nolasīt attēlu"
+    },
+    {
+      "name": "balance",
+      "value": "Atlikums"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Svītrkods netika atrasts"
+    },
+    {
+      "name": "currency",
+      "value": "Valūta"
+    },
+    {
+      "name": "points",
+      "value": "Punkti"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Ievietot datus no"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Nosūtīt…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Labot karti"
+    },
+    {
+      "name": "share",
+      "value": "Kopīgot"
+    },
+    {
+      "name": "confirm",
+      "value": "Apstiprināt"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Dzēst karti"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Neatgriezeniski dzēst šo karti?"
+    },
+    {
+      "name": "ok",
+      "value": "Labi"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Pievienot karti"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Nolasīt svītrkodu"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kartes saīsne"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Vispirms jāpievieno karte"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Nevarēja atrast karti"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Nevarēja apstrādāt ievietošanas URI"
+    },
+    {
+      "name": "importExport",
+      "value": "Ievietot/izgūt"
+    },
+    {
+      "name": "exportName",
+      "value": "Izgūt"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Datu rezerves kopijas izveidošana ļauj tos pārnest uz citu ierīci"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Ievietots"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Ievietošana neizdevās"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nevarēja veikt ievietošanu"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Izgūts"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Izguve neizdevās"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Nevarēja veikt izguvi"
+    },
+    {
+      "name": "importing",
+      "value": "Ievieto…"
+    },
+    {
+      "name": "exporting",
+      "value": "Izgūst…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Dati tiks saglabāti izvēlētajā atrašanās vietā"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Ievietot no datņu sistēmas"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Izvēlēties noteiktu datni datņu sistēmā"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "No datņu sistēmas"
+    },
+    {
+      "name": "about",
+      "value": "Par"
+    },
+    {
+      "name": "app_license",
+      "value": "Copyleft brīva un atvērta programmatūra, licencēta GPLv3+"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Atlasīt svītrkodu"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Sīktēls"
+    },
+    {
+      "name": "starImage",
+      "value": "Izlases zvaigzne"
+    },
+    {
+      "name": "settings",
+      "value": "Iestatījumi"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Izskats"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistēmas"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Gaiša"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tumša"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Izgaismot ekrānu"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Turēt ekrānu ieslēgtu"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Attēlot virs ekrānslēga"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Es vēlos ar Tevi kopīgot karti"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Dati ievietoti"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Dati izgūti"
+    },
+    {
+      "name": "noGroups",
+      "value": "Klikšķināt pogu \"+\", lai pievienotu kopas karšu apkopošanai"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Šī kopa ir tukša"
+    },
+    {
+      "name": "all",
+      "value": "Visas"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Izdzēst kopu?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Neizdevās atvērt datņu pārvaldnieku"
+    },
+    {
+      "name": "moveUp",
+      "value": "Pārvietot uz augšu"
+    },
+    {
+      "name": "moveDown",
+      "value": "Pārvietot uz leju"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Iziet"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Iziet nesaglabājot?"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Atlasīt attēlu no galerijas"
+    },
+    {
+      "name": "card",
+      "value": "Karte"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Derīguma beigu datums"
+    },
+    {
+      "name": "never",
+      "value": "Nekad"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Izvēlēties beigu datumu"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Neizdevās iegūt attēla datni"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Derīgums"
+    },
+    {
+      "name": "reverse",
+      "value": "...apgrieztā secībā"
+    },
+    {
+      "name": "credits",
+      "value": "Pateicības"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Atlasīt karti"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Pavairot"
+    },
+    {
+      "name": "archive",
+      "value": "Arhivēt"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblate"
+    },
+    {
+      "name": "starred",
+      "value": "Izlase"
+    },
+    {
+      "name": "cardId",
+      "value": "Kartes numurs"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Par %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Derīgums beidzās: %s"
+    },
+    {
+      "name": "selectColor",
+      "value": "Atlasīt krāsu"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nosaukums"
+    },
+    {
+      "name": "on_google_play",
+      "value": "pakalpojumā Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Ziņot par kļūdu"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Jāatlasa sava izguves datne no Catima, lai ievietotu. \nTo var izveidot citā ierīcē esošas Catima lietotnes sadaļā \"Ievietot/izgūt\" spiežot \"Izgūt\"."
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Jāatlasa sava izguves datne no Loyalty Card Keychain, lai ievietotu. \nTo var izveidot Loyalty Card Keychain sadaļā \"Import/Export\" spiežot \"Export\"."
+    },
+    {
+      "name": "removeImage",
+      "value": "Noņemt attēlu"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Ievadīt paroli"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHub"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Valoda"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Nevarēja izveidot kopīgojamu URL"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Izslēgt zibspuldzi"
+    },
+    {
+      "name": "app_contributors",
+      "value": "To padarīja iespējamu: %s"
+    },
+    {
+      "name": "version_history",
+      "value": "Versiju vēsture"
+    },
+    {
+      "name": "sort_by",
+      "value": "Kārtot pēc"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Palīdzi tulkot šo lietotni"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "un datu lietojums"
+    },
+    {
+      "name": "license",
+      "value": "Licence"
+    },
+    {
+      "name": "source_repository",
+      "value": "Pirmkoda glabātava"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Novērtēt šo lietotni"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Izveido kādas kartes, tad šeit pievieno tās kopai"
+    },
+    {
+      "name": "options",
+      "value": "Iespējas"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Jūs izmainījāt numuru. Vai vēlaties arī atjaunināt svītrkodu ar tādu pašu vērtību?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Atjaunināt svītrkoda vērtību?"
+    },
+    {
+      "name": "yes",
+      "value": "Jā"
+    },
+    {
+      "name": "no",
+      "value": "Nē"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistēmas"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Ja vēlies lūgt atbalstu, jāiekļauj sekojošā informācija:"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s svītrkoda attēls"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privātuma politika"
+    },
+    {
+      "name": "accept",
+      "value": "Pieņemt"
+    },
+    {
+      "name": "editGroup",
+      "value": "Kopas labošana: %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Autortiesības © 2019–%d Sylvia van Os un līdzdalībnieki"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Balstīta uz Loyalty Card Keychain\n\nautortiesības © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versija: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Trešo pušu bibliotēkas: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Trešo pušu avoti: %s"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Ievadīt kopas nosaukumu"
+    },
+    {
+      "name": "groups",
+      "value": "Kopas"
+    },
+    {
+      "name": "group_edit",
+      "value": "Labot kopu"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Kopas nosaukums jau tiek izmantots"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Kopas nosaukums nedrīkst būt tukšs"
+    },
+    {
+      "name": "group_updated",
+      "value": "Kopa atjaunināta"
+    },
+    {
+      "name": "addManually",
+      "value": "Pašrocīgi ievadīt svītrkodu"
+    },
+    {
+      "name": "groupsList",
+      "value": "Kopas: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Derīgums beigsies: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Atlikums: %s"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Labot svītrkodu"
+    },
+    {
+      "name": "importCatima",
+      "value": "Ievietot no Catima"
+    },
+    {
+      "name": "importFidme",
+      "value": "Ievietot no FidMe"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Jāatlasa sava izguves datne no FidMe, lai ievietotu, un pēc tam pašrocīgi jāatlasa svītrkodu veidi. \nTo var izveidot savā FidMe profila sadaļā \"Data Protection\" spiežot \"Extract my data\"."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Ievietot no Loyalty Card Keychain"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Ievietot no Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Jāatlasa sava izguves datne no Voucher Vault, lai ievietotu. \nTo var izveidot Voucher Vault spiežot \"Export\"."
+    },
+    {
+      "name": "barcodeId",
+      "value": "Svītrkoda vērtība"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Tāpat kā numurs"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Ievadīt svītrkoda vērtību"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Šo svītrkoda veidu pagaidām nav iespējams attēlot. Tas nākotnē varbūt tiks atbalstīts jaunākā lietotnes versijā."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Šī vērtība nav derīga atlasītajam svītrkoda veidam"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Vēlos ar Tevi kopīgot dažas kartes"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Priekšpuses attēls"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Aizmugures attēls"
+    },
+    {
+      "name": "photos",
+      "value": "Fotoattēli"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Iestatīt priekšpuses attēlu"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Iestatīt aizmugures attēlu"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Uzņemt attēlu"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Jāievada parole"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Iestatīt paroli, lai aizsargātu savu izguves datni (pēc izvēles)"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Ieslēgt zibspuldzi"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Tīri melns fons tumšajam izskatam"
+    },
+    {
+      "name": "setIcon",
+      "value": "Iestatīt sīktēlu"
+    },
+    {
+      "name": "sort",
+      "value": "Kārtot"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Rādīt informāciju"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Visnesenāk izmantotās"
+    },
+    {
+      "name": "unarchive",
+      "value": "Atarhivēt"
+    },
+    {
+      "name": "archived",
+      "value": "Karte arhivēta"
+    },
+    {
+      "name": "unarchived",
+      "value": "Karte atarhivēta"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Nevarēja atrast atbalstītu attēlu atlasītāju"
+    },
+    {
+      "name": "previousCard",
+      "value": "Iepriekšējā"
+    },
+    {
+      "name": "nextCard",
+      "value": "Nākamā"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Vispirms nepieciešams uzstādīt pārlūku"
+    },
+    {
+      "name": "welcome",
+      "value": "Laipni lūdzam Catima"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Šai darbībai ir nepieciešama atļauja piekļūt kamerai…"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Lai nolasītu svītrkodus, Catima būs nepieciešama piekļuve kamerai. Piesist šeit, lai mainītu savus atļauju iestatījumus."
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Nevarēja piekļūt kamerai"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Atjaunināt atlikumu"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Cik daudz iztērēji vai saņēmi?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Ievadīt summu"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Pašreizējais atlikums: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Jaunais atlikums: %s"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Atļauja lasīt noliktavu ir nepieciešama šai darbībai…"
+    },
+    {
+      "name": "importCards",
+      "value": "Ievietot kartes"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Samazina akumulatora lietojumu OLED ekrāniem"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Ilgi piespiest, lai labotu sīktēlu"
+    },
+    {
+      "name": "anyDate",
+      "value": "Jebkurš datums"
+    },
+    {
+      "name": "height",
+      "value": "Augstums"
+    },
+    {
+      "name": "donate",
+      "value": "Ziedot"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Lauks nedrīkst būt tukšs"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kartes identifikators nedrīkst būt tukšs"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Pievienot karti citā veidā"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Dažām kartēm svītrkoda vērtība atšķiras no numura, kas ir rakstīts uz tās. Šī iemesla dēļ pašrocīgi ievadīts svītrkods ne vienmēr var darboties. Ir ieteicams nolasīt svītrkodu ar kameru. Vai joprojām turpināt?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Šķiet, ka ierīcei nav kameras. Ja tā tomēr ir, jāmēģina pārsāknēt ierīci. Pretējā gadījumā jāizmanto zemāk esošā poga \"Vairāk iespēju\", lai pievienot svītrkodu citā veidā."
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Vienādot ar Gadgetbridge"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Atļauj Gadgetbridge lietotnei vienādot kartes ar atbalstītajiem pulksteņiem"
+    },
+    {
+      "name": "show_note",
+      "value": "Rādīt piezīmi"
+    },
+    {
+      "name": "show_balance",
+      "value": "Rādīt atlikumu"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privātums"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Rādīt arhivētās kartes"
+    },
+    {
+      "name": "view_online",
+      "value": "Skatīt tiešsaistē"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Attēlošanas iespējas"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Derīga no: %s"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Pārslēgties uz aizmugures attēlu"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Pārslēgties uz svītrkodu"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Nolasīšana ir ieteicama"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Nepieciešams, lai darbotos atsevišķi nolasītāji"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Ievietošana atcelta"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Lasīt Catima kartes"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "lasīt Catima kartes un to informāciju, tajā skaitā piezīmes un attēlus"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Izmantot skaļuma pogas, lai mainītu, kura karte tiek attēlota"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Izvēlēties \"Derīga no\" datumu"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Karšu pārskats"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automātiski"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Autortiesības © Sylvia van Os un līdzdalībnieki"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kartes skats"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Vispārīgi"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Nevarēja nolasīt datni"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Nevarēja atrast atbalstītu datņu pārvaldnieku"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Kuru no atrastajiem svītrkodiem izmantot?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "%d. lapa"
+    },
+    {
+      "name": "spend",
+      "value": "Tērēt"
+    },
+    {
+      "name": "receive",
+      "value": "Saņemt"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Nederīga summa"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Derīga no"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Iestatīt svītrkoda augstumu"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Pārslēgties uz priekšpuses attēlu"
+    },
+    {
+      "name": "show_validity",
+      "value": "Rādīt derīgumu"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Paplašina ekrāna noildzi kartes apskatīšanas laikā"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Kartes apskatīšanas laikā apiet ekrānslēgu"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Izmantot priekšpuses attēlu"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Izmantot aizmugures attēlu"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Pārslēgt kartes ar skaļuma pogām"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Nederīgs atlikums"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Rādīt vārdu zem sīktēla"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Vairāk iespēju"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Pievienot karti bez svītrkoda"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Ievadīt uz kartes esošu identifikatoru vai tekstu"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Jāievada uz kartes esošs identifikators vai teksts un jāspiež uz svītrkoda, kas izskatās kā tas, kas ir uz kartes."
+    },
+    {
+      "name": "continue_",
+      "value": "Turpināt"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Atlasīt PDF datni"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Izguve atcelta"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Kolonnas stateniskā novietojumā"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Kolonnas līmeniskā novietojumā"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Šī datne netiek atbalstīta"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Atlasīt Passbook datni (.pkpass/.pkpasses)"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Atgadījās kļūda"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Derīga no"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Iestatīt svītrkoda platumu"
+    },
+    {
+      "name": "width",
+      "value": "Platums"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Karšu saraksts"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Pēc klienta karšu pievienošanas Catima tās parādīsies šeit. Ja Tev ir kartes, jāpārliecinās, ka tās visas nav arhivētas."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Karte %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Karte %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Lūgums nepagriezt ierīci, jo tas atcels darbību"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Mēs atvainojamies, bet %s avarēja. Lūgums palīdzēt mums novērst šo nepilnību, nosūtot mums ziņojumu par kļūdu."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Ja iespējams, lūgums pievienot vairāk informācijas, par to, ko darīji:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s avārijas ziņojums"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Vaicāt, lai nosūtītu ziņojumus par avārijām"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Kad iespējots, tiks vaicāts ziņot par avāriju, kad tā notiek. Ziņojumi par avārijām nekad netiks automātiski nosūtīti."
+    },
+    {
+      "name": "copy_value",
+      "value": "Ievietot vērtību starpliktuvē"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Ievietots starpliktuvē"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Nav atrasta vērtība"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Svītrkoda šifrēšana"
+    },
+    {
+      "name": "back",
+      "value": "Atpakaļ"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Neizdevās apturēt NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Apturēt NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Aptur NFC, lai novērstu NFC maksājumu izsaukšanu kartes apskatīšanas laikā"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC ir apturēts"
+    },
+    {
+      "name": "change_settings",
+      "value": "Mainīt iestatījumus"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Atvērt attēlu galerijā"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Visnesenāk pievienotās"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Pietuvināt priekšpuses attēlu"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Pietuvināt aizmugures attēlu"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Rādīt kartes Id"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Vienādot ar Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Ļauj Wear OS palīglietotnei lasīt kartes ar Bluetooth starpniecību"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima ir nepieciešamas iepriekš noraidītās atļaujas, lai vienādotu ar Wear OS viedpulksteni"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Atļautās Wear OS ierīces"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Būtiska Wear OS vienādošanas kļūda"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Neizdevās palaist Wear OS vienādošanas pakalpojumu"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Viedpulksteņu atbalsts"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS vienādošana darbojas"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS palīgs"
+    },
+    {
+      "name": "open_settings",
+      "value": "Atvērt iestatījumus"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Šī ierīce iepriekš bija pilnvarota, bet tagad norāda citu identitātes pilnvaru. Tas notiek, kad Wear OS lietotne ir uzstādīta no jauna vai ir notīrīti tās dati. Tas var norādīt arī uz Bluetooth MAC atdarināšanas mēģinājumu.\n\nPieņemt tikai tad, ja šajā pulkstenī Catima Wear OS lietotne tika uzstādīta no jauna."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Jauns pilnvarošanas pieprasījums no %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s tika liegts."
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s tagad ir atļauta vienādošana."
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Liegt"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Atļaut"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Atļaut %1$s piekļūt kartēm?"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS ierīce vēlas vienādot"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS ierīces pārošana"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Piesist ierīces nosaukumam, lai to noņemtu."
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Noņemt"
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Noņemt %1$s no liegumu saraksta? Tā atkal varēs pieprasīt piekļuvi."
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Noņemt %1$s no Catima? Tā vairs nevarēs vienādot kartes."
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Noņemt ierīci?"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Nav liegtu ierīču"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Liegto Wear OS ierīču pārvaldīšana"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Liegtās Wear OS ierīces"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Nav atļautu ierīču"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Ierīču, kurām ir atļauts vienādot ar Bluetooth starpniecību, pārvaldīšana"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android liedza Wear OS pakalpojuma palaišanu"
+    }
+  ]
+}

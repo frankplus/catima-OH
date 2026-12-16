@@ -1,0 +1,96 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "Hanap"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "action_add",
+      "value": "Magdagdag"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "I-click ang + button para magdagdag ng card, o mag-import mula sa ⋮ menu."
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Gumawa ng ilang card, at pagkatapos ay i-assign ang mga ito sa grupo dito."
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Walang nahanap na resulta. Subukang baguhin ang iyong hinanap."
+    },
+    {
+      "name": "storeName",
+      "value": "Pangalan"
+    },
+    {
+      "name": "note",
+      "value": "Tala"
+    },
+    {
+      "name": "cardId",
+      "value": "ID ng Card"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Uri ng Barcode"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Walang barcode"
+    },
+    {
+      "name": "star",
+      "value": "Sa card viewing, ang text ay naka-display lamang tuwing naka-long press ang star icon"
+    },
+    {
+      "name": "cancel",
+      "value": "I-kansela"
+    },
+    {
+      "name": "save",
+      "value": "I-save"
+    },
+    {
+      "name": "edit",
+      "value": "I-edit"
+    },
+    {
+      "name": "delete",
+      "value": "I-delete"
+    },
+    {
+      "name": "confirm",
+      "value": "I-confirm"
+    },
+    {
+      "name": "share",
+      "value": "I-share"
+    },
+    {
+      "name": "sendLabel",
+      "value": "I-send…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "I-edit ang card"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Mag-add ng card muna"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Hindi mahanap ang card"
+    },
+    {
+      "name": "exportName",
+      "value": "I-export"
+    }
+  ]
+}

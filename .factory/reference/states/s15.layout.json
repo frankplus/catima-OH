@@ -1,0 +1,125 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ViewPager",
+    "id": "fre_pager",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "fre_logo",
+    "b": [
+     0,
+     0.2675,
+     1,
+     0.3879
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Welcome to Chrome",
+    "b": [
+     0,
+     0.4142,
+     1,
+     0.4446
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "signin_fre_continue_button",
+    "text": "Add account to device",
+    "click": true,
+    "b": [
+     0.0583,
+     0.7933,
+     0.9417,
+     0.8458
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "signin_fre_dismiss_button",
+    "text": "Use without an account",
+    "click": true,
+    "b": [
+     0.0583,
+     0.8458,
+     0.9417,
+     0.8983
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "fre_footer_viewgroup",
+    "b": [
+     0,
+     0.8983,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "signin_fre_footer",
+    "text": "By continuing, you agree to the Terms of Service. To help improve the app, Chrome sends usage and crash data to Google. Manage",
+    "b": [
+     0.0583,
+     0.9117,
+     0.9417,
+     0.9475
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "statusBarBackground",
+    "b": [
+     0,
+     0,
+     1,
+     0.0533
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "카드 %d 장 제거"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 카드"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 선택됨"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%s 포인트"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%1$d 카드 (%2$d 보관됨)"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "이 카드 %d 장을 영구적으로 삭제하시겠습니까?"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "기기 %d개 허용함"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "기기 %d개 차단함"
+        }
+      ]
+    }
+  ]
+}

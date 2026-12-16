@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kart"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kart"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Bu %d kart kalıcı olarak silinsin mi?"
+        },
+        {
+          "quantity": "other",
+          "value": "Bu %d kart kalıcı olarak silinsin mi?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kartı sil"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartı sil"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d seçildi"
+        },
+        {
+          "quantity": "other",
+          "value": "%d seçildi"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s puan"
+        },
+        {
+          "quantity": "other",
+          "value": "%s puan"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kart (%2$d tane arşivlendi)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kart (%2$d tane arşivlendi)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d aygıta izin verildi"
+        },
+        {
+          "quantity": "other",
+          "value": "%d aygıta izin verildi"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d aygıt engellendi"
+        },
+        {
+          "quantity": "other",
+          "value": "%d aygıt engellendi"
+        }
+      ]
+    }
+  ]
+}

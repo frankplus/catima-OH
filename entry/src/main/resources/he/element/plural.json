@@ -1,0 +1,21 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d נבחר"
+        },
+        {
+          "quantity": "two",
+          "value": "%d נבחרו"
+        },
+        {
+          "quantity": "other",
+          "value": "%d נבחרו"
+        }
+      ]
+    }
+  ]
+}

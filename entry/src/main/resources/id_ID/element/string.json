@@ -1,0 +1,1256 @@
+{
+  "string": [
+    {
+      "name": "storeName",
+      "value": "Nama"
+    },
+    {
+      "name": "note",
+      "value": "Keterangan"
+    },
+    {
+      "name": "delete",
+      "value": "Hapus"
+    },
+    {
+      "name": "edit",
+      "value": "Ubah"
+    },
+    {
+      "name": "save",
+      "value": "Simpan"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Hapus kartu"
+    },
+    {
+      "name": "cardId",
+      "value": "ID Kartu"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Jenis barcode"
+    },
+    {
+      "name": "star",
+      "value": "Tambahkan ke favorit"
+    },
+    {
+      "name": "unstar",
+      "value": "Hapus dari favorit"
+    },
+    {
+      "name": "action_add",
+      "value": "Tambah"
+    },
+    {
+      "name": "action_search",
+      "value": "Cari"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nama"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sortir dengan"
+    },
+    {
+      "name": "sort",
+      "value": "Urut"
+    },
+    {
+      "name": "credits",
+      "value": "Kredit"
+    },
+    {
+      "name": "license",
+      "value": "Lisensi"
+    },
+    {
+      "name": "settings",
+      "value": "Pengaturan"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistem"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Pilih barcode"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Hapus kartu ini secara permanen?"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "share",
+      "value": "Bagikan"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Ubah Kartu"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Tambah Kartu"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Pindai Barcode"
+    },
+    {
+      "name": "cancel",
+      "value": "Batalkan"
+    },
+    {
+      "name": "importExport",
+      "value": "Impor/ekspor"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "all",
+      "value": "Semua"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Keluar"
+    },
+    {
+      "name": "card",
+      "value": "Kartu"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Pilih masa berlaku"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Barcode tidak ditemukan"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Tidak dapat membaca gambar"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "currency",
+      "value": "Mata uang"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Impor data dari"
+    },
+    {
+      "name": "accept",
+      "value": "Terima"
+    },
+    {
+      "name": "importCatima",
+      "value": "Impor dari Catima"
+    },
+    {
+      "name": "importFidme",
+      "value": "Impor dari FidMe"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Nilai barcode"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Sama dengan ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Tentukan nilai barcode"
+    },
+    {
+      "name": "photos",
+      "value": "Foto"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Atur gambar bagian depan"
+    },
+    {
+      "name": "report_error",
+      "value": "Laporkan kesalahan"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Beri nilai pada aplikasi ini"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Masa berlaku"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Yang paling baru digunakan"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistem"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Bahasa"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Hidupkan lampu flash"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Matikan lampu flash"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Masukan kata sandi"
+    },
+    {
+      "name": "yes",
+      "value": "Ya"
+    },
+    {
+      "name": "no",
+      "value": "Tidak"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Ambil foto"
+    },
+    {
+      "name": "removeImage",
+      "value": "Hapus gambar"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Atur gambar bagian belakang"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Saya ingin berbagi kartu dengan Anda"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Tap tanda tombol plus ( + ) untuk menambahkan kartu, atau mengimpor nya melalui menu ( ⋮ )"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Tidak menemukan apapun. Cobalah untuk mengubah pencarian anda."
+    },
+    {
+      "name": "noBarcode",
+      "value": "Bukan barcode"
+    },
+    {
+      "name": "confirm",
+      "value": "Konfirmasi"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Kirim…"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Tambah kartu terlebih dahulu"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Tidak dapat menemukan kartu"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Tidak dapat memparsing impor URI"
+    },
+    {
+      "name": "exportName",
+      "value": "Ekspor"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Sudah diimpor"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Impor gagal"
+    },
+    {
+      "name": "importFailed",
+      "value": "Tidak dapat mengimpor"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Sudah diekspor"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Ekspor gagal"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Tidak dapat mengekspor"
+    },
+    {
+      "name": "importing",
+      "value": "Sedang mengimpor…"
+    },
+    {
+      "name": "exporting",
+      "value": "Sedang mengekspor…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Data akan ditulis ke lokasi yang Anda pilih"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Impor dari pengelola file bawaan"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Pilih berkas tertentu dari sistem berkas"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Dari pengelola file bawaan"
+    },
+    {
+      "name": "about",
+      "value": "Tentang"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Hak Cipta © 2019–%d Sylvia van Os dan para kontributor"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Berdasarkan Loyalty Card Keychain \n\nhak cipta © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_license",
+      "value": "Perangkat lunak bebas copyleft, berlisensi GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Tentang %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versi: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Perpustakaan pihak ketiga: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Sumber daya pihak ketiga: %s"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Gambar tampilan"
+    },
+    {
+      "name": "starImage",
+      "value": "Favorit"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Terang"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Gelap"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Cerahkan layar"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Biarkan layar menyala"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Cegah kunci layar"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Saya ingin berbagi kartu dengan anda"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Data terimpor"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Data terekspor"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Masukan nama grup"
+    },
+    {
+      "name": "groups",
+      "value": "Grup"
+    },
+    {
+      "name": "noGroups",
+      "value": "Klik tombol + untuk menambahkan grup untuk pengelompokan"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Grup ini kosong"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Hapus grup?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Gagal membuka pengelola berkas"
+    },
+    {
+      "name": "moveUp",
+      "value": "Pindah ke atas"
+    },
+    {
+      "name": "moveDown",
+      "value": "Pindah ke bawah"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Keluar tanpa menyimpan?"
+    },
+    {
+      "name": "addManually",
+      "value": "Masukkan barcode secara manual"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Pilih sebuah gambar dari galeri"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grup: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Masa ber: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Kadaluwarsa: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Ubah barcode"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Tanggal masa berlaku"
+    },
+    {
+      "name": "never",
+      "value": "Tidak pernah"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Pindah barcode ke bagian paling depan"
+    },
+    {
+      "name": "points",
+      "value": "Poin"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Gantungan kunci kartu kesetiaan"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Kebijakan Privasi"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Pilih ekspor Anda dari Catima untuk diimpor.\nBuatlah dari menu Impor/Ekspor aplikasi Catima lainnya dengan menekan Ekspor."
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Pilih ekspor Anda dari FidMe untuk diimpor, lalu pilih jenis barcode secara manual setelahnya.\nBuatlah dari profil FidMe Anda dengan memilih Data Protection, lalu tekan Extract my data."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Impor dari Loyalty Card Keychain"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Pilih ekspor Anda dari Loyalty Card Keychain untuk diimpor.\nBuatlah dari menu Impor/Ekspor di Loyalty Card Keychain dengan menekan Ekspor."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Impor dari Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Pilih ekspor Anda dari Voucher Vault untuk diimpor.\nBuatlah dengan menekan tombol Ekspor di Voucher Vault."
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Jenis barcode ini belum dapat ditampilkan. Ini mungkin didukung di versi aplikasi yang lebih baru."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Nilai tersebut tidak valid untuk jenis barcode yang dipilih"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Gambar depan"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Gambar belakang"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Perbarui barcode?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Anda mengubah ID. Apakah Anda juga ingin memperbarui barcode untuk menggunakan nilai yang sama?"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Masukkan kata sandi"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Tetapkan kata sandi untuk melindungi ekspor anda (opsional)"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Tidak dapat menghasilkan URL yang dapat dibagikan"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Pengembangan dibantu oleh: %s"
+    },
+    {
+      "name": "reverse",
+      "value": "…dalam urutan terbalik"
+    },
+    {
+      "name": "version_history",
+      "value": "Riwayat versi"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Bantu terjemahkan aplikasi ini"
+    },
+    {
+      "name": "source_repository",
+      "value": "Repositori sumber"
+    },
+    {
+      "name": "on_github",
+      "value": "di GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "dan penggunaan data"
+    },
+    {
+      "name": "on_google_play",
+      "value": "di Google Play"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Pintasan Kartu"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Gambar %s barcode"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Membackup data Anda memungkinkan Anda memindahkan data tersebut ke perangkat lain"
+    },
+    {
+      "name": "editGroup",
+      "value": "Kelompok pengeditan: %s"
+    },
+    {
+      "name": "selectColor",
+      "value": "Pilih warna"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Buat beberapa kartu, kemudian masukkan mereka ke grup di sini"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Nama grup telah dipakai"
+    },
+    {
+      "name": "setIcon",
+      "value": "Atur thumbnail"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Latar belakang gelap gulita untuk tema gelap"
+    },
+    {
+      "name": "group_edit",
+      "value": "Sunting Grup"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Nama grup tidak boleh kosong"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grup diperbarui"
+    },
+    {
+      "name": "translate_platform",
+      "value": "di Weblate"
+    },
+    {
+      "name": "welcome",
+      "value": "Selamat datang di Catima"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Install browser web terlebih dahulu"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Tidak dapat menemukan pemilih gambar yang didukung"
+    },
+    {
+      "name": "previousCard",
+      "value": "Sebelumnya"
+    },
+    {
+      "name": "nextCard",
+      "value": "Berikutnya"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Tampilkan informasi"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Pilih kartu"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Jika anda ingin meminta bantuan, sertakan informasi berikut:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplikat"
+    },
+    {
+      "name": "archive",
+      "value": "Arsip"
+    },
+    {
+      "name": "archived",
+      "value": "Kartu diarsipkan"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Gagal mengambil file gambar"
+    },
+    {
+      "name": "unarchive",
+      "value": "Ekstrak"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kartu tidak diarsipkan"
+    },
+    {
+      "name": "options",
+      "value": "Opsi"
+    },
+    {
+      "name": "starred",
+      "value": "Berbintang"
+    },
+    {
+      "name": "importCards",
+      "value": "Import kartu"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Saldo baru: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Tidak dapat mengakses kamera"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Perbarui saldo"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Masukkan jumlah"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Saldo saat ini: %s"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Berapa banyak yang kamu belanjakan atau terima?"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Untuk memindai barcode, Catima membutuhkan akses ke kamera mu. Tap disini untuk mengganti pengaturan perizinan mu."
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Berikan izin untuk mengakses kamera anda…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Berikan izin untuk membaca penyimpanan anda…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Valid dari"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Valid dari: %s"
+    },
+    {
+      "name": "anyDate",
+      "value": "Kapan pun"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Pilih valid dari tanggal"
+    },
+    {
+      "name": "height",
+      "value": "Tinggi"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Ubah ke depan gambar"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Ubah ke belakang gambar"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Ubah ke kode batang"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Atur tinggi kode batang"
+    },
+    {
+      "name": "donate",
+      "value": "Donasi"
+    },
+    {
+      "name": "show_validity",
+      "value": "Tunjukkan validitas"
+    },
+    {
+      "name": "show_balance",
+      "value": "Tunjukkan keseimbangan"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Tekan lama untuk mengedit thumbnail"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Tampilkan nama di bawah thumbnail gambar"
+    },
+    {
+      "name": "show_note",
+      "value": "Tampilkan catatan"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Bacalah kartu Catima"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "baca kartu Anda dan semua detailnya, termasuk catatan dan gambar"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Sinkronkan dengan Gadgetbridge"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Memungkinkan aplikasi Gadgetbridge menyinkronkan kartu Anda ke jam tangan yang didukung"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Menonaktifkan batas waktu layar saat melihat kartu"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Mengurangi penggunaan baterai pada layar OLED"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Umum"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Diperlukan agar beberapa pemindai dapat berfungsi"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Menonaktifkan kunci layar saat melihat kartu"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Tampilan kartu"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privasi"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Tampilkan kartu yang sudah disimpan"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Pilihan tampilan"
+    },
+    {
+      "name": "view_online",
+      "value": "Lihat di Internet"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Terdapat Hak Cipta © Sylvia van Os dan para kontributor"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID Kartu tidak boleh kosong"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Saldo tidak valid"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Tambah kartu dengan cara lain"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Tambahkan nomor ID atau teks di kartu Anda dan tekan barcode yang terlihat ."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Opsi lebih banyak"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Masukkan nomor identitas atau teks pada kartu Anda"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Tambah kartu tanpa barcode"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Isian tidak boleh kosong"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Pemindaian sangat dianjurkan"
+    },
+    {
+      "name": "continue_",
+      "value": "Lanjut"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Tidak dapat menemukan pengelola berkas yang didukung"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Tidak dapat membaca berkas"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Pilih file PDF"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Barcode mana yang ingin Anda gunakan?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Halaman %d"
+    },
+    {
+      "name": "spend",
+      "value": "Dibelanjakan"
+    },
+    {
+      "name": "receive",
+      "value": "Terima"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Jumlah tidak valid"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Untuk beberapa kartu, nilai barcode berbeda dengan angka yang tertulis di kartu. Karena itu, memasukkan barcode secara manual mungkin tidak selalu berhasil. Disarankan untuk memindai barcode menggunakan kamera Anda. Apakah Anda tetap ingin melanjutkan?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Perangkat Anda sepertinya tidak memiliki kamera. Jika iya, coba mulai ulang perangkat. Jika tidak, gunakan tombol Opsi lainnya di bawah untuk menambahkan barcode dengan cara lain."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Impor dibatalkan"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Ekspor dibatalkan"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Gunakan gambar depan"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Gunakan gambar belakang"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Ganti kartu menggunakan tombol volume"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Gunakan tombol volume untuk mengubah kartu mana yang ditampilkan"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Ikhtisar kartu"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Kolom dalam mode potret"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Kolom dalam mode lanskap"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Otomatis"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Pilih file Buku Tabungan (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "File ini tidak didukung"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Terjadi kesalahan"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Berlaku mulai"
+    },
+    {
+      "name": "width",
+      "value": "Lebar"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Daftar kartu"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Atur lebar barcode"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Setelah Anda menambahkan beberapa kartu loyalitas di Catima, kartu tersebut akan muncul di sini. Jika Anda memiliki kartu sebelumnya, pastikan tidak semuanya diarsipkan."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kartu %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kartu %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Jangan memutar perangkat, karena hal ini akan membatalkan tindakan"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Kami mohon maaf, tetapi %s telah mengalami crash. Tolong bantu kami memperbaiki masalah ini dengan mengirimkan laporan kesalahan kepada kami."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Jika memungkinkan, tolong tambahkan detail lebih lanjut tentang apa yang Anda lakukan di sini:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Laporan crash %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Minta untuk mengirimkan laporan crash"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Ketika diaktifkan, Anda akan diminta untuk melaporkan crash saat terjadi. Laporan crash tidak pernah dikirim secara otomatis."
+    },
+    {
+      "name": "copy_value",
+      "value": "Salin nilai"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Disalin ke papan klip"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Tidak ditemukan nilai"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Pengkodean barcode"
+    },
+    {
+      "name": "back",
+      "value": "Kembali"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Jeda NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Menjeda NFC untuk mencegah pembayaran NFC terpicu saat melihat kartu"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC dijeda"
+    },
+    {
+      "name": "change_settings",
+      "value": "Ubah pengaturan"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Gagal menjeda NFC"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Tampilkan ID Kartu"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Terakhir ditambahkan"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Perbesar gambar depan"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Perbesar gambar belakang"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Sinkronkan dengan Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Memungkinkan aplikasi pendamping Wear OS membaca kartu Anda melalui Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima memerlukan izin yang Anda tolak untuk menyinkronkan dengan smartwatch Wear OS Anda"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Perangkat Wear OS yang diizinkan"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Kelola perangkat yang diizinkan untuk sinkronisasi melalui Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Tidak ada perangkat yang diizinkan"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Perangkat Wear OS yang diblokir"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Kelola perangkat Wear OS yang diblokir"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Tidak ada perangkat yang diblokir"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Hapus perangkat?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Hapus %1$s dari Catima? Perangkat ini tidak akan dapat menyinkronkan kartu Anda lagi."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Hapus %1$s dari daftar yang diblokir? Perangkat ini akan dapat meminta akses lagi."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Hapus"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Ketuk perangkat untuk menghapusnya."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Pemasangan perangkat Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Perangkat Wear OS ingin menyinkronkan"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Izinkan %1$s mengakses kartu Anda?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Izinkan"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Blokir"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s kini diizinkan untuk menyinkronkan."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s telah diblokir."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Permintaan otorisasi baru dari %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Perangkat ini sebelumnya diotorisasi tetapi kini menampilkan token identitas yang berbeda. Hal ini terjadi ketika aplikasi Wear OS diinstal ulang atau datanya dihapus. Hal ini juga dapat mengindikasikan upaya spoofing MAC Bluetooth.\n\nTerima hanya jika Anda baru-baru ini menginstal ulang aplikasi Catima Wear OS di jam tangan ini."
+    },
+    {
+      "name": "open_settings",
+      "value": "Buka pengaturan"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Buka di galeri gambar"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Pendamping Wear OS"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Sinkronisasi Catima Wear OS aktif"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Dukungan smartwatch"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Gagal memulai layanan sinkronisasi Wear OS"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Kesalahan kritis sinkronisasi Wear OS"
+    }
+  ]
+}

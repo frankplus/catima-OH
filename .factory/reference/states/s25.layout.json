@@ -1,0 +1,287 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "coordinator_layout",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "desc": "Navigate up",
+    "click": true,
+    "b": [
+     0,
+     0.0575,
+     0.1361,
+     0.1188
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Bakery",
+    "b": [
+     0.1454,
+     0.0721,
+     0.3074,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "action_share",
+    "desc": "Share",
+    "click": true,
+    "b": [
+     0.6472,
+     0.0617,
+     0.7648,
+     0.1142
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "action_star_unstar",
+    "desc": "Add to favorites",
+    "click": true,
+    "b": [
+     0.7648,
+     0.0617,
+     0.8824,
+     0.1142
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "action_overflow",
+    "desc": "Overflow menu",
+    "click": true,
+    "b": [
+     0.8824,
+     0.0617,
+     1,
+     0.1142
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "container",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.8642
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "icon_container",
+    "click": true,
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.3463
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "icon_holder",
+    "b": [
+     0.1454,
+     0.1342,
+     0.8546,
+     0.3354
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon_image",
+    "b": [
+     0.1454,
+     0.1342,
+     0.8546,
+     0.3354
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "icon_text",
+    "text": "Bakery",
+    "b": [
+     0.1944,
+     0.1563,
+     0.8056,
+     0.3133
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "card_holder",
+    "b": [
+     0.1213,
+     0.3683,
+     0.8787,
+     0.8642
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "main_card_view",
+    "b": [
+     0.1454,
+     0.3792,
+     0.8546,
+     0.8533
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "main_image",
+    "desc": "Image Code 128 barcode",
+    "click": true,
+    "b": [
+     0.1556,
+     0.3838,
+     0.8444,
+     0.8163
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "main_image_description",
+    "text": "998877",
+    "click": true,
+    "b": [
+     0.1556,
+     0.8163,
+     0.8444,
+     0.8488
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "bottom_app_bar",
+    "b": [
+     0,
+     0.9125,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "bottom_app_bar_previous_button",
+    "click": true,
+    "b": [
+     0,
+     0.93,
+     0.1176,
+     0.9563
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "bottom_app_bar_info_button",
+    "click": true,
+    "b": [
+     0.1176,
+     0.93,
+     0.2352,
+     0.9563
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "bottom_app_bar_update_balance_button",
+    "click": true,
+    "b": [
+     0.7648,
+     0.93,
+     0.8824,
+     0.9563
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "bottom_app_bar_next_button",
+    "click": true,
+    "b": [
+     0.8824,
+     0.93,
+     1,
+     0.9563
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fabEdit",
+    "desc": "Edit",
+    "click": true,
+    "b": [
+     0.4324,
+     0.8821,
+     0.5685,
+     0.9433
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

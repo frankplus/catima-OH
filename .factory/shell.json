@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "at": "2026-12-10T18:54:43.535Z",
+  "api": 23,
+  "template": "EmptyAbility",
+  "icon": "given",
+  "files": {
+    "AppScope/resources/base/media/background.png": "46d677e60514f06a387fd17afa37b8e339c59bb7",
+    "AppScope/resources/base/media/foreground.png": "22b673b460e9b7a965aebeb4cfe6937d847c0fdb",
+    "entry/src/main/ets/common/BackBridge.ets": "b1fa810213918e2bf1d73dc12d0ed608c6ad0873",
+    "entry/src/main/ets/entryability/EntryAbility.ets": "046e2724f76061e12dc7bb4af1ca0b225b7b599b",
+    "entry/src/main/ets/kit/Kit.ets": "7ce984542263c3ff6b41769367e6e6e22ebbd29d",
+    "entry/src/main/ets/pages/Index.ets": "8d5621110606276b6c0c2c0bb0e3290d4ccbe73c",
+    "entry/src/main/ets/screens/AboutPage.ets": "fbfb98539a52e721cff780fcac211f6deb257347",
+    "entry/src/main/ets/screens/BarcodeSelectorPage.ets": "dd0e4a6c25b929435ae79c04e0de149f9f66af84",
+    "entry/src/main/ets/screens/CardEditPage.ets": "2aedacc33bbfb069c99306f32016930176147bd4",
+    "entry/src/main/ets/screens/CardListPage.ets": "b3f8d555a1185cb4b88b91c47b5dc4b6f43fda7b",
+    "entry/src/main/ets/screens/CardViewPage.ets": "59ae32e1ac45238d9f61181879e0256a4c26b2c0",
+    "entry/src/main/ets/screens/ImportExportPage.ets": "fcc7b1e01455d78d355cc4b42028377235841122",
+    "entry/src/main/ets/screens/ManageGroupPage.ets": "674bf4a37922f255cd5c284d7f04179931f41bd9",
+    "entry/src/main/ets/screens/ManageGroupsPage.ets": "33dca57e9935501358ce828ebbf1cda5a44b43da",
+    "entry/src/main/ets/screens/ScanPage.ets": "9074a172271adc47465c786fbf7d8b6d18d82455",
+    "entry/src/main/ets/screens/SettingsPage.ets": "16108b377849772f669ba1d541251703473efd3b",
+    "entry/src/main/ets/theme/Theme.ets": "a989991509f9ebc2cb48f78eeb2be4507aaa8af5",
+    "entry/src/main/resources/base/media/background.png": "46d677e60514f06a387fd17afa37b8e339c59bb7",
+    "entry/src/main/resources/base/media/foreground.png": "22b673b460e9b7a965aebeb4cfe6937d847c0fdb",
+    "entry/src/main/resources/base/media/startIcon.png": "bf8b475338fd6ab331bdbd01f8b6b71b2016dca1",
+    "entry/src/ohosTest/ets/test/Index.test.ets": "69d0c0e13c6e284435ac7fe88f1d7f784c3e11d3"
+  },
+  "own": [
+    {
+      "file": "entry/src/main/ets/entryability/EntryAbility.ets",
+      "by": "agent",
+      "why": "Catima opens catima.app share links and .pkpass files sent to it: the ability passes the want's URI to the card list (IncomingBridge)",
+      "at": "2026-12-10T17:32:39.486Z"
+    }
+  ]
+}

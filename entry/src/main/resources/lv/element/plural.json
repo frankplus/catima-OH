@@ -1,0 +1,140 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "Neatgriezeniski dzēst šīs %d kartes?"
+        },
+        {
+          "quantity": "one",
+          "value": "Neatgriezeniski dzēst šo %d karti?"
+        },
+        {
+          "quantity": "other",
+          "value": "Neatgriezeniski dzēst šīs %d kartes?"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%s punkti"
+        },
+        {
+          "quantity": "one",
+          "value": "%s punkts"
+        },
+        {
+          "quantity": "other",
+          "value": "%s punkti"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%d kartes"
+        },
+        {
+          "quantity": "one",
+          "value": "%d karte"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartes"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "Dzēst %d kartes"
+        },
+        {
+          "quantity": "one",
+          "value": "Dzēst %d karti"
+        },
+        {
+          "quantity": "other",
+          "value": "Dzēst %d kartes"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%1$d card (%2$d arhivēta)"
+        },
+        {
+          "quantity": "one",
+          "value": "%1$d card (%2$d arhivēta)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d cards (%2$d arhivētas)"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "atlasītas %d"
+        },
+        {
+          "quantity": "one",
+          "value": "atlasīta %d"
+        },
+        {
+          "quantity": "other",
+          "value": "atlasītas %d"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "Liegtas %d ierīces"
+        },
+        {
+          "quantity": "one",
+          "value": "Liegta %d ierīce"
+        },
+        {
+          "quantity": "other",
+          "value": "Liegtas %d ierīces"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "Atļautas %d ierīces"
+        },
+        {
+          "quantity": "one",
+          "value": "Atļauta %d ierīce"
+        },
+        {
+          "quantity": "other",
+          "value": "Atļautas %d ierīces"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "action_search",
+      "value": "Soek"
+    },
+    {
+      "name": "action_add",
+      "value": "Voeg by"
+    },
+    {
+      "name": "save",
+      "value": "Stoor"
+    }
+  ]
+}

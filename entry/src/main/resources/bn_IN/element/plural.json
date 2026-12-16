@@ -1,0 +1,82 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "এই %dটি কার্ড কি চিরকালের জন্য মুছে দেবো?"
+        },
+        {
+          "quantity": "other",
+          "value": "এই %dটি কার্ড কি চিরকালের জন্য মুছে দেবো?"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d একটি নির্বাচিত"
+        },
+        {
+          "quantity": "other",
+          "value": "%d টি নির্বাচিত"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%dটি কার্ড মুছে ফেলুন"
+        },
+        {
+          "quantity": "other",
+          "value": "%dটি কার্ড মুছে ফেলুন"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%dটি কার্ড"
+        },
+        {
+          "quantity": "other",
+          "value": "%dটি কার্ড"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s পয়েন্ট"
+        },
+        {
+          "quantity": "other",
+          "value": "%s পয়েন্ট"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d card (%2$d archived)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d cards (%2$d archived)"
+        }
+      ]
+    }
+  ]
+}

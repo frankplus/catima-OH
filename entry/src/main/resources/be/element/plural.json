@@ -1,0 +1,130 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d выбран"
+        },
+        {
+          "quantity": "few",
+          "value": "%d выбрана"
+        },
+        {
+          "quantity": "many",
+          "value": "%d выбрана"
+        },
+        {
+          "quantity": "other",
+          "value": "%d выбрана"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Выдаліць %d карту назаўсёды?"
+        },
+        {
+          "quantity": "few",
+          "value": "Выдаліць %d карты назаўсёды?"
+        },
+        {
+          "quantity": "many",
+          "value": "Выдаліць %d карт назаўсёды?"
+        },
+        {
+          "quantity": "other",
+          "value": "Выдаліць %d карт назаўсёды?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Выдаліць %d карту"
+        },
+        {
+          "quantity": "few",
+          "value": "Выдаліць %d карты"
+        },
+        {
+          "quantity": "many",
+          "value": "Выдаліць %d карт"
+        },
+        {
+          "quantity": "other",
+          "value": "Выдаліць %d карт"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d карта"
+        },
+        {
+          "quantity": "few",
+          "value": "%d карты"
+        },
+        {
+          "quantity": "many",
+          "value": "%d карт"
+        },
+        {
+          "quantity": "other",
+          "value": "%d карт"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s бал"
+        },
+        {
+          "quantity": "few",
+          "value": "%s балы"
+        },
+        {
+          "quantity": "many",
+          "value": "%s балаў"
+        },
+        {
+          "quantity": "other",
+          "value": "%s балаў"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d карта (%2$d заархівавана)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d карты (%2$d заархівавана)"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d карт (%2$d заархівавана)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d карт (%2$d заархівавана)"
+        }
+      ]
+    }
+  ]
+}

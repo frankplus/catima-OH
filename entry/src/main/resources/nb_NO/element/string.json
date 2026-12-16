@@ -1,0 +1,1256 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Legg til"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Trykk på +-knappen for å legge til et kort, eller importer fra ⋮-menyen"
+    },
+    {
+      "name": "storeName",
+      "value": "Navn"
+    },
+    {
+      "name": "note",
+      "value": "Merknad"
+    },
+    {
+      "name": "cardId",
+      "value": "Kort-ID"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Strekkodetype"
+    },
+    {
+      "name": "cancel",
+      "value": "Avbryt"
+    },
+    {
+      "name": "save",
+      "value": "Lagre"
+    },
+    {
+      "name": "edit",
+      "value": "Rediger"
+    },
+    {
+      "name": "delete",
+      "value": "Slett"
+    },
+    {
+      "name": "confirm",
+      "value": "Bekreft"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Send…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Rediger kort"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Legg til kort"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skann strekkode"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Snarvei til kort"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Legg til et kort først"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Fant ikke kortet"
+    },
+    {
+      "name": "importExport",
+      "value": "Importer/eksporter"
+    },
+    {
+      "name": "exportName",
+      "value": "Eksporter"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Sikkerhetskopier dataene dine for å flytte dem til en annen enhet"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importert"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Kunne ikke importere"
+    },
+    {
+      "name": "importFailed",
+      "value": "Kunne ikke utføre import"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Eksportert"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Kunne ikke eksportere"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Kunne ikke utføre eksport"
+    },
+    {
+      "name": "importing",
+      "value": "Importerer…"
+    },
+    {
+      "name": "exporting",
+      "value": "Eksporterer…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Dataene lagres på et sted du velger"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importer fra filsystem"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Velg en bestemt fil fra filsystemet"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Fra filsystem"
+    },
+    {
+      "name": "about",
+      "value": "Om"
+    },
+    {
+      "name": "app_license",
+      "value": "Opphavsrettslig fri programvare, lisensiert GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Om %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versjon: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Velg strekkode"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatyrbilde"
+    },
+    {
+      "name": "settings",
+      "value": "Innstillinger"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Gjør skjermen lysere"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Data eksportert"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Data importert"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Jeg ønsker å dele et kort med deg"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Mørk"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Lys"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "System"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Basert på Kundekortknippe\n\nopphavsrett 2016–2020 Branden Archer"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Kunne ikke tolke importadressen"
+    },
+    {
+      "name": "share",
+      "value": "Del"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Ingen resultater. Prøv å endre søket."
+    },
+    {
+      "name": "action_search",
+      "value": "Søk"
+    },
+    {
+      "name": "starImage",
+      "value": "Favorittstjerne"
+    },
+    {
+      "name": "unstar",
+      "value": "Fjern fra favoritter"
+    },
+    {
+      "name": "star",
+      "value": "Legg til i favoritter"
+    },
+    {
+      "name": "noGroups",
+      "value": "Trykk på +-knappen for å legge til grupper og organisere kortene"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Slett gruppe?"
+    },
+    {
+      "name": "all",
+      "value": "Alle"
+    },
+    {
+      "name": "groups",
+      "value": "Grupper"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Skriv inn gruppenavn"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Ingen strekkode"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Kunne ikke åpne filbehandleren"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Forlat uten å lagre?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Avslutt"
+    },
+    {
+      "name": "addManually",
+      "value": "Skriv inn strekkode manuelt"
+    },
+    {
+      "name": "moveDown",
+      "value": "Flytt nedover"
+    },
+    {
+      "name": "moveUp",
+      "value": "Flytt oppover"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupper: %s"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Rediger strekkode"
+    },
+    {
+      "name": "card",
+      "value": "Kort"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Utløper: %s"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Velg utløpsdato"
+    },
+    {
+      "name": "never",
+      "value": "Aldri"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Utløpsdato"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Utløpt: %s"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Flytt strekkoden til toppen av skjermen"
+    },
+    {
+      "name": "points",
+      "value": "Poeng"
+    },
+    {
+      "name": "currency",
+      "value": "Valuta"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importer data fra"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Kundekortknippe"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Forhindre skjermlås"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Behold skjerm påslått"
+    },
+    {
+      "name": "accept",
+      "value": "Godta"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Personvernerklæring"
+    },
+    {
+      "name": "importFidme",
+      "value": "Importer fra FidMe"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importer fra Catima"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Kunne ikke lese bildet"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Fant ingen strekkode"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Velg et bilde fra galleriet"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Denne strekkodetypen kan ikke vises for øyeblikket. Støtte kan bli lagt til i en senere versjon av programmet."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Sett strekkodeverdi"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Samme som ID"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Strekkodeverdi"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Velg en eksport fra Voucher Vault som skal importeres. \nOpprett den ved å trykke på Export i Voucher Vault."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importer fra Voucher Vault"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Velg en eksport fra Loyalty Card Keychain som skal importeres. \nOpprett den ved å velge Export i menyen Import/Export i Loyalty Card Keychain."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importer fra Kundekortknippe"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Velg en eksport fra FidMe som skal importeres. Velg deretter strekkodetypene manuelt. \nOpprett eksporten i FidMe-profilen din ved å velge Data Protection og deretter Extract my data."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Verdien er ikke gyldig for den valgte strekkodetypen"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Jeg vil dele noen kort med deg"
+    },
+    {
+      "name": "app_resources",
+      "value": "Tredjepartsressurser: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Tredjepartsbiblioteker: %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Opphavsrett © 2019–%d Sylvia van Os og bidragsytere"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Du har endret ID-en. Ønsker du å også oppdatere strekkoden til samme verdi?"
+    },
+    {
+      "name": "no",
+      "value": "Nei"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Oppdater strekkodeverdi?"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Ta et bilde"
+    },
+    {
+      "name": "removeImage",
+      "value": "Fjern bilde"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Sett bakside"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Sett forside"
+    },
+    {
+      "name": "photos",
+      "value": "Bilder"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Baksidebilde"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Forsidebilde"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Skriv inn passordet"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Kunne ikke opprette en delbar lenke"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Slette dette kortet for godt?"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Skru på lommelykten"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Skru av lommelykten"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Slett kort"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "System"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Språk"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Muliggjort av: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Denne gruppen er tom"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Bilde av %s-strekkode"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sortering"
+    },
+    {
+      "name": "reverse",
+      "value": "…i omvendt rekkefølge"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Utløp"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Sist brukt"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Navn"
+    },
+    {
+      "name": "sort",
+      "value": "Sorter"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Bistå oversettelsen av programmet"
+    },
+    {
+      "name": "license",
+      "value": "Lisens"
+    },
+    {
+      "name": "version_history",
+      "value": "Versjonshistorikk"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Velg en eksport fra Catima som skal importeres. \nOpprett den i en annen Catima-app ved å velge Eksporter i menyen Importer/eksporter."
+    },
+    {
+      "name": "source_repository",
+      "value": "Kildekodelager"
+    },
+    {
+      "name": "on_github",
+      "value": "på GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "og bruk av data"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Vurder dette programmet"
+    },
+    {
+      "name": "on_google_play",
+      "value": "på Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Rapporter feil"
+    },
+    {
+      "name": "credits",
+      "value": "Bidragsytere"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Sett et passord for å beskytte eksporten din (valgfritt)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Skriv inn passord"
+    },
+    {
+      "name": "group_edit",
+      "value": "Rediger gruppe"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Gruppenavn allerede i bruk"
+    },
+    {
+      "name": "group_updated",
+      "value": "Gruppe oppdatert"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Gruppenavn kan ikke være tomt"
+    },
+    {
+      "name": "editGroup",
+      "value": "Rediger gruppe: %s"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Opprett noen kort, og legg dem deretter til i denne gruppen"
+    },
+    {
+      "name": "selectColor",
+      "value": "Velg farge"
+    },
+    {
+      "name": "setIcon",
+      "value": "Sett miniatyrbilde"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "velg et kort"
+    },
+    {
+      "name": "translate_platform",
+      "value": "på Weblate"
+    },
+    {
+      "name": "options",
+      "value": "Alternativer"
+    },
+    {
+      "name": "starred",
+      "value": "Stjernemerket"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Vis info"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Svart bakgrunn for mørk drakt"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Inkluder følgende info hvis du vil ha hjelp:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Dupliser"
+    },
+    {
+      "name": "archive",
+      "value": "Arkiver"
+    },
+    {
+      "name": "unarchive",
+      "value": "Opphev arkivering"
+    },
+    {
+      "name": "archived",
+      "value": "Kort arkivert"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kort flyttet tilbake fra arkiv"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Fant ingen støttet bildevelger"
+    },
+    {
+      "name": "previousCard",
+      "value": "Forrige"
+    },
+    {
+      "name": "nextCard",
+      "value": "Neste"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Installer en nettleser først"
+    },
+    {
+      "name": "welcome",
+      "value": "Velkommen til Catima"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Kunne ikke hente bildefil"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Fikk ikke tilgang til kameraet"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Catima trenger kameratilgang for å skanne strekkoder. Trykk her for å endre tilgangsinnstillingene."
+    },
+    {
+      "name": "importCards",
+      "value": "Importer kort"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Nåværende saldo: %s"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Hvor mye brukte eller fikk du?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Skriv inn beløp"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Ny saldo: %s"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Oppdater saldo"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Gyldig fra"
+    },
+    {
+      "name": "anyDate",
+      "value": "Når som helst"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Velg en gyldig dato"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Lagringslesetilgang kreves for denne handlingen …"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Gyldig fra: %s"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Kameratilgang kreves for denne handlingen …"
+    },
+    {
+      "name": "height",
+      "value": "Høyde"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Bytt til frontbilde"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Bytt til baksidebildet"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Bytt til strekkode"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Lang-trykk for å redigere miniatyrbilde"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Vis navn under miniatyrbilde"
+    },
+    {
+      "name": "show_balance",
+      "value": "Vis saldo"
+    },
+    {
+      "name": "show_note",
+      "value": "Vis notat"
+    },
+    {
+      "name": "show_validity",
+      "value": "Vis gyldighet"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Sett strekkodehøyde"
+    },
+    {
+      "name": "donate",
+      "value": "Doner"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Les Catima-kort"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Les Catima-kortene dine og detaljene om dem, inkludert notater og bilder"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Lar Gadgetbridge synkronisere kortene dine med støttede klokker"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Nødvendig for noen skannere"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Skrur av skjermtidsavbrudd under visning av et kort"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Skrur av skjermlås under visning av et kort"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Synkroniser med Gadgetbridge"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kortvisning"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Generelt"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Personvern"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Reduserer batteribruk for OLED-skjermer"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Visningsalternativer"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Vis arkiverte kort"
+    },
+    {
+      "name": "view_online",
+      "value": "Vis på nett"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Opphavsrett © Sylvia van Os og bidragsytere"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Ugyldig saldo"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Flere alternativer"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Legg til kort uten strekkode"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kort-ID må fylles ut"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Legg til et kort på annen måte"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Skriv inn ID-nummer eller tekst fra kortet og trykk på strekkoden som ser ut til å ligne."
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Skriv inn ID-nummeret eller teksten på kortet"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Feltet må fylles ut"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Skanning anbefales"
+    },
+    {
+      "name": "continue_",
+      "value": "Fortsett"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Ugyldig beløp"
+    },
+    {
+      "name": "spend",
+      "value": "Utgifter"
+    },
+    {
+      "name": "receive",
+      "value": "Motta"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "For noen kort er strekkodeverdien forskjellig fra nummeret som står på kortet. Derfor fungerer det ikke alltid å skrive inn strekkoden manuelt. Vi anbefaler at du skanner strekkoden med kameraet i stedet. Vil du fortsette?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Side %d"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Velg en PDF-fil"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Kunne ikke lese filen"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Fant ingen støttet filbehandler"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Hvilken av de oppdagede strekkodene vil du bruke?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Finner ikke kamera på enheten din. Hvis dette ikke stemmer kan du prøve en omstart av den. Ellers kan du legge til strekkoder med «Mer»-knappen nedenfor."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Import avbrutt"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Eksport avbrutt"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Bruk forsidebilde"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Bruk baksidebilde"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Bytt kort ved å bruke volumknappene"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Bruk volumknappene for å velge hvilket kort som skal vises"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kortoversikt"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Kolonner i portrettmodus"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Kolonner i landskapsmodus"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatisk"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Velg en Passbook-fil (.pkpass eller .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Denne filen støttes ikke"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Det oppstod en feil"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Gyldig fra"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Sett NFC på pause"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Setter NFC på pause for å hindre at NFC-betalinger utløses mens du viser et kort"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Sist lagt til"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Forstørr forsidebildet"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Forstørr baksidebildet"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Vis kort-ID"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Synkroniser med Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Lar Wear OS-appen lese kortene dine via Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima trenger tillatelsene du avslo for å synkronisere med Wear OS-klokken din"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Tillatte Wear OS-enheter"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Administrer enheter som kan synkronisere via Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Ingen tillatte enheter"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Blokkerte Wear OS-enheter"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Administrer blokkerte Wear OS-enheter"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Ingen blokkerte enheter"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Fjerne enheten?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Fjerne %1$s fra Catima? Enheten kan da ikke lenger synkronisere kortene dine."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Fjerne %1$s fra blokkeringslisten? Enheten kan da be om tilgang på nytt."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Fjern"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Trykk på en enhet for å fjerne den."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Sammenkobling med Wear OS-enhet"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS-enhet vil synkronisere"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Vil du gi %1$s tilgang til kortene dine?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Tillat"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Blokker"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s kan nå synkronisere."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s er blokkert."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Ny forespørsel om tilgang fra %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Denne enheten var tidligere godkjent, men viser nå en annen identitetskode. Dette kan skje hvis Wear OS-appen er installert på nytt eller dataene er slettet. Det kan også være et forsøk på å forfalske en Bluetooth-MAC-adresse.\n\nGodta bare hvis du nylig installerte Catima-appen for Wear OS på denne klokken på nytt."
+    },
+    {
+      "name": "open_settings",
+      "value": "Åpne innstillinger"
+    },
+    {
+      "name": "width",
+      "value": "Bredde"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kortliste"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Angi strekkodebredde"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Når du legger til kundekort i Catima, vises de her. Hvis du allerede har kort, må du kontrollere at ikke alle er arkivert."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kort %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kort %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Ikke roter enheten, ellers blir handlingen avbrutt"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Beklager, men %s har krasjet. Hjelp oss med å løse problemet ved å sende en feilrapport."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Beskriv gjerne hva du gjorde da feilen oppstod:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Krasjrapport for %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Spør om å sende krasjrapporter"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Når dette er slått på, blir du spurt om å rapportere krasj. Krasjrapporter sendes aldri automatisk."
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopier verdi"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Kopiert til utklippstavlen"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Fant ingen verdi"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Strekkodekoding"
+    },
+    {
+      "name": "back",
+      "value": "Tilbake"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC er satt på pause"
+    },
+    {
+      "name": "change_settings",
+      "value": "Endre innstillinger"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Kunne ikke sette NFC på pause"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Åpne i bildegalleriet"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS-tillegg"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima-synkronisering med Wear OS er aktiv"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Støtte for smartklokker"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Kunne ikke starte synkroniseringstjenesten for Wear OS"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Kritisk feil ved Wear OS-synkronisering"
+    }
+  ]
+}

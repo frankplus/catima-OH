@@ -1,0 +1,1096 @@
+{
+  "string": [
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Няма вынікаў. Паспрабуйце змяніць параметры пошуку."
+    },
+    {
+      "name": "action_add",
+      "value": "Дадаць"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "action_search",
+      "value": "Пошук"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Націсніце кнопку + плюс, каб дадаць картку, або імпартуйце праз меню ⋮"
+    },
+    {
+      "name": "storeName",
+      "value": "Назва"
+    },
+    {
+      "name": "star",
+      "value": "Дадаць у абраныя"
+    },
+    {
+      "name": "unstar",
+      "value": "Выдаліць з абраных"
+    },
+    {
+      "name": "cancel",
+      "value": "Скасаваць"
+    },
+    {
+      "name": "save",
+      "value": "Захаваць"
+    },
+    {
+      "name": "edit",
+      "value": "Рэдагаваць"
+    },
+    {
+      "name": "delete",
+      "value": "Выдаліць"
+    },
+    {
+      "name": "confirm",
+      "value": "Пацвердзіць"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Выдаліць карту назаўсёды?"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "share",
+      "value": "Абагуліць"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Адправіць…"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Дадаць карту"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Ярлык карты"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Відарыс штрыхкоду %s"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Сканаваць штрыхкод"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Не ўдалося знайсці карту"
+    },
+    {
+      "name": "exportName",
+      "value": "Экспарт"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Імпартавана"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Не ўдалося імпартаваць"
+    },
+    {
+      "name": "importFailed",
+      "value": "Немагчыма выканаць імпарт"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Экспартавана"
+    },
+    {
+      "name": "importing",
+      "value": "Імпартаванне…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Для гэтага дзеяння патрабуецца дазвол на чытанне сховішча…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Для гэтага дзеяння патрабуецца дазвол на доступ да камеры…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Чытаць карты Catima"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Даныя будуць запісаны ў выбранае вамі месца"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Выберыце пэўны файл з файлавай сістэмы."
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "З файлавай сістэмы"
+    },
+    {
+      "name": "about",
+      "value": "Аб праграме"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Аўтарскае права © Sylvia van Os і суаўтары"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Тып штрыхкода"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Выдаліць карту"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Стварыце некалькі карт, а затым прызначце іх у групу тут."
+    },
+    {
+      "name": "noBarcode",
+      "value": "Няма штрыхкода"
+    },
+    {
+      "name": "note",
+      "value": "Нататка"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Рэдагаваць карту"
+    },
+    {
+      "name": "cardId",
+      "value": "ID карты"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Спачатку дадайце карту"
+    },
+    {
+      "name": "importExport",
+      "value": "Імпарт/Экспарт"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Імпарт з файлавай сістэмы"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Аўтарскае права © 2019–%d Sylvia van Os і суаўтары"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Рэзервовае капіяванне даных дазваляе перанесці іх на іншую прыладу"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Не атрымалася разабраць URI імпарту"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Не ўдалося экспартаваць"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Немагчыма выканаць экспарт"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "чытаць вашы карты Catima і ўсе іх дэталі, уключаючы нататкі і выявы"
+    },
+    {
+      "name": "exporting",
+      "value": "Экспартаванне…"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Не атрымалася атрымаць доступ да камеры"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Заснавана на Loyalty Card Keychain\nаўтарскае права © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Каб сканаваць штрыхкоды, Catima спатрэбіцца доступ да вашай камеры. Націсніце тут, каб змяніць параметры дазволу."
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Пра %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Версія: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Бясплатныя староннія бібліятэкі: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Выберыце штрыхкод"
+    },
+    {
+      "name": "starImage",
+      "value": "Зорка абранага"
+    },
+    {
+      "name": "settings",
+      "value": "Налады"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Тэма"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Сістэмная"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Светлая"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Цёмная"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Адключае тайм-аўт экрана падчас прагляду карты"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Прадухіляць блакіроўку экрана"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Адключае блакіроўку экрана падчас прагляду карты"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Праграмам усё роўна трэба будзе запытваць дазвол, каб атрымаць доступ"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Пераключаць карты з дапамогай кнопак гучнасці"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Выкарыстоўвайце кнопкі гучнасці, каб змяніць, якая карта будзе адлюстроўвацца"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Я хачу падзяліцца з вамі картай"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Даныя імпартаваны"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Даныя экспартаваны"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Увядзіце назву групы"
+    },
+    {
+      "name": "groups",
+      "value": "Групы"
+    },
+    {
+      "name": "group_edit",
+      "value": "Рэдагаваць групу"
+    },
+    {
+      "name": "noGroups",
+      "value": "Націсніце кнопку +, каб дадаць групы для катэгарызацыі."
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Гэтая група пустая"
+    },
+    {
+      "name": "group_updated",
+      "value": "Група абноўлена"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Выдаліць групу?"
+    },
+    {
+      "name": "moveUp",
+      "value": "Перасунуць уверх"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Заканчваецца тэрмін дзеяння: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Тэрмін дзеяння скончыўся: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Баланс: %s"
+    },
+    {
+      "name": "card",
+      "value": "Карта"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Тэрмін прыдатнасці"
+    },
+    {
+      "name": "never",
+      "value": "Ніколі"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Выбраць тэрмін прыдатнасці"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Перамясціць штрыхкод у верхнюю частку экрана"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Штрыхкод не знойдзены"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Не атрымалася прачытаць малюнак"
+    },
+    {
+      "name": "balance",
+      "value": "Баланс"
+    },
+    {
+      "name": "currency",
+      "value": "Валюта"
+    },
+    {
+      "name": "points",
+      "value": "Балы"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Няправільны баланс"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Імпартаваць даныя з"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Палітыка прыватнасці"
+    },
+    {
+      "name": "accept",
+      "value": "Прыняць"
+    },
+    {
+      "name": "importCatima",
+      "value": "Імпарт з Catima"
+    },
+    {
+      "name": "importFidme",
+      "value": "Імпарт з FidMe"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Імпарт з Loyalty Card Keychain"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Імпарт з Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Значэнне штрыхкода"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Каб імпартаваць, выберыце файл vouchervault.json з Voucher Vault. \nСтварыце яго, націснуўшы Экспарт у Voucher Vault ."
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Такі ж як ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Задаць значэнне штрыхкода"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Гэты тып штрыхкода пакуль не можа быць адлюстраваны. Гэта магчыма будзе падтрымлівацца ў больш позняй версіі праграмы."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Значэнне няправільнае для абранага тыпу штрыхкода"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Я хачу падзяліцца з вамі некаторымі картамі"
+    },
+    {
+      "name": "photos",
+      "value": "Фота"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Задні відарыс"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Задаць пярэдні відарыс"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Задаць задні відарыс"
+    },
+    {
+      "name": "removeImage",
+      "value": "Выдаліць відарыс"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Зрабіць фота"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Абнавіць значэнне штрыхкода?"
+    },
+    {
+      "name": "yes",
+      "value": "Так"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Увядзіце пароль"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Задайце пароль для абароны вашага экспарту (неабавязкова)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Увядзіце пароль"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Не атрымалася стварыць URL для сумеснага выкарыстання. Калі ласка, паведаміце аб гэтым."
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Уключыць ліхтарык"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Чысты чорны фон для цёмнай тэмы"
+    },
+    {
+      "name": "selectColor",
+      "value": "Выбраць колер"
+    },
+    {
+      "name": "setIcon",
+      "value": "Задаць мініяцюру"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Стала магчымым дзякуючы: %s"
+    },
+    {
+      "name": "sort",
+      "value": "Сартаваць"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Паказаць інфармацыю"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Абнавіць баланс"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Не ўдалося атрымаць файл відарысу"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Назва"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Частата выкарыстання"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Дзейнічае ад"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Тэрмін дзеяння"
+    },
+    {
+      "name": "reverse",
+      "value": "...у адваротным парадку"
+    },
+    {
+      "name": "sort_by",
+      "value": "Сартаваць па"
+    },
+    {
+      "name": "version_history",
+      "value": "Гісторыя версій"
+    },
+    {
+      "name": "credits",
+      "value": "Удзельнікі"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Дапамажыце перакласці гэтую праграму"
+    },
+    {
+      "name": "license",
+      "value": "Ліцэнзія"
+    },
+    {
+      "name": "source_repository",
+      "value": "Зыходны рэпазіторый"
+    },
+    {
+      "name": "on_github",
+      "value": "на GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "і выкарыстанне трафіка"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Ацаніце праграму"
+    },
+    {
+      "name": "on_google_play",
+      "value": "у Google Play"
+    },
+    {
+      "name": "translate_platform",
+      "value": "на Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Выбраць карту"
+    },
+    {
+      "name": "options",
+      "value": "Параметры"
+    },
+    {
+      "name": "starred",
+      "value": "Пазначаныя зорачкай"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Калі вы хочаце запытаць падтрымку, уключыце наступную інфармацыю:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Дубляваць"
+    },
+    {
+      "name": "archive",
+      "value": "Архіваваць"
+    },
+    {
+      "name": "unarchive",
+      "value": "Разархіваваць"
+    },
+    {
+      "name": "archived",
+      "value": "Карта заархівавана"
+    },
+    {
+      "name": "previousCard",
+      "value": "Папярэдняя"
+    },
+    {
+      "name": "nextCard",
+      "value": "Наступная"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Спачатку ўсталюйце вэб-браўзер"
+    },
+    {
+      "name": "welcome",
+      "value": "Сардэчна запрашаем у Catima"
+    },
+    {
+      "name": "importCards",
+      "value": "Імпартаваць карты"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Колькі вы патрацілі або атрымалі?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Увядзіце суму"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Бягучы баланс: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Новы баланс: %s"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Дзейнічае ад"
+    },
+    {
+      "name": "anyDate",
+      "value": "Любая дата"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Выбраць дату дзеяння"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Дзейнічае з: %s"
+    },
+    {
+      "name": "height",
+      "value": "Вышыня"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Пераключыцца на пярэдні відарыс"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Задаць вышыню штрыхкода"
+    },
+    {
+      "name": "donate",
+      "value": "Ахвяраваць"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Доўгі націск для рэдагавання мініяцюры"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Паказаць назву пад мініяцюрай відарыса"
+    },
+    {
+      "name": "show_note",
+      "value": "Паказваць нататку"
+    },
+    {
+      "name": "show_balance",
+      "value": "Паказваць баланс"
+    },
+    {
+      "name": "show_validity",
+      "value": "Паказваць тэрмін дзеяння"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Прагляд карты"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Агляд карт"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Калонкі ў партрэтным рэжыме"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Слупкі ў ландшафтным рэжыме"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Аўтаматычна"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Прыватнасць"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Агульныя"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Параметры адлюстравання"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Паказваць заархіваваныя карты"
+    },
+    {
+      "name": "view_online",
+      "value": "Прагляд анлайн"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Іншыя параметры"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Дадаць карту без штрыхкода"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Увядзіце нумар ID або тэкст вашай карты"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID карты не павінен быць пустым"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Дадаць карту іншым спосабам"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Увядзіце ID нумар або тэкст з вашай картцы і націсніце на штрыхкод, які выглядае як на вашай картцы."
+    },
+    {
+      "name": "continue_",
+      "value": "Працягнуць"
+    },
+    {
+      "name": "spend",
+      "value": "Патрачана"
+    },
+    {
+      "name": "receive",
+      "value": "Атрымана"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Памылковая сума"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Выберыце файл PDF"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Не атрымалася знайсці падтрымліваемы файлавы менеджар"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Старонка %d"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Імпарт адменены"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Экспарт адменены"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Выкарыстоўваць пярэдні відарыс"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Выкарыстоўваць задні відарыс"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Выбраць файл Passbook (.pkpass)"
+    },
+    {
+      "name": "width",
+      "value": "Шырыня"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Змяншае выкарыстанне батарэі на OLED-дысплэях"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Назва групы ўжо выкарыстоўваецца"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Назва групы не павінна быць пустой"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Спачатку ўсталюйце файлавы менеджар."
+    },
+    {
+      "name": "moveDown",
+      "value": "Перасунуць уніз"
+    },
+    {
+      "name": "addManually",
+      "value": "Увесці штрыхкод уручную"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Выключыць ліхтарык"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Мініяцюра"
+    },
+    {
+      "name": "editGroup",
+      "value": "Рэдагаванне групы: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Выбраць малюнак з галерэі"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Трымаць экран уключаным"
+    },
+    {
+      "name": "app_resources",
+      "value": "Бясплатныя староннія рэсурсы: %s"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Выйсці"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Дазволіць іншым праграмам доступ да маіх даных"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Павялічваць яркасць экрану"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Неабходна для працы некаторых сканераў"
+    },
+    {
+      "name": "all",
+      "value": "Усе"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Рэдагаваць штрыхкод"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Выйсці без захавання?"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Каб імпартаваць, выберыце файл LoyaltyCardKeychain.csv з Loyalty Card Keychain. \nСтварыце яго з меню «Імпарт/Экспарт» у Loyalty Card Keychain, спачатку націснуўшы там «Экспарт»."
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Пярэдні відарыс"
+    },
+    {
+      "name": "groupsList",
+      "value": "Групы: %s"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Пераключыцца на задні відарыс"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Каб імпартаваць, выберыце файл fidme-export-request-xxxxxx.zip з FidMe, а потым уручную выберыце тыпы штрыхкодаў. \nСтварыце яго з вашага профілю FidMe, выбраўшы \"Абарону даных\", а затым націснуўшы \"Выняць мае даныя\"."
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Каб імпартаваць, выберыце файл catima.zip з Catima. \nСтварыце яго з меню \"Імпарт/Экспарт\" іншай праграмы Catima, спачатку націснуўшы там \"Экспарт\"."
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Пераключыцца на штрыхкод"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Мова"
+    },
+    {
+      "name": "unarchived",
+      "value": "Карта разархівавана"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Вы змянілі ID. Вы хочаце таксама абнавіць штрыхкод, каб выкарыстоўваць тое ж значэнне?"
+    },
+    {
+      "name": "no",
+      "value": "Не"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Сістэма"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Які са знойдзеных штрыхкодаў вы хочаце выкарыстоўваць?"
+    },
+    {
+      "name": "report_error",
+      "value": "Паведаміць пра памылку"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Не атрымалася знайсці праграму для галерэі, якая падтрымліваецца"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Гэты файл не падтрымліваецца"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Поле не павінна быць пустым"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Рэкамендуецца сканаванне"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Не атрымалася прачытаць файл"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "У некаторых крамах значэнне штрыхкода адрозніваецца ад лічбы, напісанай на картцы. З-за гэтага ўвод штрыхкода ўручную можа не заўсёды працаваць. Настойліва рэкамендуецца адсканаваць штрыхкод з дапамогай камеры. Вы ўсё яшчэ хочаце працягнуць?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Здаецца, у вашай прылады няма камеры. Калі яна ёсць, паспрабуйце перазагрузіць прыладу. У адваротным выпадку выкарыстоўвайце кнопку \"Іншыя параметры\" ніжэй, каб дадаць штрыхкод іншым спосабам."
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "На жаль, нешта пайшло не так, паспрабуйце яшчэ раз..."
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Задаць шырыню штрыхкода"
+    },
+    {
+      "name": "app_license",
+      "value": "Свабоднае копілефт праграмнае забеспячэнне, ліцэнзаванае паводле GPLv3+"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Карта %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Карта %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Калі ласка, не паварочвайце прыладу, бо гэта адменіць дзеянне"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Калі магчыма, дадайце больш падрабязную інфармацыю пра тое, што вы тут рабілі:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Справаздача аб збоі %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Запытваць дазвол на адпраўку справаздач аб збоях"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Калі гэта ўключана, вам будзе прапанавана паведаміць пра збой, калі ён адбудзецца. Справаздачы аб збоях ніколі не адпраўляюцца аўтаматычна."
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Спіс карт"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Пасля таго, як вы дадасце некалькі картак лаяльнасці ў Catima, яны з'явяцца тут. Калі ў вас ёсць карты, пераканайцеся, што яны не ўсе заархіваваны."
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Прабачце, але ў праграме %s адбыўся збой. Калі ласка, дапамажыце нам выправіць гэту праблему, даслаўшы нам справаздачу аб памылцы."
+    },
+    {
+      "name": "back",
+      "value": "Назад"
+    },
+    {
+      "name": "copy_value",
+      "value": "Скапіяваць значэнне"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Скапіявана ў буфер абмену"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Значэнне не знойдзенае"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Кадыяванне штрых-кодаў"
+    }
+  ]
+}

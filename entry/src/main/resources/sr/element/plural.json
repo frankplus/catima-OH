@@ -1,0 +1,123 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Obriši %d karticu trajno?"
+        },
+        {
+          "quantity": "few",
+          "value": "Obriši %d kartice trajno?"
+        },
+        {
+          "quantity": "other",
+          "value": "Obriši %d kartica trajno?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kartica"
+        },
+        {
+          "quantity": "few",
+          "value": "%d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartica"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d izabrana"
+        },
+        {
+          "quantity": "few",
+          "value": "%d izabrane"
+        },
+        {
+          "quantity": "other",
+          "value": "%d izabranih"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Obriši %d karticu"
+        },
+        {
+          "quantity": "few",
+          "value": "Obriši %d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "Obriši %d kartica"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s bod"
+        },
+        {
+          "quantity": "few",
+          "value": "%s boda"
+        },
+        {
+          "quantity": "other",
+          "value": "%s bodova"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kartica (%2$d arhivirana)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d kartice (%2$d arhivirane)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kartica (%2$d arhivirano)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d uređaj dozvoljen"
+        },
+        {
+          "quantity": "few",
+          "value": "%d uređaja dozvoljena"
+        },
+        {
+          "quantity": "other",
+          "value": "%d uređaja dozvoljeno"
+        }
+      ]
+    }
+  ]
+}

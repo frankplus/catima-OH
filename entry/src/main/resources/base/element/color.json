@@ -1,0 +1,56 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "brand",
+      "value": "#A83536"
+    },
+    {
+      "name": "on_brand",
+      "value": "#FFFFFF"
+    },
+    {
+      "name": "brand_soft",
+      "value": "#1FA83536"
+    },
+    {
+      "name": "card_badge_icon",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "card_badge_background",
+      "value": "#99000000"
+    },
+    {
+      "name": "card_selected_scrim",
+      "value": "#66000000"
+    },
+    {
+      "name": "card_text_dark",
+      "value": "#FF000000"
+    },
+    {
+      "name": "card_text_light",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "barcode_background",
+      "value": "#FFFFFFFF"
+    },
+    {
+      "name": "barcode_text",
+      "value": "#FF000000"
+    },
+    {
+      "name": "scan_frame",
+      "value": "#CCFFFFFF"
+    },
+    {
+      "name": "scan_background",
+      "value": "#FF000000"
+    }
+  ]
+}

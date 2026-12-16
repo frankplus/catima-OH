@@ -1,0 +1,89 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Borrar %d tajeta"
+        },
+        {
+          "quantity": "many",
+          "value": "Borrar %d tarjetas"
+        },
+        {
+          "quantity": "other",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "¿Borrar esta%d tarjeta de forma permanente?"
+        },
+        {
+          "quantity": "many",
+          "value": "Borrar estas %d tarjetas de forma permanente?"
+        },
+        {
+          "quantity": "other",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d tarjeta"
+        },
+        {
+          "quantity": "many",
+          "value": "%d tarjetas"
+        },
+        {
+          "quantity": "other",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d seleccionado"
+        },
+        {
+          "quantity": "many",
+          "value": "%d seleccionados"
+        },
+        {
+          "quantity": "other",
+          "value": ""
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punto"
+        },
+        {
+          "quantity": "many",
+          "value": "%s puntos"
+        },
+        {
+          "quantity": "other",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

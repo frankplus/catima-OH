@@ -1,0 +1,1260 @@
+{
+  "string": [
+    {
+      "name": "app_contributors",
+      "value": "Katkıda bulunanlar: %s"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistem"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Dil"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "El fenerini kapat"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "El fenerini aç"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Paylaşılabilir URL oluşturulamadı"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Parolayı girin"
+    },
+    {
+      "name": "no",
+      "value": "Hayır"
+    },
+    {
+      "name": "yes",
+      "value": "Evet"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Numarayı değiştirdiniz. Aynı değeri kullanmak için barkodu da güncellemek ister misiniz?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Barkod değeri güncellensin mi?"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Fotoğraf çek"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Arka resmi"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Ön resmi"
+    },
+    {
+      "name": "removeImage",
+      "value": "Resmi kaldır"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Arka resmi ayarla"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Ön resmi ayarla"
+    },
+    {
+      "name": "photos",
+      "value": "Fotoğraflar"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Seninle birkaç kart paylaşmak istiyorum"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Değer, seçilen barkod türü için geçerli değil"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Bu barkod türü henüz görüntülenemiyor. Uygulamanın sonraki bir sürümünde desteklenebilir."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Barkod değerini ayarla"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Numarayla aynı"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Barkod değeri"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "İçe aktarmak için Voucher Vault'tan dışa aktardığınız dosyayı seçin.\nVoucher Vault'ta \"Dışa aktar\" düğmesine basarak bir tane oluşturun."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Voucher Vault'tan içe aktar"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "İçe aktarmak için Loyalty Card Keychain'den dışa aktardığınız dosyayı seçin.\nLoyalty Card Keychain uygulamasının İçe/Dışa aktar menüsündeki \"Dışa aktar\" düğmesine basarak bir tane oluşturun."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Loyalty Card Keychain'den içe aktar"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "FidMe'den içe aktarmak için dışa aktardığınız dosyayı seçin ve ardından barkod türlerini elle seçin.\nFidMe profilinizden Veri Koruma seçeneğini seçip ardından \"Verilerimi çıkar\" düğmesine basarak bir tane oluşturun."
+    },
+    {
+      "name": "importFidme",
+      "value": "FidMe'den içe aktar"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "İçe aktarmak için Catima'dan dışa aktardığınız dosyayı seçin. \nBaşka bir Catima uygulamasının İçe/dışa aktar menüsündeki dışa aktar düğmesine basarak bir tane oluşturun."
+    },
+    {
+      "name": "importCatima",
+      "value": "Catima'dan içe aktar"
+    },
+    {
+      "name": "accept",
+      "value": "Kabul et"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Gizlilik politikası"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Verileri şuradan içe aktar"
+    },
+    {
+      "name": "points",
+      "value": "Puan"
+    },
+    {
+      "name": "currency",
+      "value": "Para birimi"
+    },
+    {
+      "name": "balance",
+      "value": "Bakiye"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Resim okunamadı"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Barkod bulunamadı"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Barkodu ekranın en üstüne taşı"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Son kullanma tarihi seç"
+    },
+    {
+      "name": "never",
+      "value": "Hiçbir zaman"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Son kullanma tarihi"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Barkodu düzenle"
+    },
+    {
+      "name": "card",
+      "value": "Kart"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Bakiye: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Süresi doldu: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Son kullanma tarihi: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Gruplar: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Galeriden resim seç"
+    },
+    {
+      "name": "addManually",
+      "value": "Barkodu elle gir"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Kaydetmeden çıkılsın mı?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Çıkış"
+    },
+    {
+      "name": "moveDown",
+      "value": "Aşağı git"
+    },
+    {
+      "name": "moveUp",
+      "value": "Yukarı git"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Dosya yöneticisi açılamadı"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Grup silinsin mi?"
+    },
+    {
+      "name": "all",
+      "value": "Tümü"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Bu grup boş"
+    },
+    {
+      "name": "noGroups",
+      "value": "Kategorilere ayırmak üzere gruplar eklemek için + artı düğmesine tıklayın"
+    },
+    {
+      "name": "groups",
+      "value": "Gruplar"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Grup adını girin"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Veriler dışa aktarıldı"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Veriler içe aktarıldı"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Seninle bir kart paylaşmak istiyorum"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Kilit ekranının üstünde göster"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Ekranı açık tut"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Ekranı aydınlat"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Koyu"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Açık"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistem"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "settings",
+      "value": "Ayarlar"
+    },
+    {
+      "name": "starImage",
+      "value": "Sık kullanılan yıldız"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Küçük resim"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Barkod seç"
+    },
+    {
+      "name": "app_resources",
+      "value": "Üçüncü taraf kaynakları: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Üçüncü taraf kütüphaneler: %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Sürüm: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "%s hakkında"
+    },
+    {
+      "name": "app_license",
+      "value": "GPLv3+ altında lisanslanan copyleft özgür yazılım"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Loyalty Card Keychain temel alınmıştır\n\nTelif Hakkı © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Telif Hakkı © 2019–%d Sylvia van Os ve katkıda bulunanlar"
+    },
+    {
+      "name": "about",
+      "value": "Hakkında"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Dosya sisteminden"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Dosya sisteminden belirli bir dosya seçin"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Dosya sisteminden içe aktar"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Veriler seçtiğiniz bir konuma yazılacak"
+    },
+    {
+      "name": "exporting",
+      "value": "Dışa aktarılıyor…"
+    },
+    {
+      "name": "importing",
+      "value": "İçe aktarılıyor…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Dışa aktarma gerçekleştirilemedi"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Dışa aktarılamadı"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Dışa aktarıldı"
+    },
+    {
+      "name": "importFailed",
+      "value": "İçe aktarma gerçekleştirilemedi"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "İçe aktarılamadı"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "İçe aktarıldı"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Verilerinizi yedeklemek, onları başka bir aygıta taşımanıza olanak tanır"
+    },
+    {
+      "name": "exportName",
+      "value": "Dışa aktar"
+    },
+    {
+      "name": "importExport",
+      "value": "İçe/dışa aktar"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "İçe aktarma URI'si ayrıştırılamadı"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Bu kart bulunamadı"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s barkod görüntüsü"
+    },
+    {
+      "name": "cardId",
+      "value": "Kart numarası"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Önce bir kart ekleyin"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kart kısayolu"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Barkod tara"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Kart ekle"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Kartı düzenle"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Gönder…"
+    },
+    {
+      "name": "share",
+      "value": "Paylaş"
+    },
+    {
+      "name": "ok",
+      "value": "Tamam"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Bu kart kalıcı olarak silinsin mi?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Kartı sil"
+    },
+    {
+      "name": "confirm",
+      "value": "Doğrula"
+    },
+    {
+      "name": "delete",
+      "value": "Sil"
+    },
+    {
+      "name": "edit",
+      "value": "Düzenle"
+    },
+    {
+      "name": "save",
+      "value": "Kaydet"
+    },
+    {
+      "name": "cancel",
+      "value": "İptal"
+    },
+    {
+      "name": "unstar",
+      "value": "Sık kullanılanlardan kaldır"
+    },
+    {
+      "name": "star",
+      "value": "Sık kullanılanlara ekle"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Barkod yok"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Barkod türü"
+    },
+    {
+      "name": "note",
+      "value": "Not"
+    },
+    {
+      "name": "storeName",
+      "value": "Ad"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Sonuç yok. Aramanızı değiştirmeyi deneyin."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Kart eklemek için + artı düğmesine tıklayın veya ⋮ menüsünden içe aktarın"
+    },
+    {
+      "name": "action_add",
+      "value": "Ekle"
+    },
+    {
+      "name": "action_search",
+      "value": "Ara"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sıralama ölçütü"
+    },
+    {
+      "name": "reverse",
+      "value": "…ters sırada"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Son kullanma tarihi"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "En son kullanılan"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Ad"
+    },
+    {
+      "name": "sort",
+      "value": "Sırala"
+    },
+    {
+      "name": "report_error",
+      "value": "Hata bildir"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Play'de"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Bu uygulamayı değerlendir"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "ve veri kullanımı"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHub'da"
+    },
+    {
+      "name": "source_repository",
+      "value": "Kaynak deposu"
+    },
+    {
+      "name": "license",
+      "value": "Lisans"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Bu uygulamayı çevirmeye yardımcı olun"
+    },
+    {
+      "name": "credits",
+      "value": "Emeği Geçenler"
+    },
+    {
+      "name": "version_history",
+      "value": "Sürüm geçmişi"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Dışa aktarmanızı korumak için bir parola belirleyin (isteğe bağlı)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Parola girin"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Bazı kartlar oluşturun ve ardından bunları buradaki gruba atayın"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Grup adı zaten kullanılıyor"
+    },
+    {
+      "name": "editGroup",
+      "value": "Grup düzenleniyor: %s"
+    },
+    {
+      "name": "group_edit",
+      "value": "Grubu Düzenle"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Grup adı boş olamaz"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grup güncellendi"
+    },
+    {
+      "name": "selectColor",
+      "value": "Renk seç"
+    },
+    {
+      "name": "setIcon",
+      "value": "Küçük resim ayarla"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblate'de"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Kart seç"
+    },
+    {
+      "name": "options",
+      "value": "Seçenekler"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Bilgileri göster"
+    },
+    {
+      "name": "starred",
+      "value": "Yıldızlı"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Koyu tema için saf siyah arka plan"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Destek talep etmek istiyorsanız, aşağıdaki bilgileri ekleyin:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Çoğalt"
+    },
+    {
+      "name": "unarchive",
+      "value": "Arşivden çıkar"
+    },
+    {
+      "name": "archived",
+      "value": "Kart arşivlendi"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kart arşivden çıkarıldı"
+    },
+    {
+      "name": "archive",
+      "value": "Arşivle"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Desteklenen bir resim seçici bulunamadı"
+    },
+    {
+      "name": "previousCard",
+      "value": "Önceki"
+    },
+    {
+      "name": "nextCard",
+      "value": "Sonraki"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Önce bir web tarayıcısı kurun"
+    },
+    {
+      "name": "welcome",
+      "value": "Catima'ya Hoş Geldiniz"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Resim dosyası alınamadı"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Barkodları taramak için Catima'nın kameranıza erişmesi gerekecektir. İzin ayarlarınızı değiştirmek için buraya dokunun."
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Geçerli bakiye: %s"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Miktarı girin"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Ne kadar harcadınız veya aldınız?"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Yeni bakiye: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Kameraya erişilemedi"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Bakiyeyi güncelle"
+    },
+    {
+      "name": "importCards",
+      "value": "Kartları içe aktar"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Bu eylem için depolama alanını okuma izni gerekiyor…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Bu eylem için kameraya erişim izni gerekiyor…"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Geçerlilik başlangıcı tarihini seç"
+    },
+    {
+      "name": "anyDate",
+      "value": "Herhangi bir tarih"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Geçerlilik başlangıcı"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "%s tarihinden itibaren geçerlidir"
+    },
+    {
+      "name": "height",
+      "value": "Yükseklik"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Arka resme geç"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Barkoda geç"
+    },
+    {
+      "name": "donate",
+      "value": "Bağış yap"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Ön resme geç"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Barkod yüksekliğini ayarla"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Küçük resmi düzenlemek için uzun basın"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Küçük resmin altında adı göster"
+    },
+    {
+      "name": "show_note",
+      "value": "Notu göster"
+    },
+    {
+      "name": "show_balance",
+      "value": "Bakiyeyi göster"
+    },
+    {
+      "name": "show_validity",
+      "value": "Geçerliliği göster"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catima kartlarını oku"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Catima kartlarınızı ve tüm detaylarını, notlar ve resimler de dahil olmak üzere okuyun"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Ekran zaman aşımını bir kart görüntülerken uzat"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Gadgetbridge ile eşzamanla"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Bazı tarayıcıların çalışması için gereklidir"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Bir kartı görüntülerken ekran kilidini atla"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Gadgetbridge uygulamasının kartlarınızı desteklenen saatlerle eşzamanlamasına izin verir"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Genel"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Gizlilik"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "OLED ekranlarda güç kullanımını düşürür"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kart görünümü"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Telif hakkı © Sylvia van Os ve katkıda bulunanlar"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Görüntüleme seçenekleri"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Arşivlenen kartları göster"
+    },
+    {
+      "name": "view_online",
+      "value": "Çevrim içi görüntüle"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kart numarası boş olamaz"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Geçersiz bakiye"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Farklı bir şekilde kart ekleyin"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Kartınızdaki ID numarasını veya metni girin ve kartınızdakine benzeyen barkoda basın."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Diğer seçenekler"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Kartınızdaki ID numarasını veya metni girin"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Barkodsuz bir kart ekle"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Alan boş olamaz"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "continue_",
+      "value": "Devam et"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Tarama yapılması tavsiye edilir"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Bazı kartta barkod değeri kartta yazan sayıdan farklıdır. Bu nedenle, bir barkodu elle girmek her zaman işe yaramayabilir. Bunun yerine barkodu kameranızla taramanız tavsiye edilir. Yine de devam etmek istiyor musunuz?"
+    },
+    {
+      "name": "spend",
+      "value": "Harca"
+    },
+    {
+      "name": "receive",
+      "value": "Al"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Geçersiz miktar"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Dosya okunamadı"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Desteklenen dosya yöneticisi bulunamadı"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "PDF dosyası seç"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Bulunan barkodlardan hangisini kullanmak istiyorsunuz?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Sayfa %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Aygıtınızda kamera yok gibi görünüyor. Eğer varsa, aygıtı yeniden başlatmayı deneyin. Aksi takdirde, barkodu başka bir şekilde eklemek için aşağıdaki daha fazla seçenek düğmesini kullanın."
+    },
+    {
+      "name": "importCancelled",
+      "value": "İçe aktarma iptal edildi"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Dışa aktarma iptal edildi"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Ön resmi kullan"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Arka resmi kullan"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Hangi kartın görüntüleneceğini değiştirmek için ses düğmelerini kullanın"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Ses düğmelerini kullanarak kartları değiştir"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kartları gözden geçir"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Yatay alan modundaki sutunlar"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Otomatik"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Portre modundaki sutunlar"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Bu dosya desteklenmiyor"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Bir hata oluştu"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Bir Passbook dosyası seçin (.pkpass)"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "İtibaren geçerli"
+    },
+    {
+      "name": "width",
+      "value": "Genişlik"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Barkod genişliğini ayarla"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kart listesi"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Catima'ya sadakat kartları eklediğinizde, burada gözükecekler. Eğer kartlarınız varsa, arşivlemediğinizden emin olun."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kart %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kart %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Lütfen cihazı döndürme, bu işlemi iptal edecektir"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Üzgünüz, fakat %s çöktü. Lütfen bunu çözmemize yardım etmek için bize bir hata raporu gönderin."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Mümkünse lütfen ne yaptığınızla ilgili daha fazla detay ekleyin:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s çökme raporu"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Etkinleştirildiğinde, bir çökmeyi şikayet etmeniz istenecektir. Çökme raporları hiç bir zaman otomatik olarak gönderilmez."
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Çökme bildirimlerini göndermeyi iste"
+    },
+    {
+      "name": "copy_value",
+      "value": "Değeri kopyala"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Panoya kopyalandı"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Değer bulunamadı"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Barkod kodlaması"
+    },
+    {
+      "name": "back",
+      "value": "Geri"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC'yi duraklat"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Kart görüntülenirken NFC ödemelerinin tetiklenmesini önlemek için NFC işlevini duraklatır"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC duraklatıldı"
+    },
+    {
+      "name": "change_settings",
+      "value": "Ayarları değiştir"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "NFC duraklatılamadı"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "En son eklenen"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Ön görüntüyü yakınlaştır"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Arka görüntüyü yakınlaştır"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Kart numarasını göster"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Resim galerisinde aç"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Wear OS ile eşzamanla"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Wear OS yardımcı uygulamasının Bluetooth üzerinden kartlarınızı okumasına izin verir"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima, Wear OS akıllı saatinizle eşzamanlama için reddettiğiniz izinlere ihtiyaç duyuyor"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "İzin verilen Wear OS aygıtları"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Bluetooth üzerinden eşzamanlanmasına izin verilen aygıtları yönetin"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "İzin verilen aygıt yok"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Engellenen Wear OS aygıtları"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Engellenen Wear OS aygıtlarını yönetin"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Engellenen aygıt yok"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Aygıt kaldırılsın mı?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "%1$s Catima'dan kaldırılsın mı? Artık kartlarınızı eşzamanlayamayacak."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "%1$s engellenen listesinden kaldırılsın mı? Tekrar erişim isteğinde bulunabilecek."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Kaldır"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Aygıtı kaldırmak için üzerine dokunun."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS aygıt eşleştirmesi"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS aygıtı eşzamanlamak istiyor"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "%1$s için kartlarınıza erişim izni verilsin mi?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "İzin ver"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Engelle"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s artık eşzamanlayabilir."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s engellendi."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "%1$s için yeni yetkilendirme isteği"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Bu aygıt daha önce yetkilendirildi, ancak şu anda farklı bir kimlik belirteci sunuyor. Bu durum, Wear OS uygulamasının yeniden kurulması veya verilerinin silinmesi durumunda ortaya çıkar. Ayrıca, bir Bluetooth MAC sahteciliği girişimi olduğunu da gösterebilir.\n\nYalnızca bu saatte Catima Wear OS uygulamasını yakın zamanda yeniden kurduysanız kabul edin."
+    },
+    {
+      "name": "open_settings",
+      "value": "Ayarları aç"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS yardımcısı"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS eşzamanlaması etkin"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Akıllı saat desteği"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Wear OS eşzamanlama hizmeti başlatılamadı"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS eşzamanlaması önemli hata"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android, Wear OS hizmetinin başlatılmasını engelledi"
+    }
+  ]
+}

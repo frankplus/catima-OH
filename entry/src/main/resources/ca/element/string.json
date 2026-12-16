@@ -1,0 +1,1008 @@
+{
+  "string": [
+    {
+      "name": "groups",
+      "value": "Grups"
+    },
+    {
+      "name": "action_add",
+      "value": "Afegeix"
+    },
+    {
+      "name": "save",
+      "value": "Desa"
+    },
+    {
+      "name": "edit",
+      "value": "Edita"
+    },
+    {
+      "name": "delete",
+      "value": "Elimina"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirma"
+    },
+    {
+      "name": "ok",
+      "value": "D'acord"
+    },
+    {
+      "name": "importExport",
+      "value": "Importa/exporta"
+    },
+    {
+      "name": "exportName",
+      "value": "Exporta"
+    },
+    {
+      "name": "action_search",
+      "value": "Cerca"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Elimina la targeta"
+    },
+    {
+      "name": "welcome",
+      "value": "Benvingut a Catima"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Fes clic al botó mes + per afegir una targeta, o importa des del menú ⋮"
+    },
+    {
+      "name": "photos",
+      "value": "Fotos"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "moveDown",
+      "value": "Baixar abaix"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Setejar la imatge posterior"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Imatge Frontal"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Setegi el password per tal de protegir l'exportació (opcional)"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "No s'ha pogut generar una URL per compartir. Siusplau reporti-ho."
+    },
+    {
+      "name": "unarchive",
+      "value": "Desarxivar"
+    },
+    {
+      "name": "on_google_play",
+      "value": "al Google Play"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Idioma"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "El camp no pot estar buit"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os i col·laboradors"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os i col·laboradors"
+    },
+    {
+      "name": "app_license",
+      "value": "Programari lliure Copyleft, licència GPLv3+"
+    },
+    {
+      "name": "app_resources",
+      "value": "Recursos de tercers: %s"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatura"
+    },
+    {
+      "name": "starImage",
+      "value": "Estrella de preferides"
+    },
+    {
+      "name": "settings",
+      "value": "Configuració"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Tema clar"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Tema de sistema"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tema Fosc"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Permet altres apps a accedir a les meves dades"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Desactiva el bloqueix la pantalla mentre es visualitza la targeta"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Les aplicacions han de seguir demanant permís per tenir-hi accés"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Sortir"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Vols sortir sense grabar?"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Introdueixi el password"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Encendre el llum flash"
+    },
+    {
+      "name": "translate_platform",
+      "value": "a la Pàgina Web"
+    },
+    {
+      "name": "report_error",
+      "value": "Informar un Error"
+    },
+    {
+      "name": "archived",
+      "value": "Targeta arxivada"
+    },
+    {
+      "name": "reverse",
+      "value": "...en ordre invers"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Pulsa llarg per editar la miniatura"
+    },
+    {
+      "name": "show_note",
+      "value": "Mostrar nota"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Recomenem escanejar"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "En algunes targetes el valor imprès en la targeta no correspon amb el codi registrat en el codi de barres. Per això, introduint manualment el codi pot no funcionar en alguns casos. Recomanem sempre que sigui possible escanejar la targeta amb la càmera. Vol igualment continuar la edició manual?"
+    },
+    {
+      "name": "continue_",
+      "value": "Continuar"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "La informació serà escrita al lloc de la seva elecció"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importar desde el sistema de fitxers"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Desde el sistema de fitxers"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Selecciona el codi de barres"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Dades importades correctament"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Dades exportades correctament"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "No s'ha pogut obrir el gestor de fitxers"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Mostrar informació"
+    },
+    {
+      "name": "version_history",
+      "value": "Històric de versions"
+    },
+    {
+      "name": "sort_by",
+      "value": "Ordenar per"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Per les més utilitzades"
+    },
+    {
+      "name": "options",
+      "value": "Opcions"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Escull un fitxer especific del sistema de fitxers"
+    },
+    {
+      "name": "no",
+      "value": "No"
+    },
+    {
+      "name": "sort",
+      "value": "Ordenar"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Ha fallat l'obtenció del fitxer d'imatge"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privacitat"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importació anulada"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Exportació cancelada"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Crea algunes targetes i després asigna-les en al grup aquí"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "No hi ha resultats. Prova de modificar la cerca."
+    },
+    {
+      "name": "storeName",
+      "value": "Nom"
+    },
+    {
+      "name": "note",
+      "value": "Nota"
+    },
+    {
+      "name": "cardId",
+      "value": "Id. de la Targeta"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tipus de codi de barres"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Sense codi de barres"
+    },
+    {
+      "name": "yes",
+      "value": "Si"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Seleccioni un PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "No s'ha pogut llegir el fitxer"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "No s'ha pogut trobar un gestor de fitxers compatible"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Quin dels següents codis de barres prefereix utilitzar?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Pàgina %d"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Vull compartir una targeta amb tu"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Fer una foto"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Ajuda a traduïr aquesta app"
+    },
+    {
+      "name": "license",
+      "value": "Llicència"
+    },
+    {
+      "name": "credits",
+      "value": "Crèdits"
+    },
+    {
+      "name": "unarchived",
+      "value": "Targeta desarxivades"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "No s'ha pogut trobar una aplicació de galeria de fotos"
+    },
+    {
+      "name": "previousCard",
+      "value": "Anterior"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Instali un navegador abans"
+    },
+    {
+      "name": "importCards",
+      "value": "Importar targetes"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Quan ha gastat o ha rebut?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Introdueixi quantitat"
+    },
+    {
+      "name": "anyDate",
+      "value": "Qualsevol data"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Vàlid desde: %s"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Setejar l'alçada del codi de barres"
+    },
+    {
+      "name": "donate",
+      "value": "Donatiu"
+    },
+    {
+      "name": "receive",
+      "value": "Rebre"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Import invàlid"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Codi de barres %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Sobre %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versió: %s"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Alguns escàners ho necesiten"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Mantenir la pantalla encesa"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Desactiva el bloqueix de la pantalla mentre mostra una targeta"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Evita el bloqueix de la pantalla"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Introdueix el nom del grup"
+    },
+    {
+      "name": "group_edit",
+      "value": "Editar el Group"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "El nom del grup ha de contenir algun text"
+    },
+    {
+      "name": "all",
+      "value": "Totes"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Negre pur en el tema fosc"
+    },
+    {
+      "name": "selectColor",
+      "value": "Sel•leccioni el color"
+    },
+    {
+      "name": "setIcon",
+      "value": "Setegi la miniatura"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Fet possible per: %s"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Actualitzar el balanç"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nom"
+    },
+    {
+      "name": "archive",
+      "value": "Arxivar"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Balanç actual: %s"
+    },
+    {
+      "name": "height",
+      "value": "Alçada"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Canviar a la imatge posterior"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Canviar al codi de barres"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Mostrar el nom sota de la imatge en miniatura"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Veure la Targeta"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Introdueixi el nombre ID o text de la seva targeta"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID de la Targeta no pot estar buit"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Afegeix una targeta de forma diferent"
+    },
+    {
+      "name": "unstar",
+      "value": "Treure de les preferides"
+    },
+    {
+      "name": "star",
+      "value": "Afegir a les preferides"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel•la"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Vols eliminar de forma permanent aquesta targeta?"
+    },
+    {
+      "name": "share",
+      "value": "Compartir"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Enviar…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Editar targeta"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Afegir targeta"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Escanejar codi de barres"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Drecera a la targeta"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Afegeix primer una targeta"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "No s'ha pogut trobar aquesta targeta"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "No s'ha pogut analitzar l'URI d'importació"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Utilitza els botons de volum per canviar la targeta que es mostra"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Ha canviat el valor ID. Vol actualitzar també el codi de barres per uter utilitzar el mateix valor?"
+    },
+    {
+      "name": "starred",
+      "value": "Preferides"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Vols eliminar aquest grup?"
+    },
+    {
+      "name": "removeImage",
+      "value": "Eliminar imatge"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Llibreries de tercers: %s"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Màxima iluminació"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Introdueixi el ID de la targeta manualment i trii un codi de barres que s'assembli al de la seva targeta."
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Valora aquesta app"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Introdueixi el password"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Imatge posterior"
+    },
+    {
+      "name": "source_repository",
+      "value": "Repositori font"
+    },
+    {
+      "name": "on_github",
+      "value": "al Github"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Si vol demanar suport tècnic, inclogui la següent informació:"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Nou balanç: %s"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Perdoni, alguna cosa ha anat malament, siusplau torni-ho a provar..."
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Utilitzar la imatge posterior"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Valid desde"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Expiració"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "i us de dades"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Sel•leccioni una targeta"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplicar"
+    },
+    {
+      "name": "nextCard",
+      "value": "Següent"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Vàlid desde"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Esculli una data inicial vàlida"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Canviar a la imatge frontal"
+    },
+    {
+      "name": "show_balance",
+      "value": "Mostrar balanç"
+    },
+    {
+      "name": "show_validity",
+      "value": "Mostrar la validesa"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Vista de targetes"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Columnes en mode vertical"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Columnes en mode apaisat"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automàtic"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "General"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Mostrar opcions"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Mostrar targetes arxivades"
+    },
+    {
+      "name": "view_online",
+      "value": "Vista online"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Més opcions"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Afegeix una targeta sebse codi de barres"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "El seu dispositiu sembla que no té càmera. Si realment en té, provi a reiniciar el dispositiu. Sino utilitzi el botó Més opcions i introdueixi el codi de barres d'una altra manera."
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Utilitzar la imatge frontal"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Seleccioni el fitxer Passbook (.pkpass)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Aquest fitxer no està soportat"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Canviar les targetes al prèmer els botons de volum"
+    },
+    {
+      "name": "noGroups",
+      "value": "Feu clic al botó + més per aferir grups pre categoritzar"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Aquest grup està buit"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Ja existeix un grup amb aquest nom"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grup actualitzat"
+    },
+    {
+      "name": "moveUp",
+      "value": "Pujar amunt"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Actualitzar el valor del codi de barres?"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Apagar el llum Flash"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Redueix l'ús de la bateria en pantalles OLED"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Idioma del sistema"
+    },
+    {
+      "name": "spend",
+      "value": "Gastar"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Fer una còpia de seguretat de les dades permet moure-les a un altre dispositiu"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importat"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "La importació ha fallat"
+    },
+    {
+      "name": "importFailed",
+      "value": "No s'ha pogut realitzar la importació"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportat"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "L'exportació ha fallat"
+    },
+    {
+      "name": "exportFailed",
+      "value": "No s'ha pogut realitzar l'exportació"
+    },
+    {
+      "name": "importing",
+      "value": "Important…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportant…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Cal permís per llegir l'emmagatzematge per a aquesta acció…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Cal permís per accedir a la càmera per a aquesta acció…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Legeix targetes Catima"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "llegeix les teves targetes Catima i tots els seus detalls, incloses notes i imatges"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "No s'ha pogut accedir a la càmera"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Per escanejar codis de barres, Catima necessitarà accés a la teva càmera. Toca aquí per canviar la configuració dels permisos."
+    },
+    {
+      "name": "about",
+      "value": "Sobre"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Clauer basat en na Loyalty Card Keychain\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "addManually",
+      "value": "Introduïu el codi de barres manualment"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Seleccioneu una imatge de la galeria"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grups: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "Editeu el grup: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Caduca el: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Caducat el: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "card",
+      "value": "Targeta"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Editeu el codi de barres"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Data de caducitat"
+    },
+    {
+      "name": "never",
+      "value": "Mai"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Trieu la data de caducitat"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Moveu el codi de barres a la part superior de la pantalla"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "No s'ha trobat cap codi de barres"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "No s'ha pogut llegir la imatge"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Parar NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Parar NFC per tal de prevenir pagaments per NFC mentre es mostra la targeta"
+    },
+    {
+      "name": "currency",
+      "value": "Moneda"
+    },
+    {
+      "name": "points",
+      "value": "Punts"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Import invàlid"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importar dades desde"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Politica de privacitat"
+    },
+    {
+      "name": "accept",
+      "value": "Acceptar"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importar desde Catima"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Per importar sel•lecciona el fitxer generat desde Catima.\nCrea el document desde el menú importar/exportar desde una altra aplicació Catima, clicant Exportar."
+    },
+    {
+      "name": "importFidme",
+      "value": "Importar desde FidMe"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importar desde Loyalty Card Keychain"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importar desde Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Valor de codi de barres"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "El mateix que ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Dedar el valor del codi de barres"
+    }
+  ]
+}

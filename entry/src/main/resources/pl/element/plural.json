@@ -1,0 +1,172 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d karta"
+        },
+        {
+          "quantity": "few",
+          "value": "%d karty"
+        },
+        {
+          "quantity": "many",
+          "value": "%d kart"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kart"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Usunąć tą %d kartę permamentnie?"
+        },
+        {
+          "quantity": "few",
+          "value": "Usunąć te %d karty permamentnie?"
+        },
+        {
+          "quantity": "many",
+          "value": "Usunąć tych %d kart permamentnie?"
+        },
+        {
+          "quantity": "other",
+          "value": "Usunąć tych %d kart permamentnie?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Usuń %d kartę"
+        },
+        {
+          "quantity": "few",
+          "value": "Usuń %d karty"
+        },
+        {
+          "quantity": "many",
+          "value": "Usuń %d kart"
+        },
+        {
+          "quantity": "other",
+          "value": "Usuń %d kart"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d zaznaczona"
+        },
+        {
+          "quantity": "few",
+          "value": "%d zaznaczone"
+        },
+        {
+          "quantity": "many",
+          "value": "%d zaznaczonych"
+        },
+        {
+          "quantity": "other",
+          "value": "%d zaznaczonych"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punkt"
+        },
+        {
+          "quantity": "few",
+          "value": "%s punkty"
+        },
+        {
+          "quantity": "many",
+          "value": "%s punkty"
+        },
+        {
+          "quantity": "other",
+          "value": "%s punkty"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d karta (%2$d zarchiwizowana)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d karty (%2$d zarchwizowane)"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d kart (%2$d zarchwizowanych)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kart (%2$d zarchwizowanych)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d urządzenie dozwolone"
+        },
+        {
+          "quantity": "few",
+          "value": "%d urządzenia dozwolone"
+        },
+        {
+          "quantity": "many",
+          "value": "%d urządzeń dozwolonych"
+        },
+        {
+          "quantity": "other",
+          "value": "%d urządzeń dozwolonych"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d urządzenie zablokowane"
+        },
+        {
+          "quantity": "few",
+          "value": "%d urządzenia zablokowane"
+        },
+        {
+          "quantity": "many",
+          "value": "%d urządzeń zablokowanych"
+        },
+        {
+          "quantity": "other",
+          "value": "%d urządzeń zablokowanych"
+        }
+      ]
+    }
+  ]
+}

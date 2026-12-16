@@ -1,0 +1,106 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Șterge %d card"
+        },
+        {
+          "quantity": "few",
+          "value": "Ștergere %d carduri"
+        },
+        {
+          "quantity": "other",
+          "value": "Ștergere %d carduri"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d card (%2$d arhivat)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d carduri (%2$d arhivate)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d de carduri (%2$d arhivate)"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Ștergeți acest %d card permanent?"
+        },
+        {
+          "quantity": "few",
+          "value": "Ștergeți aceste %d carduri permanent?"
+        },
+        {
+          "quantity": "other",
+          "value": "Ștergeți %d cardurile permanent?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d card"
+        },
+        {
+          "quantity": "few",
+          "value": "%d carduri"
+        },
+        {
+          "quantity": "other",
+          "value": "%d de carduri"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d selectat"
+        },
+        {
+          "quantity": "few",
+          "value": "%d selectate"
+        },
+        {
+          "quantity": "other",
+          "value": "%d selectate"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punct"
+        },
+        {
+          "quantity": "few",
+          "value": "%s puncte"
+        },
+        {
+          "quantity": "other",
+          "value": "%s de puncte"
+        }
+      ]
+    }
+  ]
+}

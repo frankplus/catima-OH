@@ -1,0 +1,130 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d картка"
+        },
+        {
+          "quantity": "few",
+          "value": "%d картки"
+        },
+        {
+          "quantity": "many",
+          "value": "%d карток"
+        },
+        {
+          "quantity": "other",
+          "value": "%d карток"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Обрано: %d"
+        },
+        {
+          "quantity": "few",
+          "value": "Обрані: %d"
+        },
+        {
+          "quantity": "many",
+          "value": "Обрано: %d"
+        },
+        {
+          "quantity": "other",
+          "value": "Обрано: %d"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Видалити %d картку"
+        },
+        {
+          "quantity": "few",
+          "value": "Видалити %d картки"
+        },
+        {
+          "quantity": "many",
+          "value": "Видалити %d карток"
+        },
+        {
+          "quantity": "other",
+          "value": "Видалити %d карток"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Видалити цю %d картку назавжди?"
+        },
+        {
+          "quantity": "few",
+          "value": "Видалити ці %d картки назавжди?"
+        },
+        {
+          "quantity": "many",
+          "value": "Видалити ці %d карток назавжди?"
+        },
+        {
+          "quantity": "other",
+          "value": "Видалити ці %d карток назавжди?"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s бал"
+        },
+        {
+          "quantity": "few",
+          "value": "%s бали"
+        },
+        {
+          "quantity": "many",
+          "value": "%s балів"
+        },
+        {
+          "quantity": "other",
+          "value": "%s балів"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d картка (%2$d архівована)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d картки (%2$d архівовано)"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d карток (%2$d архівовано)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d карток (%2$d архівовано)"
+        }
+      ]
+    }
+  ]
+}

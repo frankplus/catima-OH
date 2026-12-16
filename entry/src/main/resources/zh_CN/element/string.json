@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "groupsList",
+      "value": "组：%s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "第三方程序库：%s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "版本：%s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "关于 %s"
+    },
+    {
+      "name": "card",
+      "value": "卡片"
+    },
+    {
+      "name": "addManually",
+      "value": "手动输入卡号"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "系统设置"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "使用文件系统"
+    },
+    {
+      "name": "unstar",
+      "value": "从收藏中移除"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "我想和你分享一些卡片"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "该值对所选条形码类型无效"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "此条形码类型尚无法显示。较新版本的应用程序可能提供支持。"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "设置条形码值"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "与卡号相同"
+    },
+    {
+      "name": "barcodeId",
+      "value": "条形码值"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "选择 Voucher Vault 导出文件进行导入。 \n先在 Voucher Vault 中按下“导出”来创建此文件。"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "从 Voucher Vault 导入"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "选择 Loyalty Card Keychain 导出文件来导入。 \n先在 Loyalty Card Keychain 的 “导入/导出” 菜单中按“导出”。"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "从 Loyalty Card Keychain 导入"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "选择 Fidme 导出文件进行导入，之后再手动选择条码类型。 \n创建 Fidme 配置的导出文件，方法是选择“数据保护”，然后按“提取我的数据”。"
+    },
+    {
+      "name": "importFidme",
+      "value": "从 FidMe 导入"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "选择 Catima 导出文件来导入。 \n先按另一个 Catima 应用的导入/导出菜单中“导出”来创建文件。"
+    },
+    {
+      "name": "importCatima",
+      "value": "从 Catima 导入"
+    },
+    {
+      "name": "accept",
+      "value": "接受"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "隐私政策"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "会员卡卡包"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "数据导入源"
+    },
+    {
+      "name": "points",
+      "value": "积分"
+    },
+    {
+      "name": "currency",
+      "value": "货币"
+    },
+    {
+      "name": "balance",
+      "value": "余额"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "无法读取图像"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "未找到条形码"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "将条形码移到屏幕的顶部"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "选择到期日"
+    },
+    {
+      "name": "never",
+      "value": "从不"
+    },
+    {
+      "name": "expiryDate",
+      "value": "过期时间"
+    },
+    {
+      "name": "editBarcode",
+      "value": "编辑条形码"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "余额：%s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "过期：%s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "过期: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "从相册中选择图片"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "不保存就离开吗？"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "退出"
+    },
+    {
+      "name": "moveDown",
+      "value": "向下移"
+    },
+    {
+      "name": "moveUp",
+      "value": "向上移"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "打开文件管理器失败了"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "删除群组？"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "noGroups",
+      "value": "单击 “+ ” 按钮添加分组进行分类"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "输入组名"
+    },
+    {
+      "name": "groups",
+      "value": "组"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "已导出数据"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "已导入数据"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "我想和你分享一张卡"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "显示在锁屏上方"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "保持屏幕常亮"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "提高屏幕亮度"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "暗色"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "浅色"
+    },
+    {
+      "name": "settings_theme",
+      "value": "主题"
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "缩略图"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "选择条码"
+    },
+    {
+      "name": "app_resources",
+      "value": "第三方资源：%s"
+    },
+    {
+      "name": "app_license",
+      "value": "本软件为自由软件，使用 GPLv3+ 许可证"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "基于 Loyalty Card Keychain\n\nCopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "about",
+      "value": "关于"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "请从文件系统选择文件"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "从文件系统导入"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "导出的数据将储存至你选择的位置"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "无法访问相机"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Catima 需要访问您的相机来扫描条形码，轻触这里以更改您的权限设置。"
+    },
+    {
+      "name": "exporting",
+      "value": "导出中……"
+    },
+    {
+      "name": "importing",
+      "value": "导入中……"
+    },
+    {
+      "name": "exportFailed",
+      "value": "无法导出卡片"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "导出失败"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "导出成功"
+    },
+    {
+      "name": "importFailed",
+      "value": "无法导入卡片"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "导入失败"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "导入成功"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "备份你的数据以允许将其移动到另一个设备上"
+    },
+    {
+      "name": "exportName",
+      "value": "导出"
+    },
+    {
+      "name": "importExport",
+      "value": "导入/导出"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "无法解析导入 URI"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "找不到卡片"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "请先添加一张卡片"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "卡片快捷键"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "编辑卡片"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "添加卡片"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "扫描条码"
+    },
+    {
+      "name": "sendLabel",
+      "value": "发送……"
+    },
+    {
+      "name": "share",
+      "value": "分享"
+    },
+    {
+      "name": "ok",
+      "value": "确定"
+    },
+    {
+      "name": "confirm",
+      "value": "确认"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "edit",
+      "value": "编辑"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "star",
+      "value": "添加到收藏"
+    },
+    {
+      "name": "noBarcode",
+      "value": "无条形码"
+    },
+    {
+      "name": "barcodeType",
+      "value": "条形码类型"
+    },
+    {
+      "name": "cardId",
+      "value": "卡号"
+    },
+    {
+      "name": "note",
+      "value": "备注"
+    },
+    {
+      "name": "storeName",
+      "value": "名称"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "没有结果。试试其他关键字。"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "点击“+”加号按钮来添加卡片，或者从 ⋮ 菜单导入"
+    },
+    {
+      "name": "action_add",
+      "value": "添加"
+    },
+    {
+      "name": "action_search",
+      "value": "搜索"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "确定要永久删除此卡？"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "移除卡片"
+    },
+    {
+      "name": "starImage",
+      "value": "收藏夹星星"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "关上手电筒"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "开启手电筒"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "无法生成可分享的URL"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "请输入密码"
+    },
+    {
+      "name": "no",
+      "value": "否"
+    },
+    {
+      "name": "yes",
+      "value": "是"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "您改变了卡片的ID。是否需要同时更新条形码，以使用相同的值？"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "是否要更新条形码的值？"
+    },
+    {
+      "name": "takePhoto",
+      "value": "拍照"
+    },
+    {
+      "name": "removeImage",
+      "value": "移除图像"
+    },
+    {
+      "name": "setBackImage",
+      "value": "设置背面图像"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "设置正面图像"
+    },
+    {
+      "name": "photos",
+      "value": "照片"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "背面图像"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "正面图像"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "创建一些卡片并分配到这个卡组中"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s型条码图像"
+    },
+    {
+      "name": "group_edit",
+      "value": "编辑组"
+    },
+    {
+      "name": "settings_locale",
+      "value": "语言"
+    },
+    {
+      "name": "setIcon",
+      "value": "设置缩略图"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "纯黑色背景的深色主题"
+    },
+    {
+      "name": "translate_platform",
+      "value": "在Weblate上"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "显示信息"
+    },
+    {
+      "name": "options",
+      "value": "选项"
+    },
+    {
+      "name": "source_repository",
+      "value": "源码库"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "请求帮助时，请填写下列信息："
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "输入密码"
+    },
+    {
+      "name": "sort",
+      "value": "排序"
+    },
+    {
+      "name": "version_history",
+      "value": "历史版本"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "给这个应用评分"
+    },
+    {
+      "name": "on_google_play",
+      "value": "在Google Play上"
+    },
+    {
+      "name": "report_error",
+      "value": "报告错误"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "选择一张卡片"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "组名已在使用中"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "组名不可为空"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "最近使用"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "名称"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "帮助翻译此应用"
+    },
+    {
+      "name": "reverse",
+      "value": "倒序"
+    },
+    {
+      "name": "sort_by",
+      "value": "排序方式"
+    },
+    {
+      "name": "selectColor",
+      "value": "选择颜色"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "到期日"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "该组是空的"
+    },
+    {
+      "name": "on_github",
+      "value": "在GitHub上"
+    },
+    {
+      "name": "group_updated",
+      "value": "群组已更新"
+    },
+    {
+      "name": "editGroup",
+      "value": "编辑组：%s"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "系统"
+    },
+    {
+      "name": "exportPassword",
+      "value": "设置密码来保护导出的内容（可选）"
+    },
+    {
+      "name": "app_contributors",
+      "value": "因他们而存在: %s"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "和数据使用方法"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "找不到支持的图片选择应用"
+    },
+    {
+      "name": "previousCard",
+      "value": "前一张"
+    },
+    {
+      "name": "nextCard",
+      "value": "下一张"
+    },
+    {
+      "name": "license",
+      "value": "许可证"
+    },
+    {
+      "name": "credits",
+      "value": "鸣谢"
+    },
+    {
+      "name": "starred",
+      "value": "已收藏"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "创建副本"
+    },
+    {
+      "name": "archive",
+      "value": "归档"
+    },
+    {
+      "name": "unarchive",
+      "value": "移出归档"
+    },
+    {
+      "name": "archived",
+      "value": "卡片已归档"
+    },
+    {
+      "name": "unarchived",
+      "value": "卡片未归档"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "先安装一个浏览器"
+    },
+    {
+      "name": "welcome",
+      "value": "欢迎使用Catima"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "输入金额"
+    },
+    {
+      "name": "importCards",
+      "value": "导入卡"
+    },
+    {
+      "name": "updateBalance",
+      "value": "更新余额"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "你支出或者收到了多少钱？"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "当前余额：%s"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "无法检索图像文件"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "新余额：%s"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "此操作所需的读取存储空间的权限……"
+    },
+    {
+      "name": "validFromDate",
+      "value": "有效期自"
+    },
+    {
+      "name": "anyDate",
+      "value": "任何日期"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "选择有效日期"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "有效期自: %s"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "此操作所需的访问相机的权限……"
+    },
+    {
+      "name": "height",
+      "value": "高度"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "选择正面图像"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "选择背面图像"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "选择条形码"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "设置条形码高度"
+    },
+    {
+      "name": "donate",
+      "value": "捐赠"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "长按可编辑缩略图"
+    },
+    {
+      "name": "show_note",
+      "value": "显示备注"
+    },
+    {
+      "name": "show_balance",
+      "value": "显示余额"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "在图像缩略图下方显示名称"
+    },
+    {
+      "name": "show_validity",
+      "value": "显示有效性"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "读取 Catima 卡"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "允许 Gadgetbridge 应用同步卡片到支持的手表"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "与 Gadgetbridge 同步"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "读取你的 Catima 卡片及其所有细节，包括笔记和图像"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "在查看卡片时延长屏幕超时"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "减少 OLED 显示屏上的电池使用量"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "隐私"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "查看卡片时绕过屏幕锁"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "一些扫描仪工作所必需的"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "卡片视图"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "常规"
+    },
+    {
+      "name": "action_display_options",
+      "value": "显示选项"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "版权所有 © 2019–%d Sylvia van Os 及其贡献者们"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "显示已存档的卡片"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "版权所有 © Sylvia van Os 及其贡献者们"
+    },
+    {
+      "name": "view_online",
+      "value": "在线查看"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "卡片 ID 不能为空"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "无效余额"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "以不同方式添加卡片"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "输入卡片上的 ID 号或文本，并按下和你卡片上的条形码看上去差不多的条形码。"
+    },
+    {
+      "name": "action_more_options",
+      "value": "更多选项"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "输入卡片上的 ID 号或文本"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "不使用条形码添加卡片"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "字段不能为空"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "建议扫描"
+    },
+    {
+      "name": "continue_",
+      "value": "继续"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "某些卡片的二维码值和刻在卡上的数字并不一样。由于这个原因，手动输入二维码可能并不总是有用。这种情况下，建议你用相机扫描二维码。你仍要继续吗？"
+    },
+    {
+      "name": "receive",
+      "value": "接收"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "无效金额"
+    },
+    {
+      "name": "spend",
+      "value": "支出"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "无法读取文件"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "找不到支持的文件管理器"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "第 %d 页"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "选择 PDF 文件"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "找到的多个条形码中，你希望使用哪个？"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "你的设备似乎没有相机。如果的确如此，请尝试重启设备。否则，使用下方的“更多”按钮以另一种方式添加条形码。"
+    },
+    {
+      "name": "importCancelled",
+      "value": "取消了导入"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "取消了导出"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "使用正面图"
+    },
+    {
+      "name": "useBackImage",
+      "value": "使用背面图"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "用音量按钮切换卡片"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "是用音量按钮改变展示的卡片"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "卡片概览"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "自动"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "竖屏模式下的列数"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "横屏模式下的列数"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "选择 Passbook 文件（.pkpass/.pkpasses）"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "此文件不受支持"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "出错了"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "有效期开始日"
+    },
+    {
+      "name": "width",
+      "value": "宽度"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "设置条码宽度"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "卡片列表"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "在 Catima 中添加了一些会员卡后，它们会出现在这里。如果你有卡片，确保不是所有都已归档。"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "%d 卡"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "卡 %d （%s）"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "请不要旋转设备，这样做会取消操作"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "抱歉，但 %s崩溃了。请发送错误报告帮助修复这个问题。"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "如有可能，请添加崩溃发生时你在进行什么操作的更多细节："
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s 崩溃报告"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "请求发送崩溃报告"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "开启后，会在发生崩溃时请求报告崩溃。应用永远不会自动发送崩溃报告。"
+    },
+    {
+      "name": "copy_value",
+      "value": "复制值"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "已复制到剪贴板"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "没找到值"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "条形码编码"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "暂停 NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "暂停 NFC 防止在查看卡片时触发 NFC 支付"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC 已暂停"
+    },
+    {
+      "name": "change_settings",
+      "value": "更改设置"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "暂停 NFC 失败"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "最近添加"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "缩放正面图"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "缩放反面图"
+    },
+    {
+      "name": "show_card_id",
+      "value": "显示卡片 ID"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "在图库中打开"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "与 WearOS 同步"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "允许 WearOS 伴侣应用通过蓝牙读取你的卡片"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima 需要你拒绝的权限来和你的 Wear OS 智能手表同步"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "允许的 Wear OS 设备"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "管理允许经蓝牙同步的设备"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "没有允许的设备"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "阻止的 Wear OS 设备"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "管理阻止的 Wear OS 设备"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "无阻止的设备"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "删除设备？"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "从 Catima 删除 %1$s ？它将无法再和你的卡片同步。"
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "从拦截列表删除 %1$s ？它将能再次请求访问。"
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "删除"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "该设备先前已授权但现在提供了不同的身份令牌。重新安装 Wear OS 应用或应用数据被清除时可能发生这种情况。这种情况还可能表明存在蓝牙 MAC 伪造企图。\n\n除非你最近在这块手表上重新安装过 Catima Wear OS 应用，否则请不要接受。"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "轻触设备删除。"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS 设备配对"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS 设备想同步"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "允许 %1$s 访问你的卡片？"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "允许"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "拦截"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "已允许 %1$s 同步。"
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "已拦截 %1$s。"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "来自 %1$s 的新授权请求"
+    },
+    {
+      "name": "open_settings",
+      "value": "打开设置"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS 伴侣"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS 同步活跃"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "智能手表支持"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "未能启动 Wear OS 同步服务"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS 同步严重错误"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android 阻止了启动 Wear OS 服务"
+    },
+    {
+      "name": "view_more",
+      "value": "查看更多"
+    }
+  ]
+}

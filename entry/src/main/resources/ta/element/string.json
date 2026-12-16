@@ -1,0 +1,1116 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "கேட்டிமா"
+    },
+    {
+      "name": "action_search",
+      "value": "தேடல்"
+    },
+    {
+      "name": "action_add",
+      "value": "கூட்டு"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "ஒரு அட்டையைச் சேர்க்க + சேர் பொத்தானைக் சொடுக்கு செய்க அல்லது ⋮ பட்டியலிருந்து இறக்குமதி செய்"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "சில அட்டைகளை உருவாக்கி, பின்னர் அவற்றை இங்கே குழுவிற்கு ஒதுக்குங்கள்"
+    },
+    {
+      "name": "storeName",
+      "value": "பெயர்"
+    },
+    {
+      "name": "note",
+      "value": "குறிப்பு"
+    },
+    {
+      "name": "cardId",
+      "value": "அட்டை ஐடி"
+    },
+    {
+      "name": "barcodeType",
+      "value": "பார்கோடு வகை"
+    },
+    {
+      "name": "noBarcode",
+      "value": "பார்கோடு இல்லை"
+    },
+    {
+      "name": "star",
+      "value": "பிடித்தவைகளில் சேர்க்கவும்"
+    },
+    {
+      "name": "delete",
+      "value": "நீக்கு"
+    },
+    {
+      "name": "confirm",
+      "value": "உறுதிப்படுத்தவும்"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "இந்த அட்டையை நிரந்தரமாக நீக்கவா?"
+    },
+    {
+      "name": "ok",
+      "value": "சரி"
+    },
+    {
+      "name": "share",
+      "value": "பங்கு"
+    },
+    {
+      "name": "sendLabel",
+      "value": "அனுப்பு…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "அட்டையைத் திருத்து"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "அட்டை சேர்"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "பட்டைகோடு வருடு"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "அட்டை குறுக்குவழி"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "அந்த அட்டையைக் கண்டுபிடிக்க முடியவில்லை"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "இறக்குமதி முகவரியை அலச முடியவில்லை"
+    },
+    {
+      "name": "importExport",
+      "value": "இறக்குமதி/ஏற்றுமதி"
+    },
+    {
+      "name": "exportName",
+      "value": "ஏற்றுமதி"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "இறக்குமதி தோல்வியடைந்தது"
+    },
+    {
+      "name": "importFailed",
+      "value": "இறக்குமதியை செய்ய முடியவில்லை"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "ஏற்றுமதி"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "ஏற்றுமதி தோல்வியடைந்தது"
+    },
+    {
+      "name": "exportFailed",
+      "value": "ஏற்றுமதி செய்ய முடியவில்லை"
+    },
+    {
+      "name": "importing",
+      "value": "இறக்குமதி…"
+    },
+    {
+      "name": "exporting",
+      "value": "ஏற்றுமதி செய்கிறது…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "இந்த செயலுக்கு தேவையான சேமிப்பிடத்தைப் படிக்க அனுமதி…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "இந்த செயலுக்கு தேவையான கேமராவை அணுக அனுமதி…"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "நான் உங்களுடன் ஒரு அட்டையைப் பகிர விரும்புகிறேன்"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "இறக்குமதி செய்யப்பட்ட தரவு"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "தரவு ஏற்றுமதி செய்யப்பட்டது"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "குழு பெயரை உள்ளிடவும்"
+    },
+    {
+      "name": "groups",
+      "value": "குழுக்கள்"
+    },
+    {
+      "name": "group_edit",
+      "value": "குழு திருத்து"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "குழு பெயர் ஏற்கனவே பயன்பாட்டில் உள்ளது"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "குழு பெயர் காலியாக இருக்கக்கூடாது"
+    },
+    {
+      "name": "group_updated",
+      "value": "குழு புதுப்பிக்கப்பட்டது"
+    },
+    {
+      "name": "all",
+      "value": "அனைத்தும்"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "குழுவை நீக்கவா?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "கோப்பு மேலாளரைத் திறக்கமுடியவில்லை"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "வெளியேறு"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "சேமிக்காமல் விடலாமா?"
+    },
+    {
+      "name": "addManually",
+      "value": "பார்கோடு கைமுறையாக உள்ளிடவும்"
+    },
+    {
+      "name": "addFromImage",
+      "value": "கேலரியில் இருந்து ஒரு படத்தைத் தேர்ந்தெடுக்கவும்"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "பார்கோடு எதுவும் கிடைக்கவில்லை"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "படத்தைப் படிக்க முடியவில்லை"
+    },
+    {
+      "name": "balance",
+      "value": "இருப்பு"
+    },
+    {
+      "name": "currency",
+      "value": "நாணயம்"
+    },
+    {
+      "name": "importFidme",
+      "value": "FidMe இலிருந்து இறக்குமதி"
+    },
+    {
+      "name": "barcodeId",
+      "value": "பார்கோடு மதிப்பு"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "பின் படம்"
+    },
+    {
+      "name": "photos",
+      "value": "புகைப்படங்கள்"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "முன் படத்தை அமைக்கவும்"
+    },
+    {
+      "name": "setBackImage",
+      "value": "படத்தை அமைக்கவும்"
+    },
+    {
+      "name": "removeImage",
+      "value": "படத்தை அகற்று"
+    },
+    {
+      "name": "takePhoto",
+      "value": "புகைப்படம் எடுக்கவும்"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "OLED காட்சிகளில் பேட்டரி பயன்பாட்டைக் குறைக்கிறது"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "மண்டலம்"
+    },
+    {
+      "name": "selectColor",
+      "value": "வண்ணத்தைத் தேர்ந்தெடுக்கவும்"
+    },
+    {
+      "name": "setIcon",
+      "value": "சிறு உருவத்தை அமைக்கவும்"
+    },
+    {
+      "name": "sort",
+      "value": "வரிசைப்படுத்து"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "தகவலைக் காட்டு"
+    },
+    {
+      "name": "nextCard",
+      "value": "அடுத்தது"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "spend",
+      "value": "செலவு"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "இந்த கோப்பு ஆதரிக்கப்படவில்லை"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "பிழை ஏற்பட்டது"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "முடிவுகள் இல்லை. உங்கள் தேடலை மாற்ற முயற்சிக்கவும்."
+    },
+    {
+      "name": "edit",
+      "value": "தொகு"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "அட்டையை நீக்கு"
+    },
+    {
+      "name": "unstar",
+      "value": "பிடித்தவைகளிலிருந்து அகற்று"
+    },
+    {
+      "name": "cancel",
+      "value": "ரத்துசெய்"
+    },
+    {
+      "name": "save",
+      "value": "சேமி"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "முதலில் ஒரு அட்டையைச் சேர்க்கவும்"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "உங்கள் தரவைக் காப்புப் பிரதி எடுப்பது அதை மற்றொரு சாதனத்திற்கு நகர்த்த இசைகிறது"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "இறக்குமதி செய்யப்பட்டது"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "பூனையம்மா அட்டைகளைப் படி"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "உங்கள் கேட்டிமா அட்டைகள் மற்றும் குறிப்புகள் மற்றும் படங்கள் உட்பட அதன் அனைத்து விவரங்களையும் படி"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "தரவு உங்கள் விருப்பப்படி இடத்திற்கு எழுதப்படும்"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "கோப்பு முறைமையிலிருந்து இறக்குமதி"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "கோப்பு முறைமையிலிருந்து ஒரு குறிப்பிட்ட கோப்பைத் தேர்வுசெய்க"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "கோப்பு முறைமையிலிருந்து"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "கேமராவை இயக்க முடியவில்லை"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "பார்கோடுகளை ஸ்கேன் செய்ய, கேட்டிமாவிற்கு உங்கள் கேமராவுக்கு அணுகல் தேவைப்படும். உங்கள் இசைவு அமைப்புகளை மாற்ற இங்கே தட்டவும்."
+    },
+    {
+      "name": "about",
+      "value": "பற்றி"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "பதிப்புரிமை © சில்வியா வான் ஓஎச் மற்றும் பங்களிப்பாளர்கள்"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "விசுவாச அட்டை கீச்சின் அடிப்படையில்\n பதிப்புரிமை © 2016–2020 பிராண்டன் ஆர்ச்சர்"
+    },
+    {
+      "name": "app_license",
+      "value": "நகலெடுக்கப்பட்ட லிப்ரே மென்பொருள், உரிமம் பெற்ற GPLV3+"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "பட்டைகோடு தேர்ந்தெடு"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "சிறுபடம்"
+    },
+    {
+      "name": "starImage",
+      "value": "பிடித்த விண்மீன்"
+    },
+    {
+      "name": "settings",
+      "value": "அமைப்புகள்"
+    },
+    {
+      "name": "settings_theme",
+      "value": "கருப்பொருள்"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "மண்டலம்"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "ஒளி"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "இருண்ட"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "திரையை தொடர்ந்து வைத்திருங்கள்"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "ஒரு அட்டையைப் பார்க்கும்போது திரை நேரத்தை முடக்குகிறது"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "திரை ஒளி"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "சில ச்கேனர்கள் வேலை செய்ய தேவை"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "திரை பூட்டைத் தடுக்கவும்"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "எனது தரவை அணுக மற்ற பயன்பாடுகளை அனுமதிக்கவும்"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "பயன்பாடுகள் இன்னும் அணுகல் வழங்க இசைவு கோர வேண்டும்"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "தொகுதி பொத்தான்களைப் பயன்படுத்தி அட்டைகளை மாற்றவும்"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "அட்டையைப் பார்க்கும்போது திரை லாக் முடக்குகிறது"
+    },
+    {
+      "name": "noGroups",
+      "value": "வகைப்படுத்தலுக்கான குழுக்களைச் சேர்க்க + சேர் பொத்தானைக் சொடுக்குக"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "எந்த அட்டை காட்டப்படும் என்பதை மாற்ற தொகுதி பொத்தான்களைப் பயன்படுத்தவும்"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "இந்த குழு காலியாக உள்ளது"
+    },
+    {
+      "name": "moveUp",
+      "value": "மேல்நோக்கி நகர்த்தவும்"
+    },
+    {
+      "name": "moveDown",
+      "value": "கீழ்நோக்கி நகர்த்தவும்"
+    },
+    {
+      "name": "card",
+      "value": "அட்டை"
+    },
+    {
+      "name": "editBarcode",
+      "value": "பார்கோடு திருத்து"
+    },
+    {
+      "name": "expiryDate",
+      "value": "காலாவதி தேதி"
+    },
+    {
+      "name": "never",
+      "value": "ஒருபோதும்"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "காலாவதி தேதியைத் தேர்வுசெய்க"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "பார்கோடு திரையின் மேற்பகுதிக்கு நகர்த்தவும்"
+    },
+    {
+      "name": "points",
+      "value": "பிரிவகம்"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "தவறான இருப்பு"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "இருந்து தரவை இறக்குமதி செய்யுங்கள்"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "விசுவாச அட்டை கீச்சின்"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "தனியுரிமைக் கொள்கை"
+    },
+    {
+      "name": "accept",
+      "value": "ஏற்றுக்கொள்"
+    },
+    {
+      "name": "importCatima",
+      "value": "கேட்டிமாவில் இருந்து இறக்குமதி செய்"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "நீங்கள் பூனையம்மாவிலிருந்து ஏற்றுமதியை தேர்ந்துஎடுத்து இறக்குமதி செய்.\nமற்றொரு பூனையம்மா செயலியில் இறக்குமதி/ஏற்றுமதி பட்டியலிலிருந்து ஏற்றுமதியை தேர்ந்துஎடுத்து இக்கோப்பை உருவாக்கு."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "விசுவாச அட்டை கீச்சினிலிருந்து இறக்குமதி செய்யுங்கள்"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "உங்கள் இறக்குமதியை FidMe இலிருந்து ஏற்றுமதி செய்து, பின்னர் பட்டைகோடு வகைகளைக் கைமுறையாகத் தேர்ந்தெடு.\n தரவு பாதுகாப்பைத் தேர்ந்தெடுப்பதன் மூலம் உங்கள் FidMe தன்விவரத்திலிருந்து அதை உருவாக்கவும், பின்னர் எனது தரவைப் பிரித்தெடு அழுத்தவும்."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "வவுச்சர் பெட்டகத்திலிருந்து இறக்குமதி"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "ஐடி அதே"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "பார்கோடு மதிப்பை அமைக்கவும்"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "இந்த பார்கோடு வகையை இன்னும் காட்ட முடியாது. பயன்பாட்டின் பின்னர் பதிப்பில் இது ஆதரிக்கப்படலாம்."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "தேர்ந்தெடுக்கப்பட்ட பார்கோடு வகைக்கு மதிப்பு செல்லுபடியாகாது"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "சில அட்டைகளை உங்களுடன் பகிர்ந்து கொள்ள விரும்புகிறேன்"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "இறக்குமதி செய்ய வவுச்சர் வால்ட்டிலிருந்து உங்கள் ஏற்றுமதியைத் தேர்ந்தெடுக்கவும். \nவவுச்சர் வால்ட்டில் ஏற்றுமதி என்பதை அழுத்தி உருவாக்கவும்."
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "முன் படம்"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "பார்கோடு மதிப்பைப் புதுப்பிக்கவா?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "நீங்கள் ஐடியை மாற்றினீர்கள். அதே மதிப்பைப் பயன்படுத்த பார்கோடு புதுப்பிக்க விரும்புகிறீர்களா?"
+    },
+    {
+      "name": "yes",
+      "value": "ஆம்"
+    },
+    {
+      "name": "no",
+      "value": "இல்லை"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "கடவுச்சொல்லை உள்ளிடவும்"
+    },
+    {
+      "name": "exportPassword",
+      "value": "உங்கள் ஏற்றுமதியைப் பாதுகாக்க கடவுச்சொல்லை அமைக்கவும் (விரும்பினால்)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "கடவுச்சொல்லை உள்ளிடவும்"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "பகிரக்கூடிய முகவரி ஐ உருவாக்க முடியவில்லை"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "ஒளிரும் விளக்கை இயக்கவும்"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "ஒளிரும் விளக்கை அணைக்கவும்"
+    },
+    {
+      "name": "settings_locale",
+      "value": "மொழி"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "இருண்ட கருப்பொருளுக்கு தூய கருப்பு பின்னணி"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "பெயர்"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "மிக அண்மைக் காலத்தில் பயன்படுத்தப்பட்டது"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "காலாவதியாகும்"
+    },
+    {
+      "name": "reverse",
+      "value": "… தலைகீழ் வரிசையில்"
+    },
+    {
+      "name": "updateBalance",
+      "value": "இருப்பு புதுப்பிக்கவும்"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "படக் கோப்பை மீட்டெடுப்பதில் தோல்வி"
+    },
+    {
+      "name": "sort_by",
+      "value": "வரிசைப்படுத்தவும்"
+    },
+    {
+      "name": "version_history",
+      "value": "பதிப்பு வரலாறு"
+    },
+    {
+      "name": "credits",
+      "value": "வரவு"
+    },
+    {
+      "name": "on_google_play",
+      "value": "கூகிள் பிளேயில்"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "இந்த பயன்பாட்டை மொழிபெயர்க்க உதவுங்கள்"
+    },
+    {
+      "name": "license",
+      "value": "உரிமம்"
+    },
+    {
+      "name": "source_repository",
+      "value": "மூல களஞ்சியம்"
+    },
+    {
+      "name": "on_github",
+      "value": "கிட்அப்பில்"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "மற்றும் தரவு பயன்பாடு"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "இந்த பயன்பாட்டை மதிப்பிடுங்கள்"
+    },
+    {
+      "name": "report_error",
+      "value": "பிழையைப் புகாரளிக்கவும்"
+    },
+    {
+      "name": "translate_platform",
+      "value": "வெப்லேட்டில்"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "ஒரு அட்டையைத் தேர்ந்தெடுக்கவும்"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "நகல்"
+    },
+    {
+      "name": "archive",
+      "value": "காப்பகம்"
+    },
+    {
+      "name": "options",
+      "value": "விருப்பங்கள்"
+    },
+    {
+      "name": "starred",
+      "value": "நடித்தார்"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "நீங்கள் ஆதரவைக் கோர விரும்பினால், பின்வரும் தகவலைச் சேர்க்கவும்:"
+    },
+    {
+      "name": "unarchive",
+      "value": "அன்கான்"
+    },
+    {
+      "name": "archived",
+      "value": "அட்டை காப்பகப்படுத்தப்பட்டது"
+    },
+    {
+      "name": "unarchived",
+      "value": "அட்டை பதிக்கப்படாதது"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "ஆதரிக்கப்படும் படத் தேர்வியைக் கண்டறிய முடியவில்லை"
+    },
+    {
+      "name": "previousCard",
+      "value": "முந்தைய"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "முதலில் ஒரு வலை உலாவியை நிறுவவும்"
+    },
+    {
+      "name": "welcome",
+      "value": "கேட்டிமாவுக்கு வருக"
+    },
+    {
+      "name": "importCards",
+      "value": "அட்டைகளை இறக்குமதி செய்யுங்கள்"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "நீங்கள் எவ்வளவு செலவு செய்தீர்கள் அல்லது பெற்றீர்கள்?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "தொகையை உள்ளிடவும்"
+    },
+    {
+      "name": "validFromDate",
+      "value": "இருந்து செல்லுபடியாகும்"
+    },
+    {
+      "name": "anyDate",
+      "value": "எந்த தேதி"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "தேதியிலிருந்து செல்லுபடியாகும் என்பதைத் தேர்வுசெய்க"
+    },
+    {
+      "name": "height",
+      "value": "உயரம்"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "முன் படத்திற்கு மாறவும்"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "பின் படத்திற்கு மாறவும்"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "பார்கோடு மாறவும்"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "பார்கோடு உயரத்தை அமைக்கவும்"
+    },
+    {
+      "name": "donate",
+      "value": "நன்கொடை"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "சிறுபடத்தைத் திருத்த நீண்ட அழுத்தவும்"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "பட சிறுபடத்திற்கு கீழே உள்ள பெயரைக் காட்டு"
+    },
+    {
+      "name": "show_note",
+      "value": "குறிப்பைக் காட்டு"
+    },
+    {
+      "name": "show_balance",
+      "value": "சமநிலையைக் காட்டு"
+    },
+    {
+      "name": "show_validity",
+      "value": "செல்லுபடியைக் காட்டு"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "அட்டை பார்வை"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "அட்டைகள் கண்ணோட்டம்"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "உருவப்படம் பயன்முறையில் நெடுவரிசைகள்"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "நிலப்பரப்பு பயன்முறையில் நெடுவரிசைகள்"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "தானியங்கி"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "பொது"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "தனியுரிமை"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "காப்பகப்படுத்தப்பட்ட அட்டைகளைக் காட்டு"
+    },
+    {
+      "name": "view_online",
+      "value": "ஆன்லைனில் காண்க"
+    },
+    {
+      "name": "action_more_options",
+      "value": "மேலும் விருப்பங்கள்"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "பார்கோடு இல்லாத அட்டையைச் சேர்க்கவும்"
+    },
+    {
+      "name": "action_display_options",
+      "value": "காட்சி விருப்பங்கள்"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "உங்கள் அட்டையில் அடையாள எண் அல்லது உரையை உள்ளிடவும்"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "அட்டை ஐடி காலியாக இருக்கக்கூடாது"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "ஒரு அட்டையை வேறு வழியில் சேர்க்கவும்"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "புலம் காலியாக இருக்கக்கூடாது"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "உங்கள் அட்டையில் அடையாள எண் அல்லது உரையை உள்ளிட்டு, உங்கள் அட்டையில் உள்ளதைப் போல தோற்றமளிக்கும் பார்கோடு அழுத்தவும்."
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "ச்கேனிங் பரிந்துரைக்கப்படுகிறது"
+    },
+    {
+      "name": "continue_",
+      "value": "தொடரவும்"
+    },
+    {
+      "name": "receive",
+      "value": "பெறுங்கள்"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "தவறான தொகை"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "சில கார்டுகளுக்கு, கார்டில் எழுதப்பட்ட எண்ணிலிருந்து பார்கோடு மதிப்பு வேறுபடும். இதன் காரணமாக, பார்கோடு கைமுறையாக உள்ளிடுவது எப்போதும் வேலை செய்யாது. அதற்கு பதிலாக உங்கள் கேமரா மூலம் பார்கோடை வருடு செய்ய பரிந்துரைக்கப்படுகிறது. நீங்கள் இன்னும் தொடர விரும்புகிறீர்களா?"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "PDF கோப்பைத் தேர்ந்தெடுக்கவும்"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "கோப்பைப் படிக்க முடியவில்லை"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "ஆதரிக்கப்படும் கோப்பு மேலாளரைக் கண்டுபிடிக்க முடியவில்லை"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "கண்டுபிடிக்கப்பட்ட பார்கோடுகளில் எது நீங்கள் பயன்படுத்த விரும்புகிறீர்கள்?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "உங்கள் சாதனத்தில் கேமரா இருப்பதாகத் தெரியவில்லை. அவ்வாறு இருந்தால், சாதனத்தை மறுதொடக்கம் செய்ய முயற்சிக்கவும். இல்லையெனில், பார்கோடை மற்றொரு வழியில் சேர்க்க கீழே உள்ள கூடுதல் விருப்பங்கள் பொத்தானைப் பயன்படுத்தவும்."
+    },
+    {
+      "name": "importCancelled",
+      "value": "இறக்குமதி ரத்து செய்யப்பட்டது"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "ஏற்றுமதி ரத்து செய்யப்பட்டது"
+    },
+    {
+      "name": "useBackImage",
+      "value": "பின் படத்தைப் பயன்படுத்தவும்"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "பாச்புக் கோப்பைத் தேர்ந்தெடுக்கவும் (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "முன் படத்தைப் பயன்படுத்தவும்"
+    },
+    {
+      "name": "editGroup",
+      "value": "திருத்துதல் குழு: %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "பதிப்பு: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "காலாவதியானது: %s"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "இறக்குமதி செய்ய லாயல்டி கார்டு கீசெயினிலிருந்து உங்கள் ஏற்றுமதியைத் தேர்ந்தெடுக்கவும். \nஏற்றுமதியை அழுத்துவதன் மூலம் லாயல்டி கார்டு கீசெயினில் உள்ள இறக்குமதி/ஏற்றுமதி மெனுவிலிருந்து அதை உருவாக்கவும்."
+    },
+    {
+      "name": "validFromSentence",
+      "value": "இதிலிருந்து செல்லுபடியாகும்: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "புதிய இருப்பு: %s"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "பக்கம் %d"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "தற்போதைய இருப்பு: %s"
+    },
+    {
+      "name": "app_contributors",
+      "value": "வழங்கியவர்: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "படம் %s பட்டைகுறியீடு"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "படம் %s பட்டை குறியீடு"
+    },
+    {
+      "name": "app_libraries",
+      "value": "மூன்றாம் தரப்பு நூலகங்கள்: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "காலாவதியாகிறது: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "இருப்பு: %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "பதிப்புரிமை © 2019–%d சில்வியா வான் ஓஎச் மற்றும் பங்களிப்பாளர்கள்"
+    },
+    {
+      "name": "app_resources",
+      "value": "மூன்றாம் தரப்பு வளங்கள்: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "குழுக்கள்: %s"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "இருந்து செல்லுபடியாகும்"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "பார்கோடு அகலத்தை அமைக்கவும்"
+    },
+    {
+      "name": "width",
+      "value": "அகலம்"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "அட்டை பட்டியல்"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "கேட்டிமாவில் நீங்கள் விசுவாச அட்டைகளை சேர்த்த பிறகு, அவை இங்கு தோன்றும். அட்டைகள் காப்பகப்படுத்த படவில்லை என உறுதி செய்க."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "அட்டை %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "அட்டை%d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "தயவுசெய்து சாதனத்தை சுழற்றாதீர்கள், இது செயலை கைவிடும்"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "மன்னிக்கவும், %s செயலி செயலிழந்துள்ளது. தயவுசெய்து பிழை அறிக்கையை அனுப்பி, இந்த பிரச்சினையை சரிசெய்ய எங்களுக்கு உதவுங்கள்."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "சாத்தியமானால், நீங்கள் இங்கே என்ன செய்தீர்கள் என்பதைப் பற்றிய மேலும் விவரங்களைச் சேர்க்கவும்:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s செயலிழப்பு அறிக்கை"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "செயலிழப்பு அறிக்கைகளை அனுப்ப வேண்டுமா"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "இது இயக்கப்பட்டால், செயலி செயலிழக்கும் போது அதைப் பற்றிய அறிக்கையை அனுப்பும்படி உங்களிடம் கேட்கப்படும். செயலிழப்பு அறிக்கைகள் ஒருபோதும் தானாக அனுப்பப்படமாட்டாது."
+    },
+    {
+      "name": "copy_value",
+      "value": "நகல் மதிப்பு"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "இடைநிலைப்பலகைக்கு நகலெடுக்கப்பட்டது"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "மதிப்பு இல்லை"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "பார்கோடு குறியாக்கம்"
+    },
+    {
+      "name": "back",
+      "value": "பின்"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC ஐ இடைநிறுத்து"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "கார்டைப் பார்க்கும்போது NFC பேமெண்ட்கள் தூண்டப்படுவதைத் தடுக்க NFCஐ இடைநிறுத்துகிறது"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC இடைநிறுத்தப்பட்டது"
+    },
+    {
+      "name": "change_settings",
+      "value": "அமைப்புகளை மாற்றவும்"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "NFC ஐ இடைநிறுத்த முடியவில்லை"
+    }
+  ]
+}

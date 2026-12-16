@@ -1,0 +1,43 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "डिलिट%d कार्ड"
+        },
+        {
+          "quantity": "other",
+          "value": "डिलिट%d कार्ड"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "हे कार्ड %d कायमचे हटवायचे?"
+        },
+        {
+          "quantity": "other",
+          "value": "हे कार्ड %d कायमचे हटवायचे?"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%dएक"
+        },
+        {
+          "quantity": "other",
+          "value": "%d अनेक"
+        }
+      ]
+    }
+  ]
+}

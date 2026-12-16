@@ -1,0 +1,1256 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "ابحث"
+    },
+    {
+      "name": "action_add",
+      "value": "أضف"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "انقر على زر ”+“ لإضافة بطاقة، أو استوردها من قائمة ”⋮“"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "لا توجد نتائج. حاول تغيير بحثك."
+    },
+    {
+      "name": "storeName",
+      "value": "الاسم"
+    },
+    {
+      "name": "note",
+      "value": "ملاحظة"
+    },
+    {
+      "name": "cardId",
+      "value": "معرّف البطاقة"
+    },
+    {
+      "name": "barcodeType",
+      "value": "نوع الباركود"
+    },
+    {
+      "name": "noBarcode",
+      "value": "لا يوجد باركود"
+    },
+    {
+      "name": "star",
+      "value": "إضافة إلى المفضلة"
+    },
+    {
+      "name": "unstar",
+      "value": "إزالة من المفضلة"
+    },
+    {
+      "name": "cancel",
+      "value": "إلغاء"
+    },
+    {
+      "name": "save",
+      "value": "حفظ"
+    },
+    {
+      "name": "edit",
+      "value": "تعديل"
+    },
+    {
+      "name": "delete",
+      "value": "حذف"
+    },
+    {
+      "name": "confirm",
+      "value": "تأكيد"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "هل ترغب في حذف هذه البطاقة نهائيًّا؟"
+    },
+    {
+      "name": "ok",
+      "value": "حسنًا"
+    },
+    {
+      "name": "share",
+      "value": "مشاركة"
+    },
+    {
+      "name": "sendLabel",
+      "value": "إرسال…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "تعديل البطاقة"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "إضافة بطاقة"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "مسح الباركود"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "اختصار البطاقة"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "أضف بطاقة أولًا"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "صورة %s الباركود"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "لم يتمّ العثور على تلك البطاقة"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "لا يمكن تحليل عنوان URL المستورد"
+    },
+    {
+      "name": "importExport",
+      "value": "استيراد/تصدير"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "تتيح لك عملية النسخ الاحتياطي لبياناتك نقلها إلى جهاز آخر"
+    },
+    {
+      "name": "importFailed",
+      "value": "تعذّر إجراء عملية الاستيراد"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "تمّ التصدير"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "فشل التصدير"
+    },
+    {
+      "name": "exportFailed",
+      "value": "تعذّر إجراء عملية التصدير"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "ستكون البيانات مكتوبة في المسار الذي تختاره"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "من نظام الملفات"
+    },
+    {
+      "name": "about",
+      "value": "حول"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "بناء على Loyalty Card Keychain\n\nحقوق النشر © 2016-2020 Branden Archer"
+    },
+    {
+      "name": "app_license",
+      "value": "البرمجيات الحرة متروكة الحقوق, ترخيص +GPLv3"
+    },
+    {
+      "name": "app_libraries",
+      "value": "مكتبات الطرف الثالث : %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "اختار الباركود"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "صورة مصغرة"
+    },
+    {
+      "name": "starImage",
+      "value": "نجم مفضل"
+    },
+    {
+      "name": "settings",
+      "value": "الإعدادات"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "فاتحة"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "داكنة"
+    },
+    {
+      "name": "settings_theme",
+      "value": "مظهر"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "شاشة ساطعة"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "تم استيراد البيانات"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "تم تصدير البيانات"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "أدخل اسم المجموعة"
+    },
+    {
+      "name": "group_edit",
+      "value": "تعديل المجموعة"
+    },
+    {
+      "name": "noGroups",
+      "value": "اضغط زر + لإضافة مجموعات للتصنيف"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "هذه المجموعة فارغة"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "اسم المجموعة قيد الاستخدام بالفعل"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "لا يمكن أن يكون اسم المجموعة فارغًا"
+    },
+    {
+      "name": "group_updated",
+      "value": "تم تحديث المجموعة"
+    },
+    {
+      "name": "all",
+      "value": "الكل"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "هل تريد حذف المجموعة؟"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "فشل فتح مدير الملفات"
+    },
+    {
+      "name": "moveUp",
+      "value": "تحرك لأعلى"
+    },
+    {
+      "name": "addFromImage",
+      "value": "حدد صورة من المعرض"
+    },
+    {
+      "name": "balance",
+      "value": "الرصيد"
+    },
+    {
+      "name": "currency",
+      "value": "العملة"
+    },
+    {
+      "name": "points",
+      "value": "نقاط"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "استيراد البيانات من"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "سلسلة مفاتيح بطاقة الولاء"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "سياسة الخصوصية"
+    },
+    {
+      "name": "accept",
+      "value": "قبول"
+    },
+    {
+      "name": "importCatima",
+      "value": "الاستيراد من Catima"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "حدّد ملفك تصدير من Catima للاستيراد.\nإنشئها من قائمة الاستيراد / التصدير لتطبيق Catima آخر بالضغط على تصدير ."
+    },
+    {
+      "name": "importFidme",
+      "value": "الاستيراد من FidMe"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "حدّد للتصدير من FidMe للاستيراد، ثم حدد أنواع الباركود يدويًا بعد ذلك. \nقم بإنشاءها من ملفك التعريفي في FidMe عن طريق اختيار \"حماية البيانات\" ثم النقر على \"استخراج بياناتي\"."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "الاستيراد من Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "حدّد ملفك vouchervault.json تصدير من Voucher Vault للاستيراد.\nإنشئها بالضغط على تصدير في Voucher Vault."
+    },
+    {
+      "name": "barcodeId",
+      "value": "قيمة الباركود"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "نفس بطاقة الهوية"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "عيّن قيمة الباركود"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "لا يمكن عرض نوع الباركود هذا. قد يكون مدعومًا في إصدار أحدث من التطبيق."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "القيمة غير صالحة لنوع الباركود المحدد"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "أريد مشاركة بعض البطاقات معك"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "الصورة الأمامية"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "الصورة الخلفية"
+    },
+    {
+      "name": "photos",
+      "value": "الصور"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "تعيين الصورة الأمامية"
+    },
+    {
+      "name": "setBackImage",
+      "value": "الصورة الخلفية"
+    },
+    {
+      "name": "removeImage",
+      "value": "إزالة الصورة"
+    },
+    {
+      "name": "takePhoto",
+      "value": "التقاط صورة"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "هل تريد تحديث قيمة الباركود؟"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "لقد قمت بتغيير بطاقة الهوية. هل تريد أيضًا تحديث الباركود لاستخدام نفس القيمة؟"
+    },
+    {
+      "name": "yes",
+      "value": "نعم"
+    },
+    {
+      "name": "no",
+      "value": "لا"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "الرجاء إدخال كلمة المرور"
+    },
+    {
+      "name": "exportPassword",
+      "value": "عيّن كلمة مرور لحماية التصدير (اختياري)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "أدخل كلمة المرور"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "شغّل المصباح"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "أطفئ المصباح"
+    },
+    {
+      "name": "settings_locale",
+      "value": "لغة"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "النظام"
+    },
+    {
+      "name": "setIcon",
+      "value": "تعيين الصورة المصغرة"
+    },
+    {
+      "name": "app_contributors",
+      "value": "أصبح ممكنًا بواسطة: %s"
+    },
+    {
+      "name": "sort",
+      "value": "فرز"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "اظهر المعلومات"
+    },
+    {
+      "name": "reverse",
+      "value": "... بترتيب معكوس"
+    },
+    {
+      "name": "sort_by",
+      "value": "صنف حسب"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "خلفية سوداء نقية لمظهر داكن"
+    },
+    {
+      "name": "credits",
+      "value": "الاعتمادات"
+    },
+    {
+      "name": "source_repository",
+      "value": "مستودع المصدر"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "واستخدام البيانات"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "قيم هذا التطبيق"
+    },
+    {
+      "name": "translate_platform",
+      "value": "على Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "اختر بطاقة"
+    },
+    {
+      "name": "options",
+      "value": "خيارات"
+    },
+    {
+      "name": "starred",
+      "value": "مميز بنجمة"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "إذا كنت ترغب في طلب الدعم، ضمّن المعلومات التالية:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "كرر"
+    },
+    {
+      "name": "archive",
+      "value": "ضع الي الأرشيف"
+    },
+    {
+      "name": "unarchive",
+      "value": "أخرج من الأرشيف"
+    },
+    {
+      "name": "archived",
+      "value": "تمت أرشفة البطاقة"
+    },
+    {
+      "name": "unarchived",
+      "value": "البطاقة غير مؤرشفة"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "تعذر العثور على تطبيق معرض مدعوم"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "أنشئ بعض البطاقات، ثم عيّنها للمجموعة هنا"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "حذف البطاقة"
+    },
+    {
+      "name": "importing",
+      "value": "جارٍ الاستيراد…"
+    },
+    {
+      "name": "exportName",
+      "value": "تصدير"
+    },
+    {
+      "name": "exporting",
+      "value": "جار التصدير…"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "تمّ الاستيراد"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "فشل الاستيراد"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "الأكثر أستعمالا مؤخرا"
+    },
+    {
+      "name": "license",
+      "value": "رخصة"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "اسم"
+    },
+    {
+      "name": "version_history",
+      "value": "تاريخ النسخة"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "الاستيراد من نظام الملفات"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "اختر ملفًا محددًا من نظام الملفات"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "حول %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "نسخة: %s"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "النظام"
+    },
+    {
+      "name": "app_resources",
+      "value": "موارد الطرف الثالث الحرة: %s"
+    },
+    {
+      "name": "groups",
+      "value": "مجموعات"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "حافظ على الشاشة قيد التشغيل"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "اريد مشاركة بطاقة معك"
+    },
+    {
+      "name": "groupsList",
+      "value": "مجموعات: %s"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "اظهر أعلى شاشة القفل"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "خروج"
+    },
+    {
+      "name": "editGroup",
+      "value": "تعديل المجموعة: %s"
+    },
+    {
+      "name": "moveDown",
+      "value": "تحرك لأسفل"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "المغادرة دون حفظ؟"
+    },
+    {
+      "name": "addManually",
+      "value": "أدخل بطاقة الهوية يدويًا"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "انقل الباركود إلى أعلى الشاشة"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "الرصيد: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "تنتهي: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "منتهي الصلاحية: %s"
+    },
+    {
+      "name": "card",
+      "value": "بطاقة"
+    },
+    {
+      "name": "selectColor",
+      "value": "إختر لون"
+    },
+    {
+      "name": "editBarcode",
+      "value": "تعديل الباركود"
+    },
+    {
+      "name": "expiryDate",
+      "value": "تاريخ انتهاء الصلاحية"
+    },
+    {
+      "name": "never",
+      "value": "أبداً"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "اختر تاريخ انتهاء الصلاحية"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "لا يمكن قراءة الصورة"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "لم يتم العثور على باركود"
+    },
+    {
+      "name": "on_github",
+      "value": "على GitHub"
+    },
+    {
+      "name": "report_error",
+      "value": "الإبلاغ عن خطأ"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "انقضاء"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "الاستيراد من Loyalty Card Keychain"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "حدد تصديرك من سلسلة مفاتيح بطاقة الولاء للتصدير.\nانشئها من قائمة استيراد/تصدير في سلسلة مفاتيح بطاقة الولاء عبر ضغط زر تصدير."
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "تعذر إنشاء عنوان URL قابل للمشاركة"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "ساعد في ترجمة هذا التطبيق"
+    },
+    {
+      "name": "on_google_play",
+      "value": "على Google Play"
+    },
+    {
+      "name": "previousCard",
+      "value": "السابق"
+    },
+    {
+      "name": "nextCard",
+      "value": "التالي"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "فشل في استخراج ملف الصورة"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "ثبت متصفح ويب أولاً"
+    },
+    {
+      "name": "welcome",
+      "value": "مرحبًا بك في كاتيما"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "كم أنفقت أو استلمت؟"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "الرصيد الحالي:  %s"
+    },
+    {
+      "name": "importCards",
+      "value": "استيراد البطاقات"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "الرصيد الجديد: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "تعذر الوصول إلى الكاميرا"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "لمسح الباركود، ستحتاج كاتيما إلى الوصول إلى الكاميرا. اضغط هنا لتغيير إعدادات الأذونات."
+    },
+    {
+      "name": "updateBalance",
+      "value": "تحديث الرصيد"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "أدخل المبلغ"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "الصلاحيه للوصول للتخزين مطلوبة لهذا الاجراء…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "عربيه"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "إذن للوصول إلى الكاميرا اللازمة لهذا الإجراء…"
+    },
+    {
+      "name": "anyDate",
+      "value": "أي تاريخ"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "اختر صالح من التاريخ"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "صالح من:%s"
+    },
+    {
+      "name": "height",
+      "value": "الطول"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "اقرأ بطاقتك مع جميع التفاصيل، بما فيه الملاحظات والصور"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "ظروري لعمل بعض الماسحات الضوئية"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "اقرأ بطاقات كاتيما"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "حقوق النشر © 2019–%d Sylvia van Os والمساهمون"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "حقوق النشر © Sylvia van Os والمساهمون"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "إظهار الاسم أسفل الصورة المصغرة"
+    },
+    {
+      "name": "show_validity",
+      "value": "إظهار الصلاحية"
+    },
+    {
+      "name": "view_online",
+      "value": "مشاهدة حية"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "عام"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "التبديل إلى الباركود"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "يتجاوز قفل الشاشة في أثناء عرض بطاقةٍ ما"
+    },
+    {
+      "name": "action_display_options",
+      "value": "خيارات العرض"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "يقلل من استخدام البطارية على شاشات OLED"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "اضغط لفترة طويلة لتحرير الصورة المصغرة"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "البطاقات الظاهرة"
+    },
+    {
+      "name": "show_note",
+      "value": "إظهار الملاحظة"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "التبديل إلى الصورة الخلفية"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "التبديل إلى الصورة الأمامية"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "يسمح لتطبيق Gadgetbridge بمزامنة بطاقاتك مع الساعات المدعومة"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "ضبط ارتفاع الباركود"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "المزامنة مع Gadgetbridge"
+    },
+    {
+      "name": "donate",
+      "value": "تبرّع"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "عرض البطاقات المؤرشفة"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "خصوصية"
+    },
+    {
+      "name": "show_balance",
+      "value": "إظهار التوازن"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "يمدّد مهلة الشاشة في أثناء عرض البطاقة"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "رصيد غير صالح"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "يجب ألا يكون معرف البطاقة فارغا"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "أضف بطاقة بطريقة مختلفة"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "أدخل رقم الهوية أو النص الموجود على بطاقتك واضغط على الرمز الشريطي الذي يشبه الموجود على بطاقتك."
+    },
+    {
+      "name": "action_more_options",
+      "value": "خيارات أخرى"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "أدخل رقم الهوية أو النص الموجود على بطاقتك"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "إضافة بدون باركود"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "يجب ألا يكون الحقل فارغا"
+    },
+    {
+      "name": "app_name",
+      "value": "كاتيما"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "الفحص موصى به"
+    },
+    {
+      "name": "continue_",
+      "value": "استمر"
+    },
+    {
+      "name": "spend",
+      "value": "انفق"
+    },
+    {
+      "name": "receive",
+      "value": "استلم"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "كمية غير صحيحة"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "بالنسبة لبعض البطاقات، تختلف قيمة الرمز الشريطي عن الرقم المكتوب عليها. لذا، قد لا ينجح إدخال الرمز الشريطي يدويًا دائمًا. يُنصح بمسح الرمز الشريطي باستخدام الكاميرا. هل ما زلت ترغب في المتابعة؟"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "تحديد ملف PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "لا يمكن قراءة الملف"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "لم يتم العثور على مدير ملفات مدعوم"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "اي من الـbarcodes تريد استخدامه؟"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "صفحة %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "يبدوا أن جهازك لا يمتلك كاميرا. إذا كان يمتلكها، أطفئ الجهاز وحاول مرة اخرى. اذا لم ينجح ذلك، أضغط على زر \"المزيد من الأختيارات\" في الأسفل لإضافة الباركود بطريقة أخرى."
+    },
+    {
+      "name": "importCancelled",
+      "value": "تم الغاء الاستيراد"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "تم الغاء الاستخراج"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "استخدام صورة أمامية"
+    },
+    {
+      "name": "useBackImage",
+      "value": "استخدم صورة خلفية"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "اختر ملف الدفتر الحساب [Passbook] (.pkpass. / pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "هذا الملف غير مدعوم"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "حدث خطأ ما"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "بدّل البطاقات باستخدام أزرار الصوت"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "بدّل البطاقات الظاهرة باستخدام أزرار الصوت"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "نظرة عامة على البطاقات"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "الأعمدة في الوضع الرأسي"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "الأعمدة في الوضع الأفقي"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "تلقائي"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "١"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "٢"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "٣"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "٤"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "٥"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "٦"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "٧"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "صالح من"
+    },
+    {
+      "name": "width",
+      "value": "العرض"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "تعيين عرض الرمز الشريطي \"باركود\""
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "قائمة البطاقات"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "البطاقة %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "البطاقة %d (%s)"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "بعد أن تضيف بطاقات الولاء في كاتيما، ستظهر هنا. وإذا كنت تملك البطاقات، تأكد من عدم وجودهن جميعا في الأرشفة."
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "نرجو منك عدم تدوير الجهاز، أو سيُلغى هذا الإجراء"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "نأسف، لقد توقف %s. ساعدنا في إصلاح هذه المشكلة من خلال إرسال تقرير للأخطاء."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "بقدر الإمكان، نرجو منك أن تضيف مزيدا من المعلومات عمَّ كنت تفعل هنا:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "تقرير الأخطاء لـ%s"
+    },
+    {
+      "name": "copy_value",
+      "value": "قيمة النسخ"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "تم النسخ إلى الحافظة"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "لم يتم العثور على قيمة"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "طريقة ترميز الرمز الشريطي \"الباركود\""
+    },
+    {
+      "name": "back",
+      "value": "رجوع"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "إخطار بإرسال تقارير الأخطاء"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "عند التفعيل, سيتم سؤالك للابلاغ بالاعطال عندما تحدث. لا ولن يتم الابلاغ بالاعطال تلفائيا."
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "وقف NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "وقف NFC لمنع NFC من العمل أثناء عرض بطاقة"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC موقوف"
+    },
+    {
+      "name": "change_settings",
+      "value": "تغير الاعدادات"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "فشل في ايقاف NFC"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "تمت إضافته مؤخرًا"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "تكبير الصورة الأمامية"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "تكبير الصورة للخلف"
+    },
+    {
+      "name": "show_card_id",
+      "value": "عرض رقم ID للبطاقة"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "المزامنة مع Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "يسمح التطبيق لـ Wear OS بقراءة بطاقاتك عبر البلوتوث"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "كاتيما تحتاج الأذونات التي رفضتها للمزامنة مع ساعة Wear OS الذكية الخاصة بك"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "أجهزة Wear OS المسموح بها"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "إدارة الأجهزة المسموح لها بالمزامنة عبر البلوتوث"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "لا توجد أجهزة مسموحة"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "أجهزة Wear OS المحجوبة"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "إدارة أجهزة Wear OS المحجوبة"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "لا توجد أجهزة محجوبة"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "افتح في معرض الصور"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "هل تريد إزالة الجهاز؟"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "هل تريد إزالة %1$s من كاتيما؟ لن تكون قادرًا بعد الآن على مزامنة بطاقاتك."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "هل تريد إزالة %1$s من القائمة المحظورة؟ سيتمكن من طلب الوصول مرة أخرى."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "إزالة"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "اضغط على جهاز لإزالته."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "إقران جهاز Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "جهاز Wear OS يريد المزامنة"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "هل تريد السماح لـ %1$s بالوصول إلى بطاقاتك؟"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "سماح"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "حظر"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s مسموح له بالمزامنة."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s تم حظره."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "طلب تفويض جديد من %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "تمت الموافقة على هذا الجهاز سابقًا، لكنه يعرض الآن رمز هوية مختلف. يحدث هذا عندما يتم إعادة تثبيت تطبيق Wear OS أو مسح بياناته. كما يمكن أن يشير إلى محاولة انتحال عنوان MAC عبر البلوتوث.\n\nاقبل فقط إذا قمت مؤخرًا بإعادة تثبيت تطبيق كاتيما Wear OS على هذه الساعة."
+    },
+    {
+      "name": "open_settings",
+      "value": "فتح الإعدادات"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "رفيق Wear OS"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "مزامنة كاتيما لـ Wear OS نشطة"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "الساعة الذكية مدعومة"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "فشل في بدء خدمة مزامنة Wear OS"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "خطأ كبير في مزامنة Wear OS"
+    }
+  ]
+}

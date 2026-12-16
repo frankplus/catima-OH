@@ -1,0 +1,145 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Catima",
+    "b": [
+     0.0389,
+     0.0721,
+     0.2111,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "desc": "More options",
+    "click": true,
+    "b": [
+     0.9028,
+     0.0617,
+     1,
+     0.1142
+    ]
+   },
+   {
+    "type": "RelativeLayout",
+    "id": "include",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "helpSection",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.4663
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "welcome_icon",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.3246
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "welcome_text",
+    "text": "Welcome to Catima",
+    "b": [
+     0,
+     0.3246,
+     1,
+     0.3713
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "add_card_instruction",
+    "text": "Click the + plus button to add a card, or import from the ⋮ menu",
+    "b": [
+     0,
+     0.3713,
+     1,
+     0.4663
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fabAdd",
+    "desc": "Add",
+    "click": true,
+    "b": [
+     0.825,
+     0.895,
+     0.9611,
+     0.9563
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

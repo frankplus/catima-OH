@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "noGiftCards",
+      "value": "Cliciwch y + plws botwm i ychwanegu cerdyn, neu mewnforio rhai o'r ⋮ ddewislen cyntaf."
+    },
+    {
+      "name": "action_add",
+      "value": "Ychwanegu"
+    },
+    {
+      "name": "action_search",
+      "value": "Chwilio"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Nid oedd hyd i unrhyw beth. Ceisiwch newid eich chwiliad."
+    }
+  ]
+}

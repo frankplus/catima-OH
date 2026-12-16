@@ -1,0 +1,70 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.1111,
+     0.0533,
+     0.8889,
+     0.9738
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Credits",
+    "b": [
+     0.4074,
+     0.0971,
+     0.5926,
+     0.1321
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "text": "Copyright © 2019–2026 Sylvia van Os and contributors\n\nBased on Loyalty Card Keychain copyright © 2016–2020 Branden Archer\n\nMade possible by: \n\nSylvia van Os\nBranden Archer\nsolokot\nJ. Lavoie\nAllan Nordhøy\nB o d o\nOğuz Ersen\nHeimen Stoffels\nFC (Fay) Stegerman\n大王叫我来巡山\nStoyanDimitrov\nSlavekB\nSilvério Santos\nKatharine Chui / Katie\nLiner Seven\nFjuro\nmondstern\nIllusiveMan196\nEdgars Andersons\nJoel A\nМаксим Горпиніч\nGitSpoon\nPriit Jõerüüt\nAltonss\nMichael Moroni\nEric\ndamjang\nGM\nPetr Novák\nlaralem\nVasilis\nTaco\n109247019824\nMilo Ivir\nnadiafekihahmed\npfaffenrodt\nAayush Gupta\nNooB9496\nScrambled777\njosé m\ndelvani\nKachelkaiser\nikanakova\nNyatsuki\nJiri Grönroos\nGiovanni Donisi\nHosted Weblate user 54392\nHudobniVolk\nWarder\nAMIR-G98\nTraductor\nBalázs Meskó\nSamantaz Fox\nmdvhimself\nStephan Paternotte\nFeike\nArno-github\nSergio Paredes\nCliff Heraldo\nAnkit Tiwari\nJose Delvani\nRobin\nMilan Šalka\njosé m.\nதமிழ்நேரம்\njustcontributor\nhuuhaa\nWatchman89\nSkrripy\nYadav\nGideon\nwaffshappen\nMarnick L'Eau\nJungHee Lee\npacavarn\nngocanhtve\naradxxx\nStellarSand\nQuentin PAGÈS\nProjjal Moitra\nJosé Rebelo\nAliaksandr Trush\ne-michalak\nதமிழ் நேரம்\nmrestivill\nhajertabbane\nDenis Shilin\nRenko\nRicky Tigg\nRobin Liu\nZiad OUALHADJ\nezn24\nしいたけ\nAlexander Ivanov\nMiha Frangež\nstavpup\nehrt74\ndukezas\nVirginie\nTim Trek\nThu-Trang Pham\nSylvain Pichon\nPeter Dave Hello\nAlì Mortacci\nAndre Costa\nArif Budiman\narshbeerSingh\nAugustin LAVILLE\nFreddo espresso\nAgenteGabrielofc2023\nGovind S Nair\nKim Seohyun\nLibre\necho r\"0xX4H\" | rev\nrudy3\nMichael Gangolf\nPRATHAMESH BHAGAT \nThomas Bertels\n\nThird-party libraries: \n\nACRA (Apache 2.0)\nColor Picker (Apache 2.0)\nCommons CSV (Apache 2.0)\nuCrop (Apache 2.0)\nZip4j (Apache 2.0)\nZXing (Apache 2.0)\nZXing Android Embedded (Apache 2.0)\n\nThird-party resources: \n\nAndroid icons (Apache 2.0)",
+    "scroll": true,
+    "b": [
+     0.1694,
+     0.1496,
+     0.8306,
+     0.8688
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.6898,
+     0.8954,
+     0.8306,
+     0.9479
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "OK",
+    "b": [
+     0.737,
+     0.9104,
+     0.7833,
+     0.9325
+    ]
+   }
+  ]
+ }
+}

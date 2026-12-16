@@ -1,0 +1,486 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "desc": "Navigate up",
+    "click": true,
+    "b": [
+     0,
+     0.0575,
+     0.1361,
+     0.1188
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Settings",
+    "b": [
+     0.1454,
+     0.0721,
+     0.3417,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "settings_container",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "list_container",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "RecyclerView",
+    "id": "recycler_view",
+    "scroll": true,
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "General",
+    "b": [
+     0.0389,
+     0.1496,
+     0.9611,
+     0.1708
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.1796,
+     1,
+     0.2596
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Theme",
+    "b": [
+     0.0389,
+     0.1971,
+     0.163,
+     0.2208
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "System",
+    "b": [
+     0.0389,
+     0.2208,
+     0.1565,
+     0.2421
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.2596,
+     1,
+     0.3396
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Pure black background for dark theme",
+    "b": [
+     0.0389,
+     0.2771,
+     0.7194,
+     0.3008
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Reduces battery usage on OLED displays",
+    "b": [
+     0.0389,
+     0.3008,
+     0.6833,
+     0.3221
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.2596,
+     0.9611,
+     0.3396
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.2733,
+     0.9611,
+     0.3258
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.3396,
+     1,
+     0.4196
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Language",
+    "b": [
+     0.0389,
+     0.3571,
+     0.2148,
+     0.3808
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "System",
+    "b": [
+     0.0389,
+     0.3808,
+     0.1565,
+     0.4021
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.4196,
+     1,
+     0.5438
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Ask to send crash reports",
+    "b": [
+     0.0389,
+     0.4371,
+     0.4963,
+     0.4608
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "When enabled, you will be asked to report a crash when it happens. Crash reports are never sent automatically.",
+    "b": [
+     0.0389,
+     0.4608,
+     0.7954,
+     0.5263
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.4196,
+     0.9611,
+     0.5438
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": true,
+    "b": [
+     0.8343,
+     0.4554,
+     0.9611,
+     0.5079
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Cards overview",
+    "b": [
+     0.0389,
+     0.57,
+     0.9611,
+     0.5913
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.6,
+     1,
+     0.68
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Columns in portrait mode",
+    "b": [
+     0.0389,
+     0.6175,
+     0.4917,
+     0.6413
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Automatic",
+    "b": [
+     0.0389,
+     0.6413,
+     0.2009,
+     0.6625
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.68,
+     1,
+     0.76
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Columns in landscape mode",
+    "b": [
+     0.0389,
+     0.6975,
+     0.5426,
+     0.7212
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Automatic",
+    "b": [
+     0.0389,
+     0.7212,
+     0.2009,
+     0.7425
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Card view",
+    "b": [
+     0.0389,
+     0.7863,
+     0.9611,
+     0.8075
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.8163,
+     1,
+     0.9183
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Switch cards using volume buttons",
+    "b": [
+     0.0389,
+     0.8338,
+     0.6593,
+     0.8575
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Use the volume buttons to change which card is displayed",
+    "b": [
+     0.0389,
+     0.8575,
+     0.7954,
+     0.9008
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.8163,
+     0.9611,
+     0.9183
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": false,
+    "b": [
+     0.8343,
+     0.8408,
+     0.9611,
+     0.8933
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "click": true,
+    "b": [
+     0,
+     0.9183,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Brighten screen",
+    "b": [
+     0.0389,
+     0.9358,
+     0.3204,
+     0.9596
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "summary",
+    "text": "Necessary for some scanners to work",
+    "b": [
+     0.0389,
+     0.9596,
+     0.637,
+     0.9738
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "widget_frame",
+    "b": [
+     0.7954,
+     0.9183,
+     0.9611,
+     0.9738
+    ]
+   },
+   {
+    "type": "Switch",
+    "id": "switchWidget",
+    "checked": true,
+    "b": [
+     0.8343,
+     0.9321,
+     0.9611,
+     0.9738
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

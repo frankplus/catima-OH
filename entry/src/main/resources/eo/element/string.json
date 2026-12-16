@@ -1,0 +1,964 @@
+{
+  "string": [
+    {
+      "name": "delete",
+      "value": "Forigi"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Sen strikodo"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tipo de strikodo"
+    },
+    {
+      "name": "cardId",
+      "value": "Identigilo de karto"
+    },
+    {
+      "name": "settings",
+      "value": "Agordoj"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Elekti strikodon"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versio: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Pri %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Kopirajto © 2019–%d Sylvia van Os kaj kontribuantoj"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "El dosiersistemo"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Enporti el dosiersistemo"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Eksportado malsukcesis"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Eksportado sukcesis"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Importado malsukcesis"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importado sukcesis"
+    },
+    {
+      "name": "exporting",
+      "value": "Eksportante…"
+    },
+    {
+      "name": "importing",
+      "value": "Importante…"
+    },
+    {
+      "name": "exportName",
+      "value": "Elporti"
+    },
+    {
+      "name": "importExport",
+      "value": "Importi/eksporti"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Aldoni karton"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Redakti karton"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Sendi…"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Foti"
+    },
+    {
+      "name": "no",
+      "value": "Ne"
+    },
+    {
+      "name": "yes",
+      "value": "Jes"
+    },
+    {
+      "name": "photos",
+      "value": "Fotoj"
+    },
+    {
+      "name": "points",
+      "value": "Poentoj"
+    },
+    {
+      "name": "currency",
+      "value": "Valuto"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Redakti strikodon"
+    },
+    {
+      "name": "card",
+      "value": "Karto"
+    },
+    {
+      "name": "never",
+      "value": "Neniam"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupoj: %s"
+    },
+    {
+      "name": "groups",
+      "value": "Grupoj"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Malhela"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Hela"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistema"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Etoso"
+    },
+    {
+      "name": "about",
+      "value": "Pri"
+    },
+    {
+      "name": "note",
+      "value": "Noto"
+    },
+    {
+      "name": "storeName",
+      "value": "Nomo"
+    },
+    {
+      "name": "confirm",
+      "value": "Konfirmi"
+    },
+    {
+      "name": "ok",
+      "value": "Bone"
+    },
+    {
+      "name": "edit",
+      "value": "Redakti"
+    },
+    {
+      "name": "save",
+      "value": "Konservi"
+    },
+    {
+      "name": "cancel",
+      "value": "Nuligi"
+    },
+    {
+      "name": "action_add",
+      "value": "Aldoni"
+    },
+    {
+      "name": "action_search",
+      "value": "Serĉi"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Ĉu forigi ĉi tiun karton?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Forigi karton"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Heligi barcode vido"
+    },
+    {
+      "name": "starImage",
+      "value": "Stelmarko"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Bildeto"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Bazita sur Lojaleco Karto Keychain\n\nkopirajto © 2016-2020 Branden Archer"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Elektu specifa dosiero de la dosiersistemo."
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "La datumoj estos skribita al loko de via elekto."
+    },
+    {
+      "name": "exportFailed",
+      "value": "Ne povis fari eksportadon"
+    },
+    {
+      "name": "importFailed",
+      "value": "Ne povis fari importadon"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Fari savkopion de viaj datumoj permesas movi ilin al alia aparato."
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Ne eblis analizi la URI de la importado"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Ne eblis trovi tiun karton"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Aldonu karton unue"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Karto Mallongirejo"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skani strikodon"
+    },
+    {
+      "name": "share",
+      "value": "Interŝanĝado"
+    },
+    {
+      "name": "star",
+      "value": "Aldoni al miaj markitaj"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Teni sur ekrano"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Datumoj importitaj"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Entajpu nomo de la grupo"
+    },
+    {
+      "name": "noGroups",
+      "value": "Klaki la + plus butonon por aldoni grupojn por enkategoriigo."
+    },
+    {
+      "name": "all",
+      "value": "Ĉiuj"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Mi deziras dividi karto kun vi"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Datumoj eksportitaj"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Ĉi tiu grupo estas malplena"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Klavu la \"+\" butonon por aldoni karton, aŭ importu el la menuo \" ⋮\""
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Bildo %s strikodo"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Permeso atingi fotilon estas bezonata por ĉi tiu ago…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Legi Catima kartojn"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Neniu rezulto. Provu ŝanĝi vian serĉon."
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Kreu kartojn kaj poste atribuu ilin al la grupo ĉi tie."
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Permeso legi stokadon estas bezonata por ĉi tiu ago…"
+    },
+    {
+      "name": "unstar",
+      "value": "Forigi de miaj markitaj"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Valida ĝis"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Ne eblis trovi strikodon"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Movi la strekodon al la supro de la ekrano"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Ne eblis legi bildon"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Montri informojn"
+    },
+    {
+      "name": "on_github",
+      "value": "sur GitHub"
+    },
+    {
+      "name": "archive",
+      "value": "Enarkivigi"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duoblaĵo"
+    },
+    {
+      "name": "unarchived",
+      "value": "Karto elarkivigita"
+    },
+    {
+      "name": "archived",
+      "value": "Karto enarkivigita"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Ne povis trovi subtenatan galerian apon"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Unue instalu retumilon"
+    },
+    {
+      "name": "importCards",
+      "value": "Importi kartojn"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Ŝanĝi al malantaŭa bildo"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Starigi altecon de strikodo"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Premi longe por redakti bildeton"
+    },
+    {
+      "name": "show_validity",
+      "value": "Montri validecon"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Elekti bildon el la galerio"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Elekti karton"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Elekti startdaton de valideco"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Regularo pri privateco"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Elektu findaton de valideco"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grupo ĝisdatigita"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Eliri"
+    },
+    {
+      "name": "moveDown",
+      "value": "Movi malsupren"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Eliri sen konservi?"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Valida ekde"
+    },
+    {
+      "name": "accept",
+      "value": "Akcepti"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "unarchive",
+      "value": "Elarkivigi"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Ŝanĝi al strikodo"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Nuna saldo: %s"
+    },
+    {
+      "name": "height",
+      "value": "Alteco"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Ĝenerala"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privateco"
+    },
+    {
+      "name": "group_edit",
+      "value": "Redakti grupon"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Kiom vi elspezis aŭ ricevis?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Entajpi kvanton"
+    },
+    {
+      "name": "previousCard",
+      "value": "Antaŭa"
+    },
+    {
+      "name": "nextCard",
+      "value": "Sekva"
+    },
+    {
+      "name": "reverse",
+      "value": "inversi la ordon"
+    },
+    {
+      "name": "translate_platform",
+      "value": "sur Weblate"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Malsukcesis ricevi bildodosieron"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Helpi traduki ĉi tiun apon"
+    },
+    {
+      "name": "welcome",
+      "value": "Bonvenon al Catima"
+    },
+    {
+      "name": "donate",
+      "value": "Doni"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Valida ekde: %s"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Preventas ekranŝloson dum rigardo al karto"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Apoj devos peti permeson por ricevi aliron"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Gruponomo jam uzata"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Gruponomo devas ne esti malplena"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Forigi grupon?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Unue instalu dosiermastrumilon."
+    },
+    {
+      "name": "addManually",
+      "value": "Entajpi la strikodon permane"
+    },
+    {
+      "name": "editGroup",
+      "value": "Redaktante grupon: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Eksvalidiĝis: %s"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Nevalida saldo"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importi datumojn de"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importi el Catima"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Ĝisdatigi saldon"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nomo"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Plej laste uzitaj"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Dato de eksvalidiĝo"
+    },
+    {
+      "name": "sort_by",
+      "value": "Ordigi laŭ"
+    },
+    {
+      "name": "version_history",
+      "value": "Versio historio"
+    },
+    {
+      "name": "credits",
+      "value": "Dankoj"
+    },
+    {
+      "name": "license",
+      "value": "Permesilo"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "kaj datumuzado"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Taksi ĉi tiun apon"
+    },
+    {
+      "name": "report_error",
+      "value": "Raporti eraron"
+    },
+    {
+      "name": "starred",
+      "value": "Markitaj"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Nova saldo: %s"
+    },
+    {
+      "name": "anyDate",
+      "value": "Iam ajn"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Ŝanĝi al antaŭa bildo"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Montri nomon sub la bildeto"
+    },
+    {
+      "name": "show_note",
+      "value": "Montri noton"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kartoj"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Agordoj de montrado"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Montri arkivitajn kartojn"
+    },
+    {
+      "name": "view_online",
+      "value": "Vidi enrete"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Pliaj opcioj"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Malŝaltas tempolimon de la ekrano dum rigardo al karto"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Preventi la ekranŝloson"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Permesi al aliaj apoj aliri miajn datumojn"
+    },
+    {
+      "name": "moveUp",
+      "value": "Movi supren"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Valida ĝis: %s"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Ebligita de: %s"
+    },
+    {
+      "name": "sort",
+      "value": "Ordigi"
+    },
+    {
+      "name": "source_repository",
+      "value": "Koda deponejo"
+    },
+    {
+      "name": "on_google_play",
+      "value": "sur Google Play"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Si vi volas peti subtenon, inkluzivu la sekvan informon:"
+    },
+    {
+      "name": "options",
+      "value": "Opcioj"
+    },
+    {
+      "name": "show_balance",
+      "value": "Montri saldon"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Aldoni karton sen strikodo"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "legi viajn Catima-kartojn kaj ĉiujn iliajn detalojn, inkluzive de notoj kaj bildoj"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Fotilo neatingebla"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Por skani strikodojn Catima bezonas atingorajton al via fotilo. Klaku ĉi tie por ŝanĝi viajn permesajn agordojn."
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Kopirajto © Sylvia van Os kaj kontribuantoj"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Bezonata por ke iuj skaniloj funkciu"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Ne eblas montri ĉi tiun strikodspecon. Ĝi eble estos subtenata en posta versio de la apo."
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Elektu la vouchervault.json eksporton de Voucher Vault kiun vi volas importi.\n\nKreu ĝin unue elektante \"Export\" en Voucher Vault."
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Sama kiel la identigo"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Starigi la valoron de la strikodo"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Valoro de la strikodo"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Bonvolu entajpi la pasvorton"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Entajpi pasvorton"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Malpligrandigas baterian uzadon sur OLED-ekranoj"
+    },
+    {
+      "name": "selectColor",
+      "value": "Elekti koloron"
+    },
+    {
+      "name": "setIcon",
+      "value": "Starigi bildeton"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Kampo devas ne esti malplena"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Entajpu la identigilon aŭ tekston sur via karto kaj premu la strikodon kiu aspektas kiel tiu sur via karto."
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Malŝalti poŝlampon"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Skani estas rekomendata"
+    },
+    {
+      "name": "continue_",
+      "value": "Daŭrigi"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Pura nigra fono por malhela temo"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importi el Loyalty Card Keychain"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Elektu la fidme-export-request-xxxxxx.zip exporton de FidMe kiun vi volas importi kaj poste elektu la tipojn de strikodo permane.\n\nKreu ĝin en via FidMe profilo elektante \"Data Protection\" kaj poste \"Extract my data\"."
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Malantaŭa bildo"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Via aparato ŝajnas ne havi fotilon. Se jes, provu restartigi la aparaton. Alie, uzu la butonon \"Pliaj opcioj\" sube por aldoni strikodon alimaniere."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "La valoro ne validas por la elektita tipo de strikodo"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importado nuligita"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Eksportado nuligita"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Liberaj triaj bibliotekoj: %s"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Elekti PDF-dosieron"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Subtenata dosiermastrumilo ne trovebla"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Dosiero nelegebla"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Kiun el la trovitaj strikodoj vi volas uzi?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Paĝo %d"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistemo"
+    },
+    {
+      "name": "app_resources",
+      "value": "Liberaj triaj risurcoj: %s"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Elektu la catima.zip eksporton kiun vi volas importi.\n\nKreu ĝin unue en la importi/eksporti menuo en alia Catima apo elektante 'eksporti' tie."
+    },
+    {
+      "name": "importFidme",
+      "value": "Importi el FidMe"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Starigi pasvorton por protekti vian eksporton (nedevige)"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Komunigebla URL ne generebla. Bonvolu raporti."
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Mi volas kunhavigi kelkajn kartojn kun vi"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Antaŭa bildo"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Starigi antaŭan bildon"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Starigi malantaŭan bildon"
+    },
+    {
+      "name": "removeImage",
+      "value": "Forigi bildon"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Ĉu ĝisdatigi strikodvaloron?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Vi ŝanĝis la identigon. Ĉu vi volas ankaŭ ĝisdatigi la strikodon por uzi la saman valoron?"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Elektu la LoyaltyCardKeychain.csv eksporton de Loyalty Card Keychain kiun vi volas importi.\n\nKreu ĝin unue de la \"Importi/eksporti\" menuo en Loyalty Card Keychain elektante \"eksporti\" tie."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importi el Voucher Vault"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Enŝalti poŝlampon"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Lingvo"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Entajpu la identigilon aŭ tekston sur via karto"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Identigilo devas ne esti malplena"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Aldoni karton alimaniere"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Ĉe kelkaj butikoj la strikodo malsamas la numero skribita sur la karto. Pro tio, enigi strikodon permane eble ne ĉiam funkcias. Estas forte rekomendite skani la strikodon per via fotilo anstataŭe. Ĉu vi ankoraŭ volas daŭrigi?"
+    },
+    {
+      "name": "spend",
+      "value": "Elspezi"
+    },
+    {
+      "name": "receive",
+      "value": "Ricevi"
+    },
+    {
+      "name": "app_license",
+      "value": "Rajtocedita libera softwaro, licencita laŭ GPLv3+"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Nevalida kvanto"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Uzi la malantaŭan bildon"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Uzi la antaŭan bildon"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Paŭzigi NFC"
+    }
+  ]
+}

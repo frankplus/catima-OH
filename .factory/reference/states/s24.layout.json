@@ -1,0 +1,241 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.2779,
+     0.9157,
+     0.7488
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.2779,
+     0.9157,
+     0.7488
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.2779,
+     0.9157,
+     0.7488
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.2779,
+     0.9157,
+     0.3504
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.2779,
+     0.9157,
+     0.3329
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Sort by",
+    "b": [
+     0.1426,
+     0.2975,
+     0.3259,
+     0.3329
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0843,
+     0.3329,
+     0.9157,
+     0.3504
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0843,
+     0.3504,
+     0.9157,
+     0.6129
+    ]
+   },
+   {
+    "type": "ListView",
+    "id": "select_dialog_listview",
+    "b": [
+     0.0843,
+     0.3504,
+     0.9157,
+     0.6129
+    ]
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Name",
+    "checked": true,
+    "b": [
+     0.0843,
+     0.3504,
+     0.9157,
+     0.4029
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Most recently added",
+    "checked": false,
+    "b": [
+     0.0843,
+     0.4029,
+     0.9157,
+     0.4554
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Most recently used",
+    "checked": false,
+    "b": [
+     0.0843,
+     0.4554,
+     0.9157,
+     0.5079
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Valid from",
+    "checked": false,
+    "b": [
+     0.0843,
+     0.5079,
+     0.9157,
+     0.5604
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Expiry",
+    "checked": false,
+    "b": [
+     0.0843,
+     0.5604,
+     0.9157,
+     0.6129
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "customPanel",
+    "b": [
+     0.0843,
+     0.6129,
+     0.9157,
+     0.6654
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "custom",
+    "b": [
+     0.0843,
+     0.6129,
+     0.9157,
+     0.6654
+    ]
+   },
+   {
+    "type": "CheckBox",
+    "id": "checkBox_reverse",
+    "text": "…in reversed order",
+    "click": true,
+    "checked": false,
+    "b": [
+     0.1333,
+     0.6129,
+     0.5861,
+     0.6654
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.6654,
+     0.9157,
+     0.7488
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5167,
+     0.6808,
+     0.6824,
+     0.7333
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "Sort",
+    "click": true,
+    "b": [
+     0.7019,
+     0.6808,
+     0.8574,
+     0.7333
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1260 @@
+{
+  "string": [
+    {
+      "name": "no",
+      "value": "Ei"
+    },
+    {
+      "name": "yes",
+      "value": "Kyllä"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Vaihdoit ID-tunnuksen. Haluatko päivittää myös viivakoodin käyttämään samaa arvoa?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Päivitetäänkö viivakoodin arvo?"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Haluan jakaa joitain kortteja kanssasi"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Arvo ei ole kelvollinen valitulle viivakoodityypille"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Tätä viivakoodityyppiä ei voi vielä näyttää. Sitä saatetaan tukea sovelluksen myöhemmässä versiossa."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Aseta viivakoodin arvo"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Sama kuin ID-tunnus"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Viivakoodin arvo"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Valitse vienti Voucher Vaultista tuotavaksi. \nLuo se painamalla \"Export\" Voucher Vaultissa."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Tuo Voucher Vault -varmuuskopiotiedostosta"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Valitse tuotava vientitiedostosi Loyalty Card Keychainista. \nTai luo se Loyalty Card Keychainin Import/Export-valikosta painamalla Vie."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Tuo Loyalty Card Keychain varmuuskopiotiedostosta"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Valitse vienti FidMe:stä tuotavaksi ja valitse viivakoodityypit manuaalisesti sen jälkeen. \nLuo se FidMe-profiilistasi valitsemalla \"Data Protection\" ja painamalla \"Extract my data\"."
+    },
+    {
+      "name": "importFidme",
+      "value": "Tuo FidMe-varmuuskopiotiedostosta"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Valitse tuotava vientitiedosto Catimasta. \nLuo se Catima-sovelluksen Tuo/vie-valikosta painamalla siellä ensin Vie."
+    },
+    {
+      "name": "importCatima",
+      "value": "Tuo Catima varmuuskopiotiedostosta"
+    },
+    {
+      "name": "accept",
+      "value": "Hyväksy"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Tietosuojakäytäntö"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Kanta-asiakaskortin avainnippu"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Tuo tietoja kohteesta"
+    },
+    {
+      "name": "points",
+      "value": "Pisteet"
+    },
+    {
+      "name": "currency",
+      "value": "Valuutta"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Kuvaa ei voitu lukea"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Viivakoodia ei löytynyt"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Siirrä viivakoodi näytön yläosaan"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Valitse viimeinen voimassaolopäivä"
+    },
+    {
+      "name": "never",
+      "value": "Ei koskaan"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Viimeinen voimassaolopäivä"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Muokkaa viivakoodia"
+    },
+    {
+      "name": "card",
+      "value": "Kortti"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Vanhentunut: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Vanhenee: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Ryhmät: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Valitse kuva galleriasta"
+    },
+    {
+      "name": "addManually",
+      "value": "Anna viivakoodi manuaalisesti"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Poistutaanko tallentamatta?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Poistu"
+    },
+    {
+      "name": "moveDown",
+      "value": "Siirrä alaspäin"
+    },
+    {
+      "name": "moveUp",
+      "value": "Siirrä ylöspäin"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Tiedostonhallintaohjelman avaaminen epäonnistui"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Poistetaanko ryhmä?"
+    },
+    {
+      "name": "all",
+      "value": "Kaikki"
+    },
+    {
+      "name": "noGroups",
+      "value": "Napsauta plus-painiketta (+) lisätäksesi ryhmät luokittelua varten"
+    },
+    {
+      "name": "groups",
+      "value": "Ryhmät"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Anna ryhmän nimi"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Tiedot viety"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Tiedot tuotu"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Haluan jakaa kortin kanssasi"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Estä näytön lukitus"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Pidä näyttö päällä"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Kirkasta näyttöä"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tumma"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Vaalea"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Järjestelmän oletus"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Teema"
+    },
+    {
+      "name": "settings",
+      "value": "Asetukset"
+    },
+    {
+      "name": "starImage",
+      "value": "Suosikkitähti"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Pienoiskuva"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Valitse viivakoodi"
+    },
+    {
+      "name": "app_resources",
+      "value": "Kolmannen osapuolen resurssit: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Kolmannen osapuolen kirjastot: %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versio: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Tietoja %s"
+    },
+    {
+      "name": "app_license",
+      "value": "Copyleft (käyttäjänoikeus) - vapaa ohjelmisto, lisenssi GPLv3+"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Perustuu Loyalty Card Keychain -sovellukseen\n\ntekijänoikeus © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Tekijänoikeus © 2019–%d Sylvia van Os ja avustajat"
+    },
+    {
+      "name": "about",
+      "value": "Tietoja"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Tiedostojärjestelmästä"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Valitse tietty tiedosto tiedostojärjestelmästä"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Tuo tiedostojärjestelmästä"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Tiedot kirjoitetaan valitsemaasi sijaintiin"
+    },
+    {
+      "name": "exporting",
+      "value": "Viedään…"
+    },
+    {
+      "name": "importing",
+      "value": "Tuodaan…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Vienti epäonnistui"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Vienti epäonnistui"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Vienti valmis"
+    },
+    {
+      "name": "importFailed",
+      "value": "Tuonti epäonnistui"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Tuonti epäonnistui"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Tuonti valmis"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Tietojesi varmuuskopiointi mahdollistaa niiden siirtämisen toiseen laitteeseen"
+    },
+    {
+      "name": "exportName",
+      "value": "Vie"
+    },
+    {
+      "name": "importExport",
+      "value": "Tuo/vie"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Tuonnin URI:n jäsentäminen epäonnistui"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Tätä korttia ei löytynyt"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Lisää ensin kortti"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kortin pikakuvake"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skannaa viivakoodi"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Lisää kortti"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Muokkaa korttia"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Lähetä…"
+    },
+    {
+      "name": "share",
+      "value": "Jaa"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "confirm",
+      "value": "Vahvista"
+    },
+    {
+      "name": "delete",
+      "value": "Poista"
+    },
+    {
+      "name": "edit",
+      "value": "Muokkaa"
+    },
+    {
+      "name": "save",
+      "value": "Tallenna"
+    },
+    {
+      "name": "cancel",
+      "value": "Peruuta"
+    },
+    {
+      "name": "unstar",
+      "value": "Poista suosikeista"
+    },
+    {
+      "name": "star",
+      "value": "Lisää suosikkeihin"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Ei viivakoodia"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Viivakoodin tyyppi"
+    },
+    {
+      "name": "cardId",
+      "value": "Kortin ID-tunnus"
+    },
+    {
+      "name": "note",
+      "value": "Lisätieto"
+    },
+    {
+      "name": "storeName",
+      "value": "Nimi"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Ei hakutuloksia, kokeile toisella hakutermillä."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Lisää kortti napsauttamalla plus-painiketta (+), tai mene ⋮-valikkoon tuodaksesi"
+    },
+    {
+      "name": "action_add",
+      "value": "Lisää"
+    },
+    {
+      "name": "action_search",
+      "value": "Hae"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Ota valokuva"
+    },
+    {
+      "name": "removeImage",
+      "value": "Poista kuva"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Aseta takakuva"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Aseta etukuva"
+    },
+    {
+      "name": "photos",
+      "value": "Valokuvat"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Takakuva"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Etukuva"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Poistetaanko tämä kortti?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Poista kortti"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Syötä salasana"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Jaettavaa URL-osoitetta ei voitu luoda"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Käytä taskulamppua"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Sammuta salamavalo"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Mahdollistanut: %s"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Järjestelmä"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Kieli"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Tämä ryhmä on tyhjä"
+    },
+    {
+      "name": "group_edit",
+      "value": "Muokkaa ryhmää"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Ryhmän nimi on jo käytössä"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Ryhmän nimi ei saa olla tyhjä"
+    },
+    {
+      "name": "group_updated",
+      "value": "Ryhmä päivitetty"
+    },
+    {
+      "name": "editGroup",
+      "value": "Muokataan ryhmää: %s"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Musta tausta tummalle teemalle"
+    },
+    {
+      "name": "setIcon",
+      "value": "Aseta pikkukuva"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nimi"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Viimeksi käytetyt"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Viimeinen voimassaoloaika"
+    },
+    {
+      "name": "reverse",
+      "value": "...käänteisessä järjestyksessä"
+    },
+    {
+      "name": "sort_by",
+      "value": "Lajitteluperuste"
+    },
+    {
+      "name": "credits",
+      "value": "Kiitettävää"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Auta kääntämään tämä sovellus"
+    },
+    {
+      "name": "license",
+      "value": "Lisenssi"
+    },
+    {
+      "name": "source_repository",
+      "value": "Lähdekoodivarasto"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHubissa"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "ja datan käyttö"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Playssa"
+    },
+    {
+      "name": "report_error",
+      "value": "Ilmoita ongelmasta"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Valitse kortti"
+    },
+    {
+      "name": "starred",
+      "value": "Tähdellä merkityt"
+    },
+    {
+      "name": "options",
+      "value": "Vaihtoehdot"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Jos haluat pyytää tukea, ilmoita seuraavat tiedot:"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Aseta salasana suojataksesi vientitiedostosi (valinnainen)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Syötä salasana"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Näytä tiedot"
+    },
+    {
+      "name": "version_history",
+      "value": "Versiohistoria"
+    },
+    {
+      "name": "sort",
+      "value": "Lajittele"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblatessa"
+    },
+    {
+      "name": "selectColor",
+      "value": "Valitse väri"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Arvostele tämä sovellus"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Lisää kortteja ja lisää ne ryhmään täällä"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Kuva %s viivakoodi"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kortti on poistettu arkistosta"
+    },
+    {
+      "name": "unarchive",
+      "value": "Poista arkistosta"
+    },
+    {
+      "name": "archived",
+      "value": "Kortti arkistoitu"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Tuettua kuvavalitsinta ei löytynyt"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Kaksoiskappale"
+    },
+    {
+      "name": "previousCard",
+      "value": "Edellinen"
+    },
+    {
+      "name": "nextCard",
+      "value": "Seuraava"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Asenna ensin verkkoselain"
+    },
+    {
+      "name": "welcome",
+      "value": "Tervetuloa Catimaan"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Kuinka paljon kulutit tai tienasit?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Syötä summa"
+    },
+    {
+      "name": "archive",
+      "value": "Arkistoi"
+    },
+    {
+      "name": "importCards",
+      "value": "Tuo kortteja"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Kuvatiedoston noutaminen epäonnistui"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Nykyinen saldo: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Uusi saldo: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Ei pääsyä kameraan"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Viivakoodien lukeminen vaatii, että Catimalla on käyttöoikeus kameraan. Napauta tästä muuttaaksesi oikeuksia."
+    },
+    {
+      "name": "updateBalance",
+      "value": "Päivitä saldo"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Tämä toiminto vaatii oikeuden käyttää kameraa…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Tämä toiminto vaatii oikeuden lukea tallennustilaa…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Kelvollinen alkaen"
+    },
+    {
+      "name": "anyDate",
+      "value": "Mikä tahansa päivämäärä"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Valitse kelvollinen päivämäärä"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Kelvollinen alkaen: %s"
+    },
+    {
+      "name": "donate",
+      "value": "Lahjoita"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Lue Catima-kortteja"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "lue korttisi ja kaikki niiden tiedot, mukaan lukien huomautukset ja kuvat"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Sallii Gadgetbrigde sovelluksen synkronoida sinun korttisi tuetuille kelloille"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Yksityisyys"
+    },
+    {
+      "name": "height",
+      "value": "Korkeus"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Vaihda etukuvaan"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Vaihda viivakoodiin"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Välttämätön, jotta jotkin skannerit toimivat"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Poistaa näytön aikakatkaisun korttia katsellessa"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Poistaa näyttölukituksen käytöstä korttia katsellessa"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Synkronoi Gadgetbridgen avulla"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Vähentää akun käyttöä OLED-näytöillä"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Vaihda takakuvaan"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Aseta viivakoodin korkeus"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Pitkä painallus pikkukuvan muokkaamiseksi"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Näytä nimi pikkukuvan alapuolella"
+    },
+    {
+      "name": "show_note",
+      "value": "Näytä huomautus"
+    },
+    {
+      "name": "show_balance",
+      "value": "Näytä saldo"
+    },
+    {
+      "name": "show_validity",
+      "value": "Näytä kelpoisuus"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Korttinäkymä"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Yleiset"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Näyttövalinnat"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Tekijänoikeus © Sylvia van Os ja avustajat"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Näytä arkistoidut kortit"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kortin tunniste ei saa olla tyhjä"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Lisää kortti toisella tavalla"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Lisää valintoja"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Anna kortin tunnistenumero tai kortissa oleva teksti"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Lisää kortti jossa ei ole viivakoodia"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Kenttä ei saa olla tyhjä"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Syötä kortissa näkyvä numero tai teksti ja klikkaa viivakoodia, joka vastaa kortissa olevaa koodia."
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Virheellinen saldo"
+    },
+    {
+      "name": "view_online",
+      "value": "Näytä verkossa"
+    },
+    {
+      "name": "continue_",
+      "value": "Jatka"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Skannausta suositellaan"
+    },
+    {
+      "name": "spend",
+      "value": "Kuluta"
+    },
+    {
+      "name": "receive",
+      "value": "Vastaanota"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Virheellinen määrä"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Joidenkin korttien kohdalla viivakoodin arvo eroaa kortilla olevasta numerosta. Tämän takia viivakoodin syöttäminen käsin ei aina toimi. On suositeltua skannata viivakoodi kameralla. Haluatko silti jatkaa?"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Valitse PDF-tiedosto"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Tiedostoa ei voitu lukea"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Tuettua tiedostonhallintasovellusta ei löytynyt"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Mitä löytyneistä viivakoodeista haluat käyttää?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Sivu %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Laitteessasi ei näytä olevan kameraa. Jos näin käy, yritä käynnistää laite uudelleen. Muussa tapauksessa käytä alla olevaa Lisää vaihtoehtoja -painiketta lisätäksesi viivakoodin toisella tavalla."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Tuonti peruttu"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Vienti peruttu"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Käytä takakuvaa"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Käytä etukuvaa"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Vaihtele korttien välillä äänenvoimakkuuspainikkeilla"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Käytä äänenvoimakkuuspainikkeita vaihtaaksesi näytettävän kortin"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automaattinen"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Korttinäkymä"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Saraketta pystytilassa"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Saraketta vaakatilassa"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Valitse Passbook-tiedosto (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Tämä tiedosto ei ole tuettu"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Tapahtui virhe"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Voimassa alkaen"
+    },
+    {
+      "name": "width",
+      "value": "Leveys"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Aseta viivakoodin leveys"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Korttiluettelo"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Kun olet lisännyt kanta-asiakaskortteja Catimaan, ne näkyvät täällä. Jos sinulla on kortteja, varmista, etteivät ne kaikki ole arkistoituja."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kortti %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kortti %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Älä kierrä laitetta, koska se peruu toiminnon"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Valitettavasti %s kaatui. Auta korjaamaan ongelma lähettämällä virheraportti."
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Kysy kaatumisraporttien lähettämisestä"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Kun käytössä, sinulta kysytään lupa lähettää raportti kaatumisen yhteydessä. Kaatumisraportteja ei koskaan lähetetä automaattisesti."
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopioi arvo"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Kopioitu leikepöydälle"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Arvoa ei löytynyt"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Viivakoodin koodaus"
+    },
+    {
+      "name": "back",
+      "value": "Takaisin"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Jos mahdollista lisää tietoja toiminnastasi täällä:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s pysähtymisraportti"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Keskeytä NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Keskeyttää NFC:n, jotta NFC-maksut eivät aktivoituisi korttia katsoessa"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Viimeksi lisätty"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Suurenna etukuvaa"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Suurenna takakuvaa"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Näytä kortin tunniste"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC on keskeytetty"
+    },
+    {
+      "name": "change_settings",
+      "value": "Muuta asetuksia"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "NFC:n keskeyttäminen epäonnistui"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Avaa kuvagalleriassa"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Synkronoi Wear OS kanssa"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Salli Wear OS kumppani sovelluksen lukea korttejasi Bluetoothin kautta"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima vaatii oikeuden, jonka kielsit synkronoidakseen sinun Wear OS älykellosi kanssa"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Sallitut Wear OS laitteet"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Hallitse laitteita, joille on sallittu synkronointi Bluetoothin kautta"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Ei sallittuja laitteita"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Estetyt Wear OS laitteet"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Hallitse estettyjä Wear OS laitteita"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Ei estettyjä laitteita"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Poista laite?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Poista %1$s Catimasta? Se ei voi enää synkronoida korttejasi."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Poista %1$s estettyjen listalta? Se voi lähettää pyyntöjä uudelleen."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Poista"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Poista laite painamalla."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS laiteyhdistys"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS laite haluaa synkronoida"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Salli %1$s pääsyn korttiisi?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Salli"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Estä"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s voi nyt synkronoida."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s estettiin."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Uusi valtuutuspyyntö %1$s:lta"
+    },
+    {
+      "name": "open_settings",
+      "value": "Avaa asetukset"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS kumppani"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catiman synkronointi Wear OS:ään aktiivinen"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Älykellotuki"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Wear OS synkronointipalvelun aloitus epäonnistui"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS synkronoinnin kriittinen virhe"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Tämä laite oli ennen auktorisoitu, mutta nyt esittää erilaista identiteettitokenia. Tämä tapahtuu kun Wear OS sovellus uudelleenasennetaan tai kaikki data poistetaan. Tämä voi myös merkitä Bluetooth MAC huijaussyrityksen.\n\nHyväksy vain silloin, jos olet lähiaikoina uudelleenasentanut Catima Wear OS sovelluksen tällä kellolla."
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android esti Wear OS palvelun aloittamisen"
+    }
+  ]
+}

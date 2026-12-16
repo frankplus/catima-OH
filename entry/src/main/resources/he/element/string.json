@@ -1,0 +1,36 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "חיפוש"
+    },
+    {
+      "name": "action_add",
+      "value": "הוסף"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "לחץ על כפתור הפלוס (+) כדי להוסיף כרטיס, או ייבא מתפריט ⋮."
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "אין תוצאות. נסה לשנות את החיפוש."
+    },
+    {
+      "name": "storeName",
+      "value": "שם החנות"
+    },
+    {
+      "name": "note",
+      "value": "הערות"
+    },
+    {
+      "name": "barcodeType",
+      "value": "סוג ברקוד"
+    },
+    {
+      "name": "noBarcode",
+      "value": "אין ברקוד"
+    }
+  ]
+}

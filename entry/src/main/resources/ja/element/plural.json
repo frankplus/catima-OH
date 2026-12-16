@@ -1,0 +1,76 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 枚"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "選択済み: %d 枚"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 枚のカードを削除しますか？"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 枚のカードの削除"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%s ポイント"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%1$d のカード (%2$d アーカイブ済み)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 台のデバイスが許可されています"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 台のデバイスがブロックされています"
+        }
+      ]
+    }
+  ]
+}

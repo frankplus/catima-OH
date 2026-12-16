@@ -1,0 +1,381 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "contentPanel",
+    "scroll": true,
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "RelativeLayout",
+    "id": "chooser_header",
+    "b": [
+     0,
+     0.5533,
+     1,
+     0.5754
+    ]
+   },
+   {
+    "type": "View",
+    "id": "drag",
+    "b": [
+     0.4222,
+     0.5621,
+     0.5778,
+     0.5667
+    ]
+   },
+   {
+    "type": "TabHost",
+    "id": "profile_tabhost",
+    "b": [
+     0,
+     0.5754,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "tabcontent",
+    "b": [
+     0,
+     0.5754,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewPager",
+    "id": "profile_pager",
+    "b": [
+     0,
+     0.5754,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "GridView",
+    "id": "resolver_list",
+    "b": [
+     0,
+     0.5754,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content_preview_text_area",
+    "b": [
+     0,
+     0.5754,
+     1,
+     0.7233
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "headline",
+    "text": "Sharing text",
+    "b": [
+     0.0389,
+     0.5754,
+     0.2694,
+     0.6017
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ViewGroup",
+    "id": "text_preview_layout",
+    "b": [
+     0.0389,
+     0.6192,
+     0.9611,
+     0.6938
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "content_preview_text",
+    "text": "I want to share a card with you\n\nBakery: https://catima.app/share#store%3DBakery%26note%3DFree%2Bcoffee%2Bevery%2B10th%2Bvisit%26balance%3D25%26balancetype%3DEUR%26expiry%3D1893456000000%26cardid%3D998877%26barcodetype%3DCODE_128%26barcodeencoding%3DISO-8859-1%26headercolor%3D-416706",
+    "b": [
+     0.0583,
+     0.6279,
+     0.8241,
+     0.685
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "copy",
+    "desc": "Copy",
+    "click": true,
+    "b": [
+     0.8343,
+     0.6304,
+     0.9509,
+     0.6829
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "chooser_row_text_option",
+    "text": "No recommended people to share with",
+    "b": [
+     0,
+     0.7746,
+     1,
+     0.7958
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0,
+     0.8475,
+     0.2,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.0315,
+     0.8583,
+     0.1676,
+     0.9196
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Nearby Share",
+    "b": [
+     0.0102,
+     0.9271,
+     0.1898,
+     0.945
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.2,
+     0.8475,
+     0.4,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.2315,
+     0.8583,
+     0.3676,
+     0.9196
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Catima",
+    "b": [
+     0.2102,
+     0.9271,
+     0.3898,
+     0.945
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.4,
+     0.8475,
+     0.6,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.4315,
+     0.8583,
+     0.5676,
+     0.9196
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Notally",
+    "b": [
+     0.4102,
+     0.9271,
+     0.5898,
+     0.945
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.6,
+     0.8475,
+     0.8,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.6315,
+     0.8583,
+     0.7676,
+     0.9196
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Telegram X",
+    "b": [
+     0.6102,
+     0.9271,
+     0.7898,
+     0.945
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.8,
+     0.8475,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "icon",
+    "b": [
+     0.8315,
+     0.8583,
+     0.9676,
+     0.9196
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Chrome",
+    "b": [
+     0.8102,
+     0.9271,
+     0.9898,
+     0.945
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0,
+     0.9933,
+     0.2,
+     1
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.2,
+     0.9933,
+     0.4,
+     1
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.4,
+     0.9933,
+     0.6,
+     1
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.6,
+     0.9933,
+     0.8,
+     1
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "item",
+    "click": true,
+    "b": [
+     0.8,
+     0.9933,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

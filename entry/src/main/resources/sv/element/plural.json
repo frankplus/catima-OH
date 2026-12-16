@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d valt"
+        },
+        {
+          "quantity": "other",
+          "value": "%d valda"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kort"
+        },
+        {
+          "quantity": "other",
+          "value": "%d korten"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Ta bort detta %d kort permanent?"
+        },
+        {
+          "quantity": "other",
+          "value": "Ta bort dessa %d kort permanent?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Radera %d kort"
+        },
+        {
+          "quantity": "other",
+          "value": "Radera %d kort"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s poäng"
+        },
+        {
+          "quantity": "other",
+          "value": "%s poäng"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kort (%2$d arkiverat)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kort (%2$d arkiverade)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d tillåten enhet"
+        },
+        {
+          "quantity": "other",
+          "value": "%d tillåtna enheter"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d blockerad enhet"
+        },
+        {
+          "quantity": "other",
+          "value": "%d blockerade enheter"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "搜尋"
+    },
+    {
+      "name": "action_add",
+      "value": "新增"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "點選 + 按鈕以新增卡片，或從 ⋮ 選單中匯入"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "找不到相關結果。試試其他關鍵字。"
+    },
+    {
+      "name": "storeName",
+      "value": "名稱"
+    },
+    {
+      "name": "note",
+      "value": "註記"
+    },
+    {
+      "name": "cardId",
+      "value": "卡片 ID"
+    },
+    {
+      "name": "barcodeType",
+      "value": "條碼種類"
+    },
+    {
+      "name": "noBarcode",
+      "value": "無條碼"
+    },
+    {
+      "name": "star",
+      "value": "新增至收藏"
+    },
+    {
+      "name": "app_license",
+      "value": "公共版權（Copylefted）的自由軟體，許可 GPLv3+"
+    },
+    {
+      "name": "unstar",
+      "value": "從收藏中移除"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "save",
+      "value": "儲存"
+    },
+    {
+      "name": "edit",
+      "value": "編輯"
+    },
+    {
+      "name": "delete",
+      "value": "刪除"
+    },
+    {
+      "name": "confirm",
+      "value": "確認"
+    },
+    {
+      "name": "about",
+      "value": "關於"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "關於 %s"
+    },
+    {
+      "name": "accept",
+      "value": "接受"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "新增卡片"
+    },
+    {
+      "name": "addFromImage",
+      "value": "從圖庫中選擇圖片"
+    },
+    {
+      "name": "addManually",
+      "value": "手動輸入 ID"
+    },
+    {
+      "name": "all",
+      "value": "全部"
+    },
+    {
+      "name": "balance",
+      "value": "餘額"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "餘額：%s"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "基於 Loyalty Card Keychain\n著作權所有 © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "barcodeId",
+      "value": "條碼內容"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "圖片為 %s 的條碼"
+    },
+    {
+      "name": "card",
+      "value": "卡片"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "卡片捷徑"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "選擇逾期日期"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "從地點匯入資料"
+    },
+    {
+      "name": "credits",
+      "value": "貢獻者"
+    },
+    {
+      "name": "currency",
+      "value": "幣別"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "版本：%s"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "永久刪除此卡片？"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "刪除此群組？"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "刪除卡片"
+    },
+    {
+      "name": "editBarcode",
+      "value": "編輯條碼"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "編輯卡片"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "輸入群組名稱"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "無法讀取此圖片"
+    },
+    {
+      "name": "expiryDate",
+      "value": "逾期日期"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "逾期於：%s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "已逾期：%s"
+    },
+    {
+      "name": "exportFailed",
+      "value": "無法進行匯出"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "匯出失敗"
+    },
+    {
+      "name": "exporting",
+      "value": "匯出中…"
+    },
+    {
+      "name": "exportName",
+      "value": "匯出"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "資料將寫至您所選的位置"
+    },
+    {
+      "name": "exportPassword",
+      "value": "透過密碼保護您的匯出檔（選用）"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "輸入密碼"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "已匯出資料"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "已匯出"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "無法開啟檔案管理員"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "無法讀取匯入 URI"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "正面圖片"
+    },
+    {
+      "name": "groups",
+      "value": "群組"
+    },
+    {
+      "name": "groupsList",
+      "value": "群組：%s"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "幫助翻譯本程式"
+    },
+    {
+      "name": "importExport",
+      "value": "匯入／匯出"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "匯入失敗"
+    },
+    {
+      "name": "importFailed",
+      "value": "無法匯入資料"
+    },
+    {
+      "name": "importing",
+      "value": "匯入中…"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "已匯入"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "我想要分享些卡片給你"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "我想要分享張卡片給你"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "不儲存就離開？"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "離開"
+    },
+    {
+      "name": "license",
+      "value": "許可"
+    },
+    {
+      "name": "never",
+      "value": "永不"
+    },
+    {
+      "name": "no",
+      "value": "否"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "找不到可用的條碼"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "無法找到此卡片"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "請先新增卡片"
+    },
+    {
+      "name": "sort",
+      "value": "排列"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "名稱"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "最近使用"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "逾期日期"
+    },
+    {
+      "name": "reverse",
+      "value": "...以反序排列"
+    },
+    {
+      "name": "sort_by",
+      "value": "排列方式"
+    },
+    {
+      "name": "version_history",
+      "value": "版本歷史"
+    },
+    {
+      "name": "source_repository",
+      "value": "原始碼版本庫"
+    },
+    {
+      "name": "on_github",
+      "value": "於 GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "及資料使用"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "替本 App 評分"
+    },
+    {
+      "name": "on_google_play",
+      "value": "於 Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "回報錯誤"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "設定條碼內容"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "與 ID 相同"
+    },
+    {
+      "name": "photos",
+      "value": "圖片"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "設定正面圖片"
+    },
+    {
+      "name": "setBackImage",
+      "value": "設定背面圖片"
+    },
+    {
+      "name": "removeImage",
+      "value": "移除圖片"
+    },
+    {
+      "name": "takePhoto",
+      "value": "拍照"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "更新條碼內容？"
+    },
+    {
+      "name": "yes",
+      "value": "是"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "請輸入密碼"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "開啟手電筒"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "關閉手電筒"
+    },
+    {
+      "name": "settings_locale",
+      "value": "語言"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "系統語言"
+    },
+    {
+      "name": "app_contributors",
+      "value": "感謝以下貢獻者：%s"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "隱私權政策"
+    },
+    {
+      "name": "settings",
+      "value": "設定"
+    },
+    {
+      "name": "share",
+      "value": "分享"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "系統主題"
+    },
+    {
+      "name": "settings_theme",
+      "value": "主題"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "縮圖"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "此群組為空"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "淺色"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "深色"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "調高螢幕亮度"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "螢幕恆亮"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "顯示在螢幕鎖定上方"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "已匯入資料"
+    },
+    {
+      "name": "moveUp",
+      "value": "往上移動"
+    },
+    {
+      "name": "moveDown",
+      "value": "往下移動"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "sendLabel",
+      "value": "送出…"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "掃描條碼"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "備份您的資料以將其轉移至其他裝置中"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "自檔案系統中匯入"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "自檔案系統中選取檔案"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "自檔案系統"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "著作權所有 © 2019–%d Sylvia van Os 與其他貢獻者"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "自 Voucher Vault 中匯入"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "請選取您從 Voucher Vault 匯出的檔案以進行匯入。\n您可以在 Voucher Vault 中按下「匯出」來建立此檔案。"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "自 Loyalty Card Keychain 中匯入"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "請選取您從 Loyalty Card Keychain 匯出的檔案以進行匯入。\n您可以在 Loyalty Card Keychain 的「匯入／匯出」選單中按下「匯出」來建立此檔案。"
+    },
+    {
+      "name": "importFidme",
+      "value": "自 FidMe 匯入"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "請選取您從 FidMe 匯出的檔案以進行匯入，並在之後手動選擇條碼類型。\n您可以在 FidMe 的個人檔案中選擇「Data Protection」，然後按下「Extract my data」來建立此檔案。"
+    },
+    {
+      "name": "importCatima",
+      "value": "自卡提碼匯入"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "請選取您從 Catima 匯出檔案以進行匯入。\n您可以在另一台裝置的 Catima 應用程式中，透過「匯入／匯出」選單按下「匯出」來建立此檔案。"
+    },
+    {
+      "name": "points",
+      "value": "點"
+    },
+    {
+      "name": "app_libraries",
+      "value": "第三方程式庫：%s"
+    },
+    {
+      "name": "app_resources",
+      "value": "第三方資源：%s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "選擇條碼"
+    },
+    {
+      "name": "noGroups",
+      "value": "請點選 + 加號按鈕新增群組"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "將條碼移至螢幕上方"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "萬用卡片錢包"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "尚支援此條碼種類，但未來版本的應用程式可能會支援此條碼種類。"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "條碼內容不適用於此條碼種類"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "背面圖片"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "您已更新了 ID，是否要更新條碼內容以匹配此 ID？"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "無法建立可分享的 URL"
+    },
+    {
+      "name": "starImage",
+      "value": "收藏標示"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "建立一些卡片，然後將它們分配到這個群組中"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "顯示資訊"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "選擇卡片"
+    },
+    {
+      "name": "starred",
+      "value": "已收藏"
+    },
+    {
+      "name": "selectColor",
+      "value": "選擇顏色"
+    },
+    {
+      "name": "setIcon",
+      "value": "設定縮圖"
+    },
+    {
+      "name": "group_edit",
+      "value": "編輯群組"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "此群組名稱已存在"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "群組名稱不能為空"
+    },
+    {
+      "name": "group_updated",
+      "value": "已更新群組"
+    },
+    {
+      "name": "editGroup",
+      "value": "編輯群組中：%s"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "使用深色主題時，使用純黑色背景"
+    },
+    {
+      "name": "translate_platform",
+      "value": "於 Weblate"
+    },
+    {
+      "name": "options",
+      "value": "選項"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "如果您想請求協助，請附上以下訊息："
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "無法擷取圖片檔案"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "重複"
+    },
+    {
+      "name": "archive",
+      "value": "封存"
+    },
+    {
+      "name": "unarchive",
+      "value": "解除封存"
+    },
+    {
+      "name": "archived",
+      "value": "卡片已封存"
+    },
+    {
+      "name": "unarchived",
+      "value": "卡片已解除封存"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "先安裝網頁瀏覽器"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "無法找到支援的圖片選取器"
+    },
+    {
+      "name": "previousCard",
+      "value": "上一張"
+    },
+    {
+      "name": "nextCard",
+      "value": "下一張"
+    },
+    {
+      "name": "welcome",
+      "value": "歡迎使用卡提碼"
+    },
+    {
+      "name": "importCards",
+      "value": "導入卡片"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "卡提碼需要鏡頭使用權才能夠掃描條碼， 點擊這裏更變你的權限設定。"
+    },
+    {
+      "name": "validFromDate",
+      "value": "生效"
+    },
+    {
+      "name": "anyDate",
+      "value": "任何日期"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "選擇生效日期"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "生效日期：%s"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "這個行動需要閱讀儲存空間的權限…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "這個行動需要使用鏡頭的權限…"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "不能使用鏡頭"
+    },
+    {
+      "name": "updateBalance",
+      "value": "更新餘額"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "你花費或收到了多少錢？"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "輸入金額"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "餘額：%s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "新的餘額：%s"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "選擇條碼"
+    },
+    {
+      "name": "show_note",
+      "value": "顯示備註"
+    },
+    {
+      "name": "show_balance",
+      "value": "顯示餘額"
+    },
+    {
+      "name": "show_validity",
+      "value": "顯示有效性"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "選擇正面圖片"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "選擇背面圖片"
+    },
+    {
+      "name": "height",
+      "value": "高"
+    },
+    {
+      "name": "donate",
+      "value": "捐款"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "長按以編輯縮圖"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "在縮圖下方顯示名稱"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "設定條碼高度"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "著作權所有© Sylvia van Os與其他貢獻者"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "讀取卡提碼卡片"
+    },
+    {
+      "name": "app_name",
+      "value": "卡提碼"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "讀取卡提碼卡片及卡片資訊，包含註記與圖片"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "觀看卡片時繞過螢幕鎖定功能"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "允許 Gadgetbridge 應用程式同步卡片到支援的手表"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "與 Gadgetbridge 同步"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "觀看卡片時延長螢幕超時設定"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "無效餘額"
+    },
+    {
+      "name": "view_online",
+      "value": "網站上顯示"
+    },
+    {
+      "name": "action_more_options",
+      "value": "更多選項"
+    },
+    {
+      "name": "action_display_options",
+      "value": "螢幕"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "降低OLED螢幕使用的電力"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "卡片檢視"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "新增無條碼卡片"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "顯示已封存卡片"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "隱私權"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "一般"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "卡片 ID 不能為空"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "以其它方式新增卡片"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "輸入卡片上的 ID 或文字，並按下和你的卡片上的條碼相符的條碼。"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "輸入卡片上的 ID 或文字"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "一些條碼掃描器需要此設定方能運作"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "欄位不能為空"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "建議掃描"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "找不到支援的檔案管理器"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "選擇一個 PDF 檔案"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "無法讀取此檔案"
+    },
+    {
+      "name": "receive",
+      "value": "接收"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "無效的數值"
+    },
+    {
+      "name": "continue_",
+      "value": "繼續"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "你想要使用哪個找到的條碼？"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "第 %d 頁"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "有些卡片上的條碼數值與卡面上印的號碼可能不同，因此手動輸入條碼可能無法正常運作。建議您改用相機掃描條碼。您仍要繼續嗎？"
+    },
+    {
+      "name": "spend",
+      "value": "花費"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "您的裝置似乎沒有相機鏡頭。如果實際上有相機鏡頭，請嘗試重新啟動此裝置，否則請點選下方的「更多」按鈕，以其它方式新增條碼。"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "已取消匯出"
+    },
+    {
+      "name": "importCancelled",
+      "value": "已取消匯入"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "使用正面圖片"
+    },
+    {
+      "name": "useBackImage",
+      "value": "使用背面圖片"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "使用音量按鈕來切換顯示的卡片"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "使用音量按鈕切換卡片"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "自動"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "卡片概覽"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "縱向模式下的列數"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "横向模式下的列數"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "選擇 Passbook 檔案 (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "不支援此檔案"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "發生錯誤"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "有效期限開始日"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "加入卡提碼的卡片會在這顯示。若您已加入卡片，請確認卡片是否被歸檔。"
+    },
+    {
+      "name": "width",
+      "value": "寬"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "卡片清單"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "設定條碼寬度"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "卡片 %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "卡片 %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "請勿旋轉裝置，否則此操作將被取消"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "很抱歉，%s 已發生當機。請協助我們修正此問題，並傳送錯誤報告給我們。"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "如果可以的話，請在此提供您當時的操作詳細資訊："
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s 當機報告"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "詢問是否傳送當機報告"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "啟用後，當發生當機時系統會詢問您是否要回報。當機報告絕不會自動傳送。"
+    },
+    {
+      "name": "copy_value",
+      "value": "複製值"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "已複製到剪貼簿"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "未找到值"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "條碼編碼"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "暫停 NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "暫停 NFC，以防止在檢視卡片時觸發 NFC 付款"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC 已暫停"
+    },
+    {
+      "name": "change_settings",
+      "value": "變更設定"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "暫停 NFC 失敗"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "最近添加"
+    },
+    {
+      "name": "show_card_id",
+      "value": "顯示卡片 ID"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "與 WearOS 同步"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "允許的 Wear OS 裝置"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "放大正面圖片"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "放大背面圖片"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "允許 Wear OS 配套應用程式透過藍牙讀取您的卡片"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima 需要您先前拒絕的權限，才能與您的 Wear OS 智慧手錶同步"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "管理允許透過藍牙同步的裝置"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "沒有已允許的裝置"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "已封鎖的 Wear OS 裝置"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "管理已封鎖的 Wear OS 裝置"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "沒有已封鎖的裝置"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "要移除裝置嗎？"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "要從 Catima 移除 %1$s 嗎？此裝置之後將無法再同步您的卡片。"
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "要將 %1$s 從封鎖清單中移除嗎？此裝置將可再次要求存取權限。"
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "移除"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s（%2$s）"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "輕觸裝置即可將其移除。"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS 裝置配對"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS 裝置要求同步"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "要允許 %1$s 存取您的卡片嗎？"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "允許"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "封鎖"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "已允許 %1$s 進行同步。"
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "已封鎖 %1$s。"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "來自 %1$s 的新授權要求"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "此裝置先前已獲得授權，但現在提供了不同的身分識別權杖。重新安裝 Wear OS 應用程式或清除其資料時可能會發生此情況，也可能表示有人嘗試偽造藍牙 MAC 位址。\n\n只有在您最近曾於這支手錶上重新安裝 Catima Wear OS 應用程式時，才接受此要求。"
+    },
+    {
+      "name": "open_settings",
+      "value": "開啟設定"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "在圖片庫中開啟"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS 配套應用程式"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS 同步中"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "智慧手錶支援"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "無法啟動 Wear OS 同步服務"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS 同步發生嚴重錯誤"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android 阻擋了啟動 Wear OS 服務"
+    },
+    {
+      "name": "view_more",
+      "value": "查看更多"
+    }
+  ]
+}

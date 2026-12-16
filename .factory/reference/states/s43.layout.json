@@ -1,0 +1,143 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "desc": "Navigate up",
+    "click": true,
+    "b": [
+     0,
+     0.0575,
+     0.1361,
+     0.1188
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Scan barcode",
+    "b": [
+     0.1454,
+     0.0721,
+     0.4731,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "action_toggle_flashlight",
+    "desc": "Turn flashlight off",
+    "click": true,
+    "b": [
+     0.8824,
+     0.0617,
+     1,
+     0.1142
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "zxing_barcode_scanner",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "zxing_barcode_surface",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "View",
+    "id": "zxing_viewfinder_view",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "card_input_container",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "fabOtherOptions",
+    "text": "More options",
+    "click": true,
+    "b": [
+     0.5796,
+     0.895,
+     0.9611,
+     0.9563
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

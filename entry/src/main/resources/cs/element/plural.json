@@ -1,0 +1,148 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Opravdu chcete trvale odstranit %d kartu?"
+        },
+        {
+          "quantity": "few",
+          "value": "Opravdu chcete trvale odstranit %d karty?"
+        },
+        {
+          "quantity": "other",
+          "value": "Opravdu chcete trvale odstranit %d karet?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Odstranit %d kartu"
+        },
+        {
+          "quantity": "few",
+          "value": "Odstranit %d karty"
+        },
+        {
+          "quantity": "other",
+          "value": "Odstranit %d karet"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d karta"
+        },
+        {
+          "quantity": "few",
+          "value": "%d karty"
+        },
+        {
+          "quantity": "other",
+          "value": "%d karet"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Vybrána %d karta"
+        },
+        {
+          "quantity": "few",
+          "value": "Vybrány %d karty"
+        },
+        {
+          "quantity": "other",
+          "value": "Vybráno %d karet"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s bod"
+        },
+        {
+          "quantity": "few",
+          "value": "%s body"
+        },
+        {
+          "quantity": "other",
+          "value": "%s bodů"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d karta (%2$d archivovaná)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d karty (%2$d archivované)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d karet (%2$d archivovaných)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d povolené zařízení"
+        },
+        {
+          "quantity": "few",
+          "value": "%d povolená zařízení"
+        },
+        {
+          "quantity": "many",
+          "value": "%d povolených zařízení"
+        },
+        {
+          "quantity": "other",
+          "value": "%d povolených zařízení"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d zablokované zařízení"
+        },
+        {
+          "quantity": "few",
+          "value": "%d zablokovaná zařízení"
+        },
+        {
+          "quantity": "many",
+          "value": "%d zablokovaných zařízení"
+        },
+        {
+          "quantity": "other",
+          "value": "%d zablokovaných zařízení"
+        }
+      ]
+    }
+  ]
+}

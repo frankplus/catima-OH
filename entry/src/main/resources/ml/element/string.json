@@ -1,0 +1,164 @@
+{
+  "string": [
+    {
+      "name": "noCardExistsError",
+      "value": "ആ കാർഡ് കണ്ടെത്താൻ കഴിഞ്ഞില്ല"
+    },
+    {
+      "name": "save",
+      "value": "സംരക്ഷിക്കുക"
+    },
+    {
+      "name": "storeName",
+      "value": "പേര്"
+    },
+    {
+      "name": "cardId",
+      "value": "കാർഡ് ഐഡി"
+    },
+    {
+      "name": "edit",
+      "value": "മാറ്റങ്ങൾ വെറുത്തുക"
+    },
+    {
+      "name": "barcodeType",
+      "value": "ബാർകോഡ് തരം"
+    },
+    {
+      "name": "noBarcode",
+      "value": "ബാർകോഡ് ഇല്ല"
+    },
+    {
+      "name": "delete",
+      "value": "ഇല്ലാതാക്കുക"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "ഈ കാർഡ് ശാശ്വതമായി ഇല്ലാതാക്കണോ?"
+    },
+    {
+      "name": "ok",
+      "value": "ശരി"
+    },
+    {
+      "name": "star",
+      "value": "കാർഡ് കാണുമ്പോൾ, നക്ഷത്ര ചിഹ്നം ദീർഘനേരം അമർത്തുമ്പോൾ മാത്രമേ ടെക്‌സ്‌റ്റ് ദൃശ്യമാകൂ"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "നിങ്ങളുടെ ഡാറ്റ ബാക്കപ്പ് ചെയ്യുന്നത് മറ്റൊരു ഉപകരണത്തിലേക്ക് നീക്കാൻ അനുവദിക്കുന്നു."
+    },
+    {
+      "name": "importExport",
+      "value": "ഇറക്കുമതി/കയറ്റുമതി"
+    },
+    {
+      "name": "sendLabel",
+      "value": "അയയ്‌ക്കുക…"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "കാർഡ് ചേർക്കുക"
+    },
+    {
+      "name": "exportName",
+      "value": "കയറ്റുമതി"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "ഒരു കാർഡ് ചേർക്കാൻ + പ്ലസ് ബട്ടൺ ക്ലിക്ക് ചെയ്യുക, അല്ലെങ്കിൽ ⋮ മെനുമൂലം ഇമ്പോർട്ട് ചെയ്യുക."
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "ഫലങ്ങളൊന്നുമില്ല. നിങ്ങളുടെ തിരയൽ മാറ്റാൻ ശ്രമിക്കുക."
+    },
+    {
+      "name": "cancel",
+      "value": "റദ്ദാക്കുക"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "ഇറക്കുമതി ചെയ്തത്"
+    },
+    {
+      "name": "confirm",
+      "value": "സ്ഥിരീകരിക്കുക"
+    },
+    {
+      "name": "unstar",
+      "value": "പ്രിയപ്പെട്ടവയിൽ നിന്ന് നീക്കം ചെയ്യുക"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "ബാർകോഡ് സ്കാൻ ചെയ്യുക"
+    },
+    {
+      "name": "action_search",
+      "value": "കണ്ടെത്തുക"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "കുറച്ച് കാർഡുകൾ സൃഷ്‌ടിക്കുക, തുടർന്ന് അവ ഇവിടെയുള്ള ഗ്രൂപ്പിലേക്ക് അസൈൻ ചെയ്യുക."
+    },
+    {
+      "name": "editCardTitle",
+      "value": "കാർഡിൽ മാത്തം വെരുത്തുക"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "ആദ്യം ഒരു കാർഡ് ചേർക്കുക"
+    },
+    {
+      "name": "share",
+      "value": "പങ്കിടുക"
+    },
+    {
+      "name": "action_add",
+      "value": "ചേർക്കുക"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "കാർഡ് ഇല്ലാതാക്കുക"
+    },
+    {
+      "name": "app_name",
+      "value": "കേറ്റിമ"
+    },
+    {
+      "name": "note",
+      "value": "നോട്ട്"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "കാർഡ് ഷോർട്ക്കറ്"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s ബാർകോഡ്"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "നൽകിയ URL വ്യാകരിക്കാൻ കഴിഞ്ഞില്ല"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "ഈ പ്രവർത്തനത്തിന് ആവശ്യമായ സ്റ്റോറേജ് വായിക്കാനുള്ള അനുമതി വേണം…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "ഈ പ്രവർത്തനത്തിന് ക്യാമറ ആക്സസ് ചെയ്യുന്നതിന് അനുമതി വേണം.…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "കേറ്റിമ കാർഡ് വായിക്കുക"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "ക്യാമറയ്ക്കായി അനുമതി നേടാനായില്ല"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "നിങ്ങൾ ഇഷ്ടപ്പെടുന്ന സ്ഥലത്ത് ഡാറ്റ എഴുതപ്പെടും."
+    }
+  ]
+}

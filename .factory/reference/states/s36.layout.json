@@ -1,0 +1,167 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.4071,
+     0.9157,
+     0.6196
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.4071,
+     0.9157,
+     0.6196
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.4071,
+     0.9157,
+     0.6196
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.4071,
+     0.9157,
+     0.4529
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.4071,
+     0.9157,
+     0.4529
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "How much did you spend or receive?",
+    "b": [
+     0.1426,
+     0.4267,
+     0.8537,
+     0.4529
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "customPanel",
+    "b": [
+     0.0843,
+     0.4529,
+     0.9157,
+     0.5363
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "custom",
+    "b": [
+     0.0843,
+     0.4529,
+     0.9157,
+     0.5363
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Current balance: €25.00",
+    "b": [
+     0.1426,
+     0.4658,
+     0.8574,
+     0.4871
+    ],
+    "leaf": true
+   },
+   {
+    "type": "EditText",
+    "text": "Enter amount",
+    "click": true,
+    "b": [
+     0.1426,
+     0.4871,
+     0.8574,
+     0.5363
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.5363,
+     0.9157,
+     0.6196
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button3",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.1426,
+     0.5517,
+     0.3083,
+     0.6042
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Receive",
+    "click": true,
+    "b": [
+     0.4991,
+     0.5517,
+     0.6796,
+     0.6042
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "Spend",
+    "click": true,
+    "b": [
+     0.6991,
+     0.5517,
+     0.8574,
+     0.6042
+    ]
+   }
+  ]
+ }
+}

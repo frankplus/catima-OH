@@ -1,0 +1,76 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "Xóa %d thẻ"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%1$d thẻ (lưu trữ %2$d)"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "Xóa hẳn %d thẻ này chứ?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d thẻ"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d đã được chọn"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%s điểm"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d thiết bị được cho phép"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d thiết bị đã chặn"
+        }
+      ]
+    }
+  ]
+}

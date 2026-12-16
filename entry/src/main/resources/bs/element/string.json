@@ -1,0 +1,1096 @@
+{
+  "string": [
+    {
+      "name": "save",
+      "value": "Snimi"
+    },
+    {
+      "name": "cancel",
+      "value": "Odustani"
+    },
+    {
+      "name": "unstar",
+      "value": "Ukloni iz omiljenih"
+    },
+    {
+      "name": "star",
+      "value": "Dodaj u omiljene"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tip barkoda"
+    },
+    {
+      "name": "note",
+      "value": "Zabilješka"
+    },
+    {
+      "name": "storeName",
+      "value": "Ime"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Nema rezultata. Pokušaj promijeniti pretragu."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Kliknite na dugme + plus da biste dodali karticu ili je uvezite iz ⋮ menija"
+    },
+    {
+      "name": "action_add",
+      "value": "Dodaj"
+    },
+    {
+      "name": "all",
+      "value": "Sve"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Ova grupa je prazna"
+    },
+    {
+      "name": "noGroups",
+      "value": "Kliknite na dugme + plus da biste dodali grupe za kategorizaciju"
+    },
+    {
+      "name": "groups",
+      "value": "Grupe"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Unesite ime grupe"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Izvezeni podaci"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Uvezeni podaci"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Želim podijeliti čestitku s tobom"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Spriječi zaključavanje ekrana"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Zadrži ekran"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Svjetlo"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistem"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "starImage",
+      "value": "Omiljena zvijezda"
+    },
+    {
+      "name": "importCatima",
+      "value": "Uvezi iz Catima"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Uvezi iz Loyalty Card Keychain"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Uvezi iz trezora vaučer"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Barcode vrijednost"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Isto kao i ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Postavi vrijednost za bar kod"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Ovaj bar kod još nije prikazan. Ona može biti podržana u kasnijoj verziji app."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Vrijednost nije važeća za odabrani tip barkoda"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Želim podijeliti karte s tobom"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Prednja slika"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Stražnja slika"
+    },
+    {
+      "name": "photos",
+      "value": "Slike"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Postavi naslovnu sliku"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Vrati sliku"
+    },
+    {
+      "name": "removeImage",
+      "value": "Ukloni sliku"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Slikaj"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Ažurirati bar kod vrijednost?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Promijenili ste ID. Želite li ažurirati i barkod da koristi istu vrijednost?"
+    },
+    {
+      "name": "yes",
+      "value": "Da"
+    },
+    {
+      "name": "no",
+      "value": "Ne."
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Unesite lozinku"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Nije moguće generirati URL za dijeljenje"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Upali lampu"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Ugasi lampu"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Jezik"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistem"
+    },
+    {
+      "name": "sort",
+      "value": "Poništi sortiranje"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Ime"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Najnovije korišteno"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Sajam"
+    },
+    {
+      "name": "reverse",
+      "value": "...obrnutim redoslijedom"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sortiraj"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Nisam mogao/la pronaći tu karticu"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Dodaj prvo kartu"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Dodaj karticu"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Uredi karticu"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Pošalji…"
+    },
+    {
+      "name": "share",
+      "value": "Podijeli"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Izbriši trajno ovu karticu?"
+    },
+    {
+      "name": "confirm",
+      "value": "Potvrdi"
+    },
+    {
+      "name": "delete",
+      "value": "Obriši"
+    },
+    {
+      "name": "edit",
+      "value": "Izmijeni"
+    },
+    {
+      "name": "action_search",
+      "value": "Traži"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "cardId",
+      "value": "ID kartice"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Nisam uspio izvršiti izvoz"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Bazirano na Loyalty Card privjesku\n\ncopyright © 2016-2020 Branden Archer"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Napravite nekoliko kartica, a zatim ih dodijelite grupi ovdje"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Pravljenje sigurnosne kopije podataka omogućava njihovo premještanje na drugi uređaj"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Uvezeno"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Izvoz neuspješan"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skeniraj barkod"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Prečica kartice"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Nemogu analizirati URI za uvoz"
+    },
+    {
+      "name": "importExport",
+      "value": "Uvoz/izvoz"
+    },
+    {
+      "name": "exportName",
+      "value": "Izvoz"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Uvoz neuspješan"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nisam uspio odraditi uvoz"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Izvezeno"
+    },
+    {
+      "name": "importing",
+      "value": "Uvozim…"
+    },
+    {
+      "name": "exporting",
+      "value": "Izvozim…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Podaci će biti zapisani na lokaciju po vašem izboru"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Uvoz iz file sistema"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Odaberite određenu datoteku iz datotečnog sistema"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Iz file sistema"
+    },
+    {
+      "name": "about",
+      "value": "O"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Nema barkoda"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Obriši karticu"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Za ovu radnju potrebna je dozvola za pristup kameri…"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Slika %s barkoda"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Za ovu radnju potrebna je dozvola za čitanje pohrane…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Čitajte Catima kartice"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "da pročita vaše Catima kartice i sve njihove detalje, uključujući bilješke i slike"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Nije bilo moguće pristupiti kameri"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Za skeniranje barkodova, Catima će trebati pristup vašoj kameri. Dodirnite ovdje da promijenite postavke dozvola."
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Autorska prava © 2019–%d Sylvia van Os i saradnici"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Autorska prava © Sylvia van Os i saradnici"
+    },
+    {
+      "name": "app_license",
+      "value": "Slobodni softver zaštićen autorskim pravom, licenciran pod GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "O aplikaciji %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Verzija: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Biblioteke trećih strana: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Resursi trećih strana: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Odaberite barkod"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Sličica"
+    },
+    {
+      "name": "settings",
+      "value": "Postavke"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Nije moguće otvoriti upravitelj datoteka"
+    },
+    {
+      "name": "moveUp",
+      "value": "Pomakni se prema gore"
+    },
+    {
+      "name": "moveDown",
+      "value": "Pomakni se prema dolje"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Izlaz"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Napustiti bez spremanja?"
+    },
+    {
+      "name": "addManually",
+      "value": "Ručno unesite barkod"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Odaberite sliku iz galerije"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupe: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "Grupa za uređivanje: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Ističe: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Isteklo: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Stanje: %s"
+    },
+    {
+      "name": "card",
+      "value": "Kartica"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Uredi barkod"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Datum isteka"
+    },
+    {
+      "name": "never",
+      "value": "Nikad"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Odaberite datum isteka"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Pomaknite barkod na vrh ekrana"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Nije pronađen barkod"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Nisam mogao/la pročitati sliku"
+    },
+    {
+      "name": "balance",
+      "value": "Stanje"
+    },
+    {
+      "name": "currency",
+      "value": "Valuta"
+    },
+    {
+      "name": "points",
+      "value": "Bodovi"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Nevažeći saldo"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Uvoz podataka iz"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Privjesak za ključeve s karticom vjernosti"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Politika privatnosti"
+    },
+    {
+      "name": "accept",
+      "value": "Prihvati"
+    },
+    {
+      "name": "importFidme",
+      "value": "Uvoz iz FidMe-a"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Odaberite izvoz iz FidMe-a za uvoz i nakon toga ručno odaberite vrste barkodova. \nKreirajte ga iz svog FidMe profila odabirom Zaštita podataka, a zatim pritiskom na Izdvoji moje podatke."
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Odaberite svoj izvoz iz Privjeska za ključeve s karticom vjernosti za uvoz.\nKreirajte ga iz menija Uvoz/Izvoz u Privjesku za ključeve s karticom vjernosti pritiskom na Izvoz."
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Odaberite izvoz iz Voucher Vaulta za uvoz. \nKreirajte ga pritiskom na Izvoz u Voucher Vaultu."
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Prebaci na barkod"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Prebaci na sliku iz pozadine"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Prebaci na prednju sliku"
+    },
+    {
+      "name": "height",
+      "value": "Visina"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Važi od: %s"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Odaberite datum važenja od"
+    },
+    {
+      "name": "anyDate",
+      "value": "Bilo koji datum"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Vrijedi od"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Novo stanje: %s"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Trenutno stanje: %s"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Unesite iznos"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Koliko ste potrošili ili primili?"
+    },
+    {
+      "name": "importCards",
+      "value": "Uvezi kartice"
+    },
+    {
+      "name": "welcome",
+      "value": "Dobrodošli u Catima"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Prvo instalirajte web preglednik"
+    },
+    {
+      "name": "nextCard",
+      "value": "Sljedeće"
+    },
+    {
+      "name": "previousCard",
+      "value": "Prethodno"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Nemogu pronaći podržani alat za odabir slika"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kartica je vraćena iz arhive"
+    },
+    {
+      "name": "archived",
+      "value": "Kartica je arhivirana"
+    },
+    {
+      "name": "unarchive",
+      "value": "Vrati iz arhive"
+    },
+    {
+      "name": "archive",
+      "value": "Arhiva"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplikat"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Ako želite zatražiti podršku, uključite sljedeće informacije:"
+    },
+    {
+      "name": "starred",
+      "value": "Označeno zvjezdicom"
+    },
+    {
+      "name": "options",
+      "value": "Opcije"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Odaberite karticu"
+    },
+    {
+      "name": "translate_platform",
+      "value": "na Weblateu"
+    },
+    {
+      "name": "report_error",
+      "value": "Prijavi grešku"
+    },
+    {
+      "name": "on_google_play",
+      "value": "na Google Play"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Ocijenite ovu aplikaciju"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "i korištenje podataka"
+    },
+    {
+      "name": "on_github",
+      "value": "na GitHubu"
+    },
+    {
+      "name": "source_repository",
+      "value": "Izvorni repozitorij"
+    },
+    {
+      "name": "license",
+      "value": "Licenca"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Pomozite u prevođenju ove aplikacije"
+    },
+    {
+      "name": "credits",
+      "value": "Zasluge"
+    },
+    {
+      "name": "version_history",
+      "value": "Historija verzija"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Vrijedi od"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Neuspjevam preuzimanje slikovne datoteke"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Ažuriraj stanje"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Prikaži informacije"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Omogućeno zahvaljujući: %s"
+    },
+    {
+      "name": "setIcon",
+      "value": "Postavi sličicu"
+    },
+    {
+      "name": "selectColor",
+      "value": "Odaberite boju"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Smanjuje potrošnju baterije na OLED ekranima"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Čisto crna pozadina za tamnu temu"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Unesite lozinku"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Postavite lozinku za zaštitu izvoza (opcionalno)"
+    },
+    {
+      "name": "back",
+      "value": "Nazad"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Kodiranje barkoda"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Nije pronađena vrijednost"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tamno"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Posvijetli ekran"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Neophodno za rad nekih skenera"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Onemogućava istek vremena ekrana tokom pregleda kartice"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Onemogućava zaključavanje ekrana tokom pregleda kartice"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Dozvoli drugim aplikacijama pristup mojim podacima"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Aplikacije će i dalje morati tražiti dozvolu za pristup"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Prebacivanje kartica pomoću tipki za jačinu zvuka"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Koristite tipke za jačinu zvuka da promijenite koja se kartica prikazuje"
+    },
+    {
+      "name": "group_edit",
+      "value": "Uredi grupu"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Naziv grupe se već koristi"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Naziv grupe ne smije biti prazan"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grupa ažurirana"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Izbrisati grupu?"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Postavi visinu barkoda"
+    },
+    {
+      "name": "donate",
+      "value": "Donirajte"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Dugo pritisnite za uređivanje sličice"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Prikaži ime ispod sličice slike"
+    },
+    {
+      "name": "show_note",
+      "value": "Prikaži bilješku"
+    },
+    {
+      "name": "show_balance",
+      "value": "Prikaži stanje"
+    },
+    {
+      "name": "show_validity",
+      "value": "Prikaži validnost"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Prikaz kartice"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Pregled kartica"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Kolone u portretnom načinu rada"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Kolone u pejzažnom načinu rada"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatski"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Općenito"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privatnost"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Opcije prikaza"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Prikaži arhivirane kartice"
+    },
+    {
+      "name": "view_online",
+      "value": "Pogledajte online"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Više opcija"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Dodajte karticu bez barkoda"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Unesite ID broj ili tekst sa vaše kartice"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID kartice ne smije biti prazan"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Dodajte karticu na drugačiji način"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Polje ne smije biti prazno"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Unesite ID broj ili tekst sa vaše kartice i pritisnite barkod koji izgleda kao onaj na vašoj kartici."
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Preporučuje se skeniranje"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Za neke kartice, vrijednost barkoda se razlikuje od broja napisanog na kartici. Zbog toga, ručni unos barkoda možda neće uvijek funkcionirati. Preporučuje se skeniranje barkoda kamerom. Želite li i dalje nastaviti?"
+    },
+    {
+      "name": "continue_",
+      "value": "Nastavi"
+    },
+    {
+      "name": "spend",
+      "value": "Potroši"
+    },
+    {
+      "name": "receive",
+      "value": "Primi"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Nevažeći iznos"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Odaberite PDF datoteku"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Nisam mogao pročitati datoteku"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Nije pronađen podržani upravitelj datoteka"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Koji od pronađenih barkodova želite koristiti?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Stranica %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Izgleda da vaš uređaj nema kameru. Ako je ima, pokušajte ponovo pokrenuti uređaj. U suprotnom, koristite dugme Više opcija ispod da biste dodali barkod na drugi način."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Uvoz otkazan"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Izvoz otkazan"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Koristi prednju sliku"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Koristi sliku sa zadnje strane"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Odaberite Passbook datoteku (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Ova datoteka nije podržana"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Došlo je do greške"
+    },
+    {
+      "name": "width",
+      "value": "Širina"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Lista kartica"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Postavi širinu barkoda"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Nakon što dodate neke kartice vjernosti u Catima, one će se pojaviti ovdje. Ako imate kartice, provjerite da nisu sve arhivirane."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kartica %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kartica %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Molimo vas da ne rotirate uređaj, jer će to prekinuti radnju"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Žao nam je, ali aplikacija %s se srušila. Molimo vas da nam pomognete da riješimo ovaj problem slanjem izvještaja o grešci."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Ako je moguće, molimo vas da dodate više detalja o tome šta ste ovdje radili:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Izvještaj o padu aplikacije %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Zatraži slanje izvještaja o padu programa"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Kada je omogućeno, bit ćete upitani da prijavite pad sistema kada se dogodi. Izvještaji o padu sistema se nikada ne šalju automatski."
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopiraj vrijednost"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Kopirano u međuspremnik"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Odaberite izvoz iz Catima za uvoz. \nKreirajte ga iz menija Uvoz/izvoz druge Catima aplikacije pritiskom na Izvoz."
+    }
+  ]
+}

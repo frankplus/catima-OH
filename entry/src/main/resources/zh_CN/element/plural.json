@@ -1,0 +1,76 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%d 卡片"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "确定要永久删除 %d 这些卡片？"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "选中了 %d 张卡"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "删除 %d 张卡片"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%s 点"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "%1$d 张卡 (%2$d 张已归档)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "允许了 %d 台设备"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "other",
+          "value": "阻止了 %d 台设备"
+        }
+      ]
+    }
+  ]
+}

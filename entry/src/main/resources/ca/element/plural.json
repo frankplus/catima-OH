@@ -1,0 +1,106 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d seleccionat"
+        },
+        {
+          "quantity": "many",
+          "value": "%d seleccionats"
+        },
+        {
+          "quantity": "other",
+          "value": "%d seleccionats"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Eliminar %d targeta"
+        },
+        {
+          "quantity": "many",
+          "value": "Eliminar %d targetes"
+        },
+        {
+          "quantity": "other",
+          "value": "Eliminar %d targetes"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Eliminaras aquesta %d targeta permanentment?"
+        },
+        {
+          "quantity": "many",
+          "value": "Eliminaras aquestes %d targetes permanentment?"
+        },
+        {
+          "quantity": "other",
+          "value": "Eliminaras aquestes %d targetes permanentment?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d targeta (%2$d arxivada)"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d targetes (%2$d arxivades)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d targetes (%2$d arxivades)"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d targeta"
+        },
+        {
+          "quantity": "many",
+          "value": "%d targetes"
+        },
+        {
+          "quantity": "other",
+          "value": "%d targetes"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punt"
+        },
+        {
+          "quantity": "many",
+          "value": "%s punts"
+        },
+        {
+          "quantity": "other",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.4029,
+     0.9157,
+     0.6242
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.4029,
+     0.9157,
+     0.6242
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.4029,
+     0.9157,
+     0.6242
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.4029,
+     0.9157,
+     0.4754
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.4029,
+     0.9157,
+     0.4579
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Import from Catima",
+    "b": [
+     0.1426,
+     0.4225,
+     0.6537,
+     0.4579
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0843,
+     0.4579,
+     0.9157,
+     0.4754
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0843,
+     0.4754,
+     0.9157,
+     0.5408
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "scrollView",
+    "b": [
+     0.0843,
+     0.4754,
+     0.9157,
+     0.5408
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "message",
+    "text": "Select your export from Catima to import. \nCreate it from the Import/export menu of another Catima app by pressing Export.",
+    "b": [
+     0.0843,
+     0.4754,
+     0.9157,
+     0.5408
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.5408,
+     0.9157,
+     0.6242
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5167,
+     0.5563,
+     0.6824,
+     0.6088
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.7019,
+     0.5563,
+     0.8574,
+     0.6088
+    ]
+   }
+  ]
+ }
+}

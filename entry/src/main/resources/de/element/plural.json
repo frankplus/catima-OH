@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d Karte"
+        },
+        {
+          "quantity": "other",
+          "value": "%d Karten"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d ausgewählt"
+        },
+        {
+          "quantity": "other",
+          "value": "%d ausgewählt"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Diese %d Karte endgültig löschen?"
+        },
+        {
+          "quantity": "other",
+          "value": "Diese %d Karten endgültig löschen?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d Karte löschen"
+        },
+        {
+          "quantity": "other",
+          "value": "%d Karten löschen"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s Punkt"
+        },
+        {
+          "quantity": "other",
+          "value": "%s Punkte"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d Karte (%2$d archiviert)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d Karten (%2$d archiviert)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d Gerät blockiert"
+        },
+        {
+          "quantity": "other",
+          "value": "%d Geräte blockiert"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d Gerät zugelassen"
+        },
+        {
+          "quantity": "other",
+          "value": "%d Geräte zugelassen"
+        }
+      ]
+    }
+  ]
+}

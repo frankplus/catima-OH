@@ -1,0 +1,297 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Catima",
+    "b": [
+     0.0389,
+     0.0721,
+     0.2111,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "Button",
+    "id": "action_search",
+    "desc": "Search",
+    "click": true,
+    "b": [
+     0.55,
+     0.0617,
+     0.6676,
+     0.1142
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "action_display_options",
+    "desc": "Display options",
+    "click": true,
+    "b": [
+     0.6676,
+     0.0617,
+     0.7852,
+     0.1142
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "action_sort",
+    "desc": "Sort",
+    "click": true,
+    "b": [
+     0.7852,
+     0.0617,
+     0.9028,
+     0.1142
+    ]
+   },
+   {
+    "type": "ImageView",
+    "desc": "More options",
+    "click": true,
+    "b": [
+     0.9028,
+     0.0617,
+     1,
+     0.1142
+    ]
+   },
+   {
+    "type": "RelativeLayout",
+    "id": "include",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "RecyclerView",
+    "id": "list",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "row",
+    "click": true,
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2946
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "icon_layout",
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "thumbnail",
+    "desc": "Bakery",
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2638
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "thumbnail_text",
+    "text": "Bakery",
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2638
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "star",
+    "b": [
+     0.3759,
+     0.1288,
+     0.488,
+     0.1792
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "star_background",
+    "desc": "Starred",
+    "b": [
+     0.3759,
+     0.1288,
+     0.488,
+     0.1792
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "cardId",
+    "text": "998877",
+    "b": [
+     0.0315,
+     0.2638,
+     0.4685,
+     0.29
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "row",
+    "click": true,
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2946
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "icon_layout",
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "thumbnail",
+    "desc": "Gym",
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2638
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "thumbnail_text",
+    "text": "Gym",
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2638
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "star",
+    "b": [
+     0.8759,
+     0.1288,
+     0.988,
+     0.1792
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "star_background",
+    "desc": "Starred",
+    "b": [
+     0.8759,
+     0.1288,
+     0.988,
+     0.1792
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "cardId",
+    "text": "1234567890128",
+    "b": [
+     0.5315,
+     0.2638,
+     0.9685,
+     0.29
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fabAdd",
+    "desc": "Add",
+    "click": true,
+    "b": [
+     0.825,
+     0.895,
+     0.9611,
+     0.9563
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

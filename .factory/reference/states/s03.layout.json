@@ -1,0 +1,105 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5139,
+     0.0708,
+     0.9907,
+     0.1233
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Groups",
+    "b": [
+     0.5528,
+     0.085,
+     0.9519,
+     0.1088
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5139,
+     0.1233,
+     0.9907,
+     0.1758
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Import/export",
+    "b": [
+     0.5528,
+     0.1375,
+     0.9519,
+     0.1613
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5139,
+     0.1758,
+     0.9907,
+     0.2283
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Settings",
+    "b": [
+     0.5528,
+     0.19,
+     0.9519,
+     0.2138
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5139,
+     0.2283,
+     0.9907,
+     0.2808
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "About",
+    "b": [
+     0.5528,
+     0.2425,
+     0.9519,
+     0.2663
+    ],
+    "leaf": true
+   }
+  ]
+ }
+}

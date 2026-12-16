@@ -1,0 +1,1363 @@
+{
+  "name": "Catima",
+  "bundle": "me.hackerchick.catima",
+  "label": "Catima",
+  "summary": "A libre loyalty card wallet: keep store cards, vouchers and tickets with their barcodes on the device, and show a card's barcode at the till.",
+  "design": {
+    "brand": "#A83536",
+    "brandDark": "#FFB3AE",
+    "navigation": "a grid of cards as the home screen; card view, editor and scanner pushed on a stack; everything else behind the overflow menu of the home screen",
+    "tone": "the original's texts, word for word",
+    "look": {
+      "type.title": 22,
+      "type.subtitle": 18,
+      "type.body": 16,
+      "radius.m": 8
+    }
+  },
+  "screens": [
+    {
+      "name": "CardList",
+      "title": "Catima",
+      "home": true,
+      "purpose": "All cards as a grid of tiles (header colour with the store's initial, name, note, balance, expiry; starred cards first, a star on them). Tap opens a card, long-press starts selecting; the + button opens the scanner. Without a card: the welcome picture, 'Welcome to Catima' and how to add one. Search filters by name and note.",
+      "mustShow": [
+        "id=add_card",
+        "id=empty_state"
+      ],
+      "source": {
+        "component": "protect.card_locker.MainActivity",
+        "states": [
+          "s01",
+          "s03",
+          "s21",
+          "s22",
+          "s23",
+          "s24",
+          "s28",
+          "s37",
+          "s42"
+        ]
+      }
+    },
+    {
+      "name": "Scan",
+      "title": "Scan barcode",
+      "purpose": "The camera looks for a barcode and opens the editor with what it read. 'More options' offers the other ways to add a card: without a barcode, by entering the barcode by hand, from an image in the gallery. Without camera permission it says so and leads to the settings.",
+      "mustShow": [
+        "id=more_options"
+      ],
+      "source": {
+        "component": "protect.card_locker.ScanActivity",
+        "states": [
+          "s27",
+          "s43",
+          "s44"
+        ]
+      }
+    },
+    {
+      "name": "BarcodeSelector",
+      "title": "Select barcode",
+      "param": "the card id typed so far (string, may be empty)",
+      "purpose": "Type the ID written on the card; every barcode type that can carry it is drawn below, and tapping one opens the editor with that ID and type. 'No barcode' keeps only the ID.",
+      "mustShow": [
+        "id=card_id_input"
+      ],
+      "source": {
+        "component": "protect.card_locker.BarcodeSelectorActivity",
+        "states": []
+      }
+    },
+    {
+      "name": "CardEdit",
+      "title": "Add card",
+      "param": "JSON: {id?: card id to edit, cardId?, barcodeType?, duplicateOf?}",
+      "purpose": "The fields of a card in two tabs. Card: name, card ID, barcode value, barcode type with a preview, 'Edit barcode'. Options: note, currency and balance, valid from, expiry date, header colour. The save button stores it; leaving with changes asks first.",
+      "mustShow": [
+        "id=store_name_input",
+        "id=save_card"
+      ],
+      "source": {
+        "component": "protect.card_locker.LoyaltyCardEditActivity",
+        "states": [
+          "s34",
+          "s40"
+        ]
+      }
+    },
+    {
+      "name": "CardView",
+      "title": "Card",
+      "param": "card id (string)",
+      "purpose": "One card as shown at the till: the header in the card's colour with its name, the barcode drawn large with the card ID under it, tap the barcode for full screen. The bar has favourite, more options (archive, duplicate, delete) and info; previous and next switch to the neighbouring card; the edit button opens the editor.",
+      "mustShow": [
+        "id=card_view_title",
+        "id=edit_card"
+      ],
+      "source": {
+        "component": "protect.card_locker.LoyaltyCardViewActivity",
+        "states": [
+          "s25",
+          "s26",
+          "s30",
+          "s31",
+          "s32",
+          "s33",
+          "s35",
+          "s36",
+          "s38",
+          "s39",
+          "s41"
+        ]
+      }
+    },
+    {
+      "name": "ManageGroups",
+      "title": "Groups",
+      "purpose": "The groups cards can be sorted into, in the order their tabs have on the card list: each row with its name, how many cards it holds, move up, move down, edit and delete. The + button asks for a new group's name. Without a group, a text says what groups are for.",
+      "mustShow": [
+        "id=add_group"
+      ],
+      "source": {
+        "component": "protect.card_locker.ManageGroupsActivity",
+        "states": [
+          "s04",
+          "s08"
+        ]
+      }
+    },
+    {
+      "name": "ManageGroup",
+      "title": "Edit group",
+      "param": "group name (string)",
+      "purpose": "One group: its name, which can be changed, and every card with a check box saying whether it is in the group. The save button stores both; leaving with changes asks first.",
+      "mustShow": [
+        "id=group_name_input",
+        "id=save_group"
+      ],
+      "source": {
+        "component": "protect.card_locker.ManageGroupActivity",
+        "states": []
+      }
+    },
+    {
+      "name": "ImportExport",
+      "title": "Import/export",
+      "purpose": "Backing up and restoring: export writes every card, group and image to a Catima zip (with an optional password) at a place the user picks; import reads a Catima, Fidme or Voucher Vault export back in.",
+      "mustShow": [
+        "id=export_button",
+        "id=import_button"
+      ],
+      "source": {
+        "component": "protect.card_locker.ImportExportActivity",
+        "states": [
+          "s05",
+          "s09",
+          "s10",
+          "s20"
+        ]
+      }
+    },
+    {
+      "name": "Settings",
+      "title": "Settings",
+      "purpose": "The app's settings as Catima groups them: theme and language; the card list's columns; on a card: volume keys to switch cards, full brightness, keep the screen on.",
+      "mustShow": [
+        "id=setting_theme"
+      ],
+      "source": {
+        "component": "protect.card_locker.SettingsActivity",
+        "states": [
+          "s06",
+          "s11",
+          "s12",
+          "s13",
+          "s14"
+        ]
+      }
+    },
+    {
+      "name": "About",
+      "title": "About",
+      "purpose": "Version, credits, licence, the source and privacy policy links, help translate, rate and report an issue, as Catima lists them.",
+      "mustShow": [
+        "id=about_version"
+      ],
+      "source": {
+        "component": "protect.card_locker.AboutActivity",
+        "states": [
+          "s07",
+          "s16",
+          "s17",
+          "s18"
+        ]
+      }
+    }
+  ],
+  "routes": [
+    {
+      "from": "CardList",
+      "to": "Scan",
+      "trigger": "id=add_card"
+    },
+    {
+      "from": "Scan",
+      "to": "BarcodeSelector",
+      "trigger": "text=Continue",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_manually"
+        }
+      ]
+    },
+    {
+      "from": "BarcodeSelector",
+      "to": "CardEdit",
+      "trigger": "id=barcode_type_0",
+      "setup": [
+        {
+          "action": "inputText",
+          "selector": "id=card_id_input",
+          "text": "123456"
+        }
+      ]
+    },
+    {
+      "from": "CardList",
+      "to": "CardView",
+      "trigger": "id=card_row_0",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_manually"
+        },
+        {
+          "action": "click",
+          "selector": "text=Continue"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=card_id_input",
+          "text": "998877"
+        },
+        {
+          "action": "click",
+          "selector": "id=barcode_type_3",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        }
+      ]
+    },
+    {
+      "from": "CardList",
+      "to": "ManageGroups",
+      "trigger": "id=menu_groups",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=action_overflow"
+        }
+      ]
+    },
+    {
+      "from": "ManageGroups",
+      "to": "ManageGroup",
+      "trigger": "id=group_edit_0",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=add_group"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=group_name_dialog_input",
+          "text": "Food"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=group_row_0"
+        }
+      ]
+    },
+    {
+      "from": "CardList",
+      "to": "ImportExport",
+      "trigger": "id=menu_import_export",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=action_overflow"
+        }
+      ]
+    },
+    {
+      "from": "CardList",
+      "to": "Settings",
+      "trigger": "id=menu_settings",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=action_overflow"
+        }
+      ]
+    },
+    {
+      "from": "CardList",
+      "to": "About",
+      "trigger": "id=menu_about",
+      "setup": [
+        {
+          "action": "click",
+          "selector": "id=action_overflow"
+        }
+      ]
+    }
+  ],
+  "entities": [],
+  "permissions": [
+    {
+      "name": "ohos.permission.CAMERA",
+      "reason": "To scan the barcode of a card"
+    }
+  ],
+  "fPoints": [
+    {
+      "id": "F1",
+      "screen": "CardList",
+      "feature": "card-list",
+      "description": "A new install shows the welcome text and how to add a card.",
+      "steps": [
+        {
+          "action": "wait",
+          "selector": "text=Welcome to Catima"
+        },
+        {
+          "action": "wait",
+          "selector": "text*=Click the + plus button"
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "screen": "BarcodeSelector",
+      "feature": "barcode-select",
+      "description": "Typing a card ID draws the barcode types that can carry it; picking one opens the editor with the ID filled in.",
+      "steps": [
+        {
+          "action": "inputText",
+          "selector": "id=card_id_input",
+          "text": "12345678"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Code 128"
+        },
+        {
+          "action": "click",
+          "selector": "id=barcode_type_3",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "wait",
+          "selector": "text=12345678"
+        }
+      ]
+    },
+    {
+      "id": "F3",
+      "screen": "CardEdit",
+      "feature": "edit-card",
+      "description": "Saving a card with a name opens it in the card view, and the list shows it after Back.",
+      "steps": [
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Grocer One"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title,text=Grocer One"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "text=Grocer One"
+        }
+      ]
+    },
+    {
+      "id": "F4",
+      "screen": "CardEdit",
+      "feature": "edit-card",
+      "description": "A card without a name is not saved: the name field says it must not be empty.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "text=Field must not be empty"
+        }
+      ]
+    },
+    {
+      "id": "F5",
+      "screen": "CardList",
+      "feature": "edit-card",
+      "description": "A card added without a barcode keeps its note, and it is still there after the app restarts.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "55501"
+        },
+        {
+          "action": "click",
+          "selector": "text=OK"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Library"
+        },
+        {
+          "action": "click",
+          "selector": "id=tab_options"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=note_input",
+          "text": "Member since 2020"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "relaunch"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Library"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Member since 2020"
+        }
+      ]
+    },
+    {
+      "id": "F6",
+      "screen": "CardView",
+      "feature": "view-card",
+      "description": "The card view shows the card's name and its ID under the barcode.",
+      "steps": [
+        {
+          "action": "wait",
+          "selector": "id=card_view_title,text=Bakery"
+        },
+        {
+          "action": "wait",
+          "selector": "id=card_id_text,text=998877"
+        }
+      ]
+    },
+    {
+      "id": "F7",
+      "screen": "CardView",
+      "feature": "edit-card",
+      "description": "Editing a card from its view changes its name.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=edit_card",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery North",
+          "clear": true
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title,text=Bakery North"
+        }
+      ]
+    },
+    {
+      "id": "F8",
+      "screen": "CardView",
+      "feature": "favorite",
+      "description": "Adding a card to favourites from its view is shown, and removing it again too.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=action_star",
+          "expect": "id=action_unstar"
+        },
+        {
+          "action": "click",
+          "selector": "id=action_unstar",
+          "expect": "id=action_star"
+        }
+      ]
+    },
+    {
+      "id": "F9",
+      "screen": "CardView",
+      "feature": "duplicate-delete",
+      "description": "Deleting a card asks first and returns to an empty list.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=action_more"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_delete",
+          "expect": "text=Delete this card permanently?"
+        },
+        {
+          "action": "click",
+          "selector": "text=Confirm",
+          "expect": "text=Welcome to Catima"
+        }
+      ]
+    },
+    {
+      "id": "F10",
+      "screen": "CardView",
+      "feature": "duplicate-delete",
+      "description": "Duplicating a card opens the editor with its fields; saving opens the copy, and Back returns to the original card, then to a list of two.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=action_more"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_duplicate",
+          "expect": "id=store_name_input,text=Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_view_title,text=Bakery"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_1"
+        }
+      ]
+    },
+    {
+      "id": "F11",
+      "screen": "CardView",
+      "feature": "archive",
+      "description": "Archiving a card from its view moves it to the archive: its menu then offers Unarchive, which takes it back.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=action_more"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_archive"
+        },
+        {
+          "action": "click",
+          "selector": "id=action_more",
+          "expect": "id=menu_unarchive"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_unarchive"
+        },
+        {
+          "action": "click",
+          "selector": "id=action_more",
+          "expect": "id=menu_archive"
+        }
+      ]
+    },
+    {
+      "id": "F12",
+      "screen": "CardList",
+      "feature": "multi-select",
+      "description": "A long press selects a card: the bar shows how many are selected, and the close button ends the selection.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "longClick",
+          "selector": "id=card_row_0",
+          "expect": "id=selection_count,text=1"
+        },
+        {
+          "action": "click",
+          "selector": "id=selection_close",
+          "expect": "id=add_card"
+        }
+      ]
+    },
+    {
+      "id": "F13",
+      "screen": "CardList",
+      "feature": "favorite",
+      "description": "Starring a selected card from the list puts the star on its tile.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "longClick",
+          "selector": "id=card_row_0",
+          "expect": "id=selection_count,text=1"
+        },
+        {
+          "action": "click",
+          "selector": "id=action_more"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_star",
+          "expect": "id=card_star_0"
+        }
+      ]
+    },
+    {
+      "id": "F14",
+      "screen": "CardList",
+      "feature": "duplicate-delete",
+      "description": "Deleting the selected cards from the list asks first, then the list is empty.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "longClick",
+          "selector": "id=card_row_0",
+          "expect": "id=selection_count,text=1"
+        },
+        {
+          "action": "click",
+          "selector": "id=action_more"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_delete",
+          "expect": "text=Delete this 1 card permanently?"
+        },
+        {
+          "action": "click",
+          "selector": "text=Confirm",
+          "expect": "text=Welcome to Catima"
+        }
+      ]
+    },
+    {
+      "id": "F15",
+      "screen": "CardList",
+      "feature": "search",
+      "description": "Searching keeps the cards whose name matches, and says so when nothing does.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "click",
+          "selector": "id=search_button"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=search_input",
+          "text": "Bak"
+        },
+        {
+          "action": "wait",
+          "selector": "id=card_row_0"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=search_input",
+          "text": "zzz",
+          "clear": true
+        },
+        {
+          "action": "wait",
+          "selector": "text=No results. Try changing your search."
+        }
+      ]
+    },
+    {
+      "id": "F16",
+      "screen": "Scan",
+      "feature": "scan",
+      "description": "More options lists the other ways to add a card.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=more_options",
+          "expect": "text=Add a card in a different way"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Add a card with no barcode"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Enter the barcode manually"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Select an image from gallery"
+        }
+      ]
+    },
+    {
+      "id": "F17",
+      "screen": "Scan",
+      "feature": "barcode-select",
+      "description": "Entering a barcode by hand warns that scanning is recommended before the barcode selector opens.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_manually",
+          "expect": "text=Scanning is recommended"
+        },
+        {
+          "action": "click",
+          "selector": "text=Continue",
+          "expect": "id=card_id_input"
+        }
+      ]
+    },
+    {
+      "id": "F18",
+      "screen": "CardView",
+      "feature": "view-card",
+      "description": "Tapping the barcode shows it full screen; Back returns to the card.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=main_barcode",
+          "expect": "id=fullscreen_barcode"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_view_title"
+        }
+      ]
+    },
+    {
+      "id": "F19",
+      "screen": "ManageGroups",
+      "feature": "groups",
+      "description": "The + button asks for a group's name; the new group is listed with how many cards it holds.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_group"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=group_name_dialog_input",
+          "text": "Food"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=group_row_0"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Food"
+        },
+        {
+          "action": "wait",
+          "selector": "text=0 cards"
+        }
+      ]
+    },
+    {
+      "id": "F20",
+      "screen": "CardList",
+      "feature": "groups",
+      "description": "A card put into a group in the group editor shows under that group's tab on the card list.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "click",
+          "selector": "id=action_overflow"
+        },
+        {
+          "action": "click",
+          "selector": "id=menu_groups",
+          "expect": "id=add_group"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_group"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=group_name_dialog_input",
+          "text": "Food"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=group_edit_0"
+        },
+        {
+          "action": "click",
+          "selector": "id=group_edit_0",
+          "expect": "id=group_name_input"
+        },
+        {
+          "action": "click",
+          "selector": "id=card_row_0"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_group",
+          "expect": "text=1 card"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=group_tab_1,text=Food"
+        },
+        {
+          "action": "click",
+          "selector": "id=group_tab_1",
+          "expect": "id=card_row_0"
+        }
+      ]
+    },
+    {
+      "id": "F21",
+      "screen": "CardList",
+      "feature": "sort",
+      "description": "Cards are sorted by name; Sort by, in reversed order, puts the last name first.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "1111"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Apple"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "wait",
+          "selector": "id=card_title_0,text=Apple"
+        },
+        {
+          "action": "click",
+          "selector": "id=sort_button",
+          "expect": "text=Sort by"
+        },
+        {
+          "action": "click",
+          "selector": "id=sort_reverse"
+        },
+        {
+          "action": "click",
+          "selector": "id=sort_confirm",
+          "expect": "id=card_title_0,text=Bakery"
+        }
+      ]
+    },
+    {
+      "id": "F22",
+      "screen": "CardList",
+      "feature": "display-options",
+      "description": "Display options can show the card ID on the tiles.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=add_card"
+        },
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "click",
+          "selector": "id=add_without_barcode"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=no_barcode_card_id",
+          "text": "4242"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=store_name_input"
+        },
+        {
+          "action": "inputText",
+          "selector": "id=store_name_input",
+          "text": "Bakery"
+        },
+        {
+          "action": "click",
+          "selector": "id=save_card",
+          "expect": "id=card_view_title"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_row_0"
+        },
+        {
+          "action": "click",
+          "selector": "id=display_options",
+          "expect": "text=Show card ID"
+        },
+        {
+          "action": "click",
+          "selector": "id=display_option_2"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_confirm",
+          "expect": "id=card_id_0"
+        }
+      ]
+    },
+    {
+      "id": "F23",
+      "screen": "CardView",
+      "feature": "share-card",
+      "description": "The share button hands the card's link to the system's share; the card stays open behind it.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=action_share",
+          "waitMs": 2000
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back",
+          "expect": "id=card_view_title"
+        }
+      ]
+    },
+    {
+      "id": "F24",
+      "screen": "ImportExport",
+      "feature": "import-export",
+      "description": "Export first asks for an optional password; import asks which app's data it is, then explains what to pick.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=export_button",
+          "expect": "text=Set a password to protect your export (optional)"
+        },
+        {
+          "action": "click",
+          "selector": "id=dialog_cancel"
+        },
+        {
+          "action": "click",
+          "selector": "id=import_button",
+          "expect": "text=Import data from"
+        },
+        {
+          "action": "click",
+          "selector": "id=import_type_1",
+          "expect": "text=Import from FidMe"
+        }
+      ]
+    },
+    {
+      "id": "F25",
+      "screen": "Settings",
+      "feature": "settings",
+      "description": "Theme offers System, Light and Dark; the choice is shown on the row.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=setting_theme",
+          "expect": "id=theme_dark"
+        },
+        {
+          "action": "click",
+          "selector": "id=theme_dark"
+        },
+        {
+          "action": "wait",
+          "selector": "text=Dark"
+        }
+      ]
+    },
+    {
+      "id": "F26",
+      "screen": "About",
+      "feature": "about",
+      "description": "About shows the version; Credits and the licence open their texts.",
+      "steps": [
+        {
+          "action": "wait",
+          "selector": "text*=Version: "
+        },
+        {
+          "action": "click",
+          "selector": "id=about_credits",
+          "expect": "text*=Branden Archer"
+        },
+        {
+          "action": "keyEvent",
+          "key": "Back"
+        },
+        {
+          "action": "click",
+          "selector": "id=about_license",
+          "expect": "text*=GNU GENERAL PUBLIC LICENSE"
+        }
+      ]
+    },
+    {
+      "id": "F27",
+      "screen": "Scan",
+      "feature": "pkpass",
+      "description": "More options offers adding a card from a Passbook file (.pkpass / .pkpasses).",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=more_options"
+        },
+        {
+          "action": "wait",
+          "selector": "id=add_from_pkpass"
+        },
+        {
+          "action": "wait",
+          "selector": "text*=Passbook file"
+        }
+      ]
+    },
+    {
+      "id": "F28",
+      "screen": "CardEdit",
+      "feature": "card-images",
+      "description": "The Photos tab holds a front and a back image; tapping one offers taking a photo or picking one from the gallery, and the thumbnail offers the same plus a colour.",
+      "steps": [
+        {
+          "action": "click",
+          "selector": "id=tab_photos",
+          "expect": "id=front_image_holder"
+        },
+        {
+          "action": "wait",
+          "selector": "id=back_image_holder"
+        },
+        {
+          "action": "click",
+          "selector": "id=front_image_holder",
+          "expect": "id=image_take_photo"
+        },
+        {
+          "action": "wait",
+          "selector": "id=image_from_gallery"
+        }
+      ]
+    }
+  ]
+}

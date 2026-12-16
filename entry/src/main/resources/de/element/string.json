@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "Suche"
+    },
+    {
+      "name": "action_add",
+      "value": "Hinzufügen"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Füge eine Karte mit + hinzu oder importiere welche über das ⋮ Menü"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Keine Ergebnisse. Versuche, deine Suche zu ändern."
+    },
+    {
+      "name": "storeName",
+      "value": "Name"
+    },
+    {
+      "name": "note",
+      "value": "Notiz"
+    },
+    {
+      "name": "cardId",
+      "value": "Kartennummer"
+    },
+    {
+      "name": "cancel",
+      "value": "Abbrechen"
+    },
+    {
+      "name": "save",
+      "value": "Speichern"
+    },
+    {
+      "name": "edit",
+      "value": "Bearbeiten"
+    },
+    {
+      "name": "delete",
+      "value": "Löschen"
+    },
+    {
+      "name": "confirm",
+      "value": "Bestätigen"
+    },
+    {
+      "name": "star",
+      "value": "Zu Favoriten hinzufügen"
+    },
+    {
+      "name": "unstar",
+      "value": "Aus Favoriten entfernen"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Senden…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Karte bearbeiten"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Karte hinzufügen"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Barcode scannen"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kartenkürzel"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Füge zuerst eine Karte hinzu"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Konnte die Karte nicht finden"
+    },
+    {
+      "name": "importExport",
+      "value": "Import/Export"
+    },
+    {
+      "name": "exportName",
+      "value": "Export"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Wenn du deine Daten sicherst, kannst du sie auf ein anderes Gerät übertragen"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importiert"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Import fehlgeschlagen"
+    },
+    {
+      "name": "importFailed",
+      "value": "Import konnte nicht durchgeführt werden"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportiert"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Export fehlgeschlagen"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Export konnte nicht durchgeführt werden"
+    },
+    {
+      "name": "importing",
+      "value": "Importiere…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportiere…"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Import vom Dateisystem"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Wähle eine bestimmte Datei aus dem Dateisystem"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "vom Dateisystem"
+    },
+    {
+      "name": "about",
+      "value": "Über"
+    },
+    {
+      "name": "app_license",
+      "value": "Freie Software, lizensiert unter der GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Über %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Version: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Barcode auswählen"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Vorschaubild"
+    },
+    {
+      "name": "settings",
+      "value": "Einstellungen"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Displayhelligkeit erhöhen"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Daten exportiert"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Daten importiert"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Ich würde gerne eine Karte mit dir teilen"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Dunkel"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Hell"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "System"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Farbschema"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Basierend auf Loyalty Card Keychain\n\nCopyright © 2016-2020 Branden Archer"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Die Daten werden an einen Ort deiner Wahl geschrieben"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Die Import-URI konnte nicht verarbeitet werden"
+    },
+    {
+      "name": "share",
+      "value": "Teilen"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Barcodetyp"
+    },
+    {
+      "name": "starImage",
+      "value": "Favoritenstern"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Gruppe löschen?"
+    },
+    {
+      "name": "all",
+      "value": "Alle"
+    },
+    {
+      "name": "noGroups",
+      "value": "Klicke auf das Pluszeichen +, um eine Gruppe hinzuzufügen"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Diese Gruppe ist leer"
+    },
+    {
+      "name": "groups",
+      "value": "Gruppen"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Gruppennamen eingeben"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Beenden ohne zu speichern?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Beenden"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Dateimanager konnte nicht geöffnet werden"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Kein Barcode"
+    },
+    {
+      "name": "addManually",
+      "value": "Barcode manuell eingeben"
+    },
+    {
+      "name": "moveDown",
+      "value": "Nach unten verschieben"
+    },
+    {
+      "name": "moveUp",
+      "value": "Nach oben verschieben"
+    },
+    {
+      "name": "groupsList",
+      "value": "Gruppen: %s"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Daten importieren aus"
+    },
+    {
+      "name": "points",
+      "value": "Punkte"
+    },
+    {
+      "name": "currency",
+      "value": "Währung"
+    },
+    {
+      "name": "balance",
+      "value": "Guthaben"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Barcode auf dem Bildschirm oben fixieren"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Ablaufdatum wählen"
+    },
+    {
+      "name": "never",
+      "value": "Nie"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Ablaufdatum"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Barcode ändern"
+    },
+    {
+      "name": "card",
+      "value": "Karte"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Guthaben: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Abgelaufen: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Läuft ab: %s"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Anzeige auf dem gesperrten Bildschirm"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Bildschirm aktiv lassen"
+    },
+    {
+      "name": "accept",
+      "value": "Annehmen"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Datenschutzrichtlinie"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Wähle deinen Export aus „Voucher Vault“ zum Importieren aus.\nErstelle ihn, indem du Export in Voucher Vault drückst."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Aus Voucher Vault importieren"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Wähle deinen Export vom „Loyalty Card Keychain“ zum Importieren aus.\nErstelle ihn über das Import/Export Menü in Loyalty Card Keychain, indem du dort auf Export drückst."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Aus Loyalty Card Keychain importieren"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Wähle deinen „FidMe-Export“ zum Importieren und anschließend manuell die Barcodetypen aus.\nErstelle ihn aus deinem FidMe-Profil, indem du Datenschutz wählst und dann auf Meine Daten extrahieren drückst."
+    },
+    {
+      "name": "importFidme",
+      "value": "Aus FidMe importieren"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Wähle deinen „Catima-Export“ zum Importieren aus.\nExportiere diesen zuvor im Import/Export-Menü einer anderen Catima-Anwendung."
+    },
+    {
+      "name": "importCatima",
+      "value": "Aus Catima importieren"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Barcodewert festlegen"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Entspricht Kartennummer"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Barcodewert"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Konnte das Bild nicht lesen"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Keinen Barcode erkannt"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Bild aus der Galerie wählen"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Dieser Barcodetyp kann noch nicht angezeigt werden. Wir hoffen das Format in einer zukünftigen Version zu unterstützen."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Der Wert ist ungültig für den gewählten Barcodetyp"
+    },
+    {
+      "name": "app_resources",
+      "value": "Ressourcen von Drittanbietern: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Bibliotheken von Drittanbietern: %s"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Ich möchte diese Karten mit dir teilen"
+    },
+    {
+      "name": "no",
+      "value": "Nein"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Kartennummer geändert. Möchtest du auch den Barcode auf den gleichen Wert ändern?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Barcodewert aktualisieren?"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Foto aufnehmen"
+    },
+    {
+      "name": "removeImage",
+      "value": "Bild entfernen"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Rückseite einstellen"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Vorderseite einstellen"
+    },
+    {
+      "name": "photos",
+      "value": "Fotos"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Vorderseite"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Rückseite"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Gib das Passwort ein"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Blitzlicht ausschalten"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Blitzlicht einschalten"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Teilbare URL konnte nicht erstellt werden"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Karte löschen"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Diese Karte endgültig löschen?"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "System"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Sprache"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Ermöglicht durch: %s"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Bild %s Barcode"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sortieren nach"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Gültig bis"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Zuletzt verwendet"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Name"
+    },
+    {
+      "name": "sort",
+      "value": "Sortieren"
+    },
+    {
+      "name": "reverse",
+      "value": "…in umgekehrter Reihenfolge"
+    },
+    {
+      "name": "version_history",
+      "value": "Versionshistorie"
+    },
+    {
+      "name": "credits",
+      "value": "Dank an"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Hilf bei der Übersetzung"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "und Datennutzung"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Bewerte die App"
+    },
+    {
+      "name": "on_google_play",
+      "value": "auf Google Play"
+    },
+    {
+      "name": "license",
+      "value": "Lizenz"
+    },
+    {
+      "name": "source_repository",
+      "value": "Quellcode"
+    },
+    {
+      "name": "on_github",
+      "value": "auf GitHub"
+    },
+    {
+      "name": "report_error",
+      "value": "Fehler melden"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Lege ein Passwort fest, um deinen Export zu schützen (optional)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Passwort eingeben"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Der Gruppenname wird bereits verwendet"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Gruppenname darf nicht leer sein"
+    },
+    {
+      "name": "group_updated",
+      "value": "Gruppe aktualisiert"
+    },
+    {
+      "name": "editGroup",
+      "value": "Gruppe bearbeiten: %s"
+    },
+    {
+      "name": "group_edit",
+      "value": "Gruppe bearbeiten"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Erstelle einige Karten und ordne sie dann hier der Gruppe zu"
+    },
+    {
+      "name": "setIcon",
+      "value": "Vorschaubild festlegen"
+    },
+    {
+      "name": "selectColor",
+      "value": "Farbe auswählen"
+    },
+    {
+      "name": "translate_platform",
+      "value": "auf Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Karte wählen"
+    },
+    {
+      "name": "options",
+      "value": "Optionen"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Infos anzeigen"
+    },
+    {
+      "name": "starred",
+      "value": "als Favorit"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Komplett schwarzer Hintergrund im dunklen Design"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Wenn Du Unterstützung haben möchtest, gib bitte folgende Informationen an:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplizieren"
+    },
+    {
+      "name": "unarchive",
+      "value": "Aus dem Archiv wiederherstellen"
+    },
+    {
+      "name": "unarchived",
+      "value": "Karte aus dem Archiv wiederhergestellt"
+    },
+    {
+      "name": "archive",
+      "value": "Archivieren"
+    },
+    {
+      "name": "archived",
+      "value": "Karte archiviert"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Keine unterstützte App zur Bildauswahl gefunden"
+    },
+    {
+      "name": "previousCard",
+      "value": "Vorherige"
+    },
+    {
+      "name": "nextCard",
+      "value": "Nächste"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Bitte installiere zuerst einen Webbrowser"
+    },
+    {
+      "name": "welcome",
+      "value": "Willkommen bei Catima"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Bilddatei konnte nicht abgerufen werden"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Wie viel hast du ausgegeben oder erhalten?"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Kein Zugriff auf die Kamera"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Um Barcodes zu scannen, benötigt Catima Zugriff auf deine Kamera. Tippe hier, um deine Berechtigungseinstellungen zu ändern."
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Betrag eingeben"
+    },
+    {
+      "name": "importCards",
+      "value": "Karten importieren"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Aktuelles Guthaben: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Neues Guthaben: %s"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Guthaben aktualisieren"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Berechtigung zum Lesen des Speichers für diese Aktion erforderlich…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Für diese Aktion wird die Erlaubnis zum Zugriff auf die Kamera benötigt…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Gültig ab"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Gültig ab: %s"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Gültig-ab-Datum wählen"
+    },
+    {
+      "name": "anyDate",
+      "value": "Beliebiges Datum"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Zum Bearbeiten des Vorschaubildes lang drücken"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Zum Barcode wechseln"
+    },
+    {
+      "name": "height",
+      "value": "Höhe"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Zur Vorderseite wechseln"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Zur Rückseite wechseln"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Barcode-Höhe einstellen"
+    },
+    {
+      "name": "donate",
+      "value": "Spenden"
+    },
+    {
+      "name": "show_note",
+      "value": "Notiz anzeigen"
+    },
+    {
+      "name": "show_balance",
+      "value": "Betrag anzeigen"
+    },
+    {
+      "name": "show_validity",
+      "value": "Gültigkeitsdauer anzeigen"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Namen unter dem Vorschaubild anzeigen"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Synchronisation mit Gadgetbrigde"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catima-Karten lesen"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Lesen deiner Catima Karten mit allen Details, einschließlich Notizen und Bildern"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Ermöglicht der Gadgetbridge-App, deine Karten mit unterstützten Uhren zu synchronisieren"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Erforderlich für das Funktionieren einiger Scanner"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Zeitabschaltung des Bildschirms während der Anzeige einer Karte verlängern"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Bildschirmsperre während der Anzeige einer Karte umgehen"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Reduziert den Batterieverbrauch bei OLED-Displays"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kartenansicht"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Datenschutz"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Allgemein"
+    },
+    {
+      "name": "view_online",
+      "value": "Online anzeigen"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Anzeigeoptionen"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Archivierte Karten anzeigen"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os und Mitwirkende"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os und Mitwirkende"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kartennummer darf nicht leer sein"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Ungültiges Guthaben"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Karte anders hinzufügen"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Mehr Optionen"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Gib die Kartennummer oder den Text auf deiner Karte ein"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Eine Karte ohne Barcode hinzufügen"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Feld darf nicht leer sein"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Trage die Kartenummer oder Text deiner Karte ein und drücke auf den Barcode, der wie der auf deiner Karte aussieht."
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "continue_",
+      "value": "Fortfahren"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Scannen empfohlen"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "In einigen Geschäften weicht der Wert des Barcodes von dem auf der Karte angegebenen Wert ab. Aus diesem Grund funktioniert die manuelle Eingabe des Barcodes in einigen Fällen nicht. Es wird empfohlen, stattdessen den Barcode mit deiner Kamera zu scannen. Möchtest du dennoch fortfahren?"
+    },
+    {
+      "name": "spend",
+      "value": "Zahlen"
+    },
+    {
+      "name": "receive",
+      "value": "Erhalten"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Ungültiger Betrag"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "PDF-Datei auswählen"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Datei konnte nicht gelesen werden"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Konnte keinen unterstützten Dateimanager finden"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Welchen der gefundenen Barcodes möchtest du verwenden?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Seite %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Dein Gerät scheint nicht über eine Kamera zu verfügen. Falls doch, versuche, das Gerät neu zu starten. Andernfalls verwende die Schaltfläche Weitere Optionen unten, um einen Barcode auf andere Weise hinzuzufügen."
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Export abgebrochen"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Import abgebrochen"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Vorderseite verwenden"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Rückseite verwenden"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Karten mit Lautstärketasten wechseln"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Wähle mit den Lautstärketasten, welche Karte angezeigt werden soll"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Spalten im Hochformat"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Spalten im Querformat"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatisch"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kartenübersicht"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Ein Fehler ist aufgetreten"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Diese Datei wird nicht unterstützt"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Eine Passbook-Datei (.pkpass / .pkpasses) auswählen"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Gültig ab"
+    },
+    {
+      "name": "width",
+      "value": "Breite"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Barcodebreite einstellen"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Nachdem du einige Treuekarten in Catima hinzugefügt hast, werden sie hier angezeigt. Wenn du Karten hast, stelle sicher, dass diese nicht alle archiviert sind."
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kartenliste"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Karte %d (%s)"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Karte %d"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Wenn aktiviert, wirst du bei einem Absturz gebeten diesen zu melden. Absturzberichte werden niemals automatisch gesendet."
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Bitte um die Übermittlung von Absturzberichten"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s Absturzbericht"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Wenn möglich, bitte übermittle mehr Details zu dem, was du hier getan hast:"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Es tut uns leid, aber %s ist abgestürzt. Bitte hilf uns diesen Fehler zu beheben und übermittle uns einen Absturzbericht."
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Bitte drehe nicht das Gerät, weil sonst die Aktion abbricht"
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopiere Betrag"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "In die Zwischenablage kopiert"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Keinen Betrag gefunden"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Barcode-Kodierung"
+    },
+    {
+      "name": "back",
+      "value": "Zurück"
+    },
+    {
+      "name": "change_settings",
+      "value": "Einstellungen ändern"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC ist vorübergehend deaktiviert"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Deaktiviert vorübergehend NFC, sodass keine NFC-Zahlungen ausgelöst werden können, während eine Karte angezeigt wird"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC vorübergehend deaktivieren"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Pausieren von NFC ist fehlgeschlagen"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Karten-ID anzeigen"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Rückseite vergrößern"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Vorderseite vergrößern"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Zuletzt hinzugefügt"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "In Bildergalerie öffnen"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Kritischer Wear OS Synchronisierungsfehler"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Synchronisierungsdienst zu Wear OS konnte nicht gestartet werden"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Smartwatch Unterstützung"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS Synchronisierung ist aktiv"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS Begleit-App"
+    },
+    {
+      "name": "open_settings",
+      "value": "Einstellungen öffnen"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Dieses Gerät wurde zuvor autorisiert, besitzt nun aber einen anderen Identitäts-Token. Dies kann vorkommen, wenn die Daten der Wear OS App gelöscht wurden oder die App erneut installiert wurde. Es kann ebenso auf den Versuch einer Bluetooth MAC Manipulation hindeuten.\n\nAkzeptiere die Autorisierung nur, wenn die Catima Wear OS App kürzlich neu auf dieser Uhr installiert wurde."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Neue Anfrage zur Autorisation von %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s wurde blockiert."
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s darf jetzt synchronisieren."
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Blockiert"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Zugelassen"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Erlaube %1$s den Zugang zu deinen Karten?"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS Gerät möchte synchronisieren"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS Gerät koppeln"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Tippe auf ein Gerät, um es zu entfernen."
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Entfernen"
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Entferne %1$s von der Blockierungsliste? Eine erneute Anfrage zum Zugriff ist dann möglich."
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Entferne %1$s von Catima? Es wird dann nicht mehr möglich sein Karten zu synchronisieren."
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Entferne Gerät?"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Keine blockierten Geräte"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Blockierte Wear OS Geräte verwalten"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Blockierte Wear OS Geräte"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Keine zugelassenen Geräte"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Verwalte die Geräte, die per Bluetooth synchronisieren dürfen"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Zugelassene Wear OS Geräte"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima benötigt die von dir verweigerte Erlaubnis, um mit deiner Wear OS Smartwatch zu synchronisieren"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Erlaube der Wear OS Begleit-App die Karten per Bluetooth auszulesen"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Synchronisiere mit Wear OS"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Der Start des Wear OS-Dienstes wurde von Android blockiert"
+    },
+    {
+      "name": "view_more",
+      "value": "Mehr anzeigen"
+    }
+  ]
+}

@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "Zoeken"
+    },
+    {
+      "name": "action_add",
+      "value": "Toevoegen"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Druk op de + plusknop om een kaart toe te voegen of importeer kaarten via het ⋮-menu"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Geen zoekresultaten – probeer een andere zoekopdracht."
+    },
+    {
+      "name": "storeName",
+      "value": "Naam"
+    },
+    {
+      "name": "note",
+      "value": "Notitie"
+    },
+    {
+      "name": "cardId",
+      "value": "Kaartnummer"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Soort barcode"
+    },
+    {
+      "name": "cancel",
+      "value": "Annuleren"
+    },
+    {
+      "name": "save",
+      "value": "Opslaan"
+    },
+    {
+      "name": "edit",
+      "value": "Bewerken"
+    },
+    {
+      "name": "delete",
+      "value": "Verwijderen"
+    },
+    {
+      "name": "confirm",
+      "value": "Bevestigen"
+    },
+    {
+      "name": "ok",
+      "value": "Oké"
+    },
+    {
+      "name": "share",
+      "value": "Delen"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Versturen…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Kaart bewerken"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Kaart toevoegen"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Barcode scannen"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kaartsnelkoppeling"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Voeg eerst een kaart toe"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "De kaart is niet aangetroffen"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Kan de import-uri niet verwerken"
+    },
+    {
+      "name": "importExport",
+      "value": "Importeren/exporteren"
+    },
+    {
+      "name": "exportName",
+      "value": "Exporteren"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Met een reservekopie van je gegevens kun je ze overzetten naar een ander apparaat"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importeren voltooid"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Importeren mislukt"
+    },
+    {
+      "name": "importFailed",
+      "value": "Het importeren is mislukt"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exporteren voltooid"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Exporteren mislukt"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Het exporteren is mislukt"
+    },
+    {
+      "name": "importing",
+      "value": "Importeren…"
+    },
+    {
+      "name": "exporting",
+      "value": "Bezig met exporteren…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "De gegevens worden weggeschreven op een locatie naar keuze"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importeren"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Kies een specifiek bestand van het bestandssysteem"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Van bestandssysteem"
+    },
+    {
+      "name": "about",
+      "value": "Over"
+    },
+    {
+      "name": "app_license",
+      "value": "Vrije software, uitgebracht onder de GPLv3+-licentie"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Over %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versie: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Barcode toevoegen"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatuurvoorbeeld"
+    },
+    {
+      "name": "settings",
+      "value": "Instellingen"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Thema"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Systeemthema"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Licht thema"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Donker thema"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Scherm oplichten bij tonen van barcode"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Ik wil een klantenkaart met je delen"
+    },
+    {
+      "name": "all",
+      "value": "Alles"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Gegevens geïmporteerd"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Groep verwijderen?"
+    },
+    {
+      "name": "noGroups",
+      "value": "Druk op de plusknop (‘+’) om een groep toe te voegen"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "De gegevens zijn geëxporteerd"
+    },
+    {
+      "name": "groups",
+      "value": "Groepen"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Voer een groepsnaam in"
+    },
+    {
+      "name": "starImage",
+      "value": "Favorietster"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Gebaseerd op Klantenkaartkluis,\n\ncopyright ©2016–2020 Branden Archer"
+    },
+    {
+      "name": "unstar",
+      "value": "Verwijderen uit favorieten"
+    },
+    {
+      "name": "star",
+      "value": "Toevoegen aan favorieten"
+    },
+    {
+      "name": "addManually",
+      "value": "Barcode handmatig invoeren"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Weet je zeker dat je niet wilt opslaan?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Afsluiten"
+    },
+    {
+      "name": "moveDown",
+      "value": "Omlaag verplaatsen"
+    },
+    {
+      "name": "moveUp",
+      "value": "Omhoog verplaatsen"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Kon geen bestandsbeheerder openen"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Geen barcode"
+    },
+    {
+      "name": "groupsList",
+      "value": "Groepen: %s"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Barcode aanpassen"
+    },
+    {
+      "name": "card",
+      "value": "Kaart"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Kies een vervaldatum"
+    },
+    {
+      "name": "never",
+      "value": "Nooit"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Vervaldatum"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Vervalt op %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Verlopen: %s"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Barcode verplaatsen naar bovenkant van scherm"
+    },
+    {
+      "name": "points",
+      "value": "Aantal punten"
+    },
+    {
+      "name": "currency",
+      "value": "Valuta"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Gegevens importeren uit"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Klantenkaartkluis"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Weergave boven het vergrendelscherm"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Scherm niet uitschakelen"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privacybeleid"
+    },
+    {
+      "name": "accept",
+      "value": "Accepteren"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Kies het te importeren exportbestand. \nGa naar het exportmenu van Voucher Vault om een exportbestand samen te stellen."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importeren uit Voucher Vault"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Kies het te importeren exportbestand. \nGa naar het import-/exportmenu van Loyalty Card Keychain om een exportbestand samen te stellen."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importeren uit Loyalty Card Keychain"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Kies het te importeren exportbestand en kies nadien de juiste barcodes. \nGa naar je FidMe-profiel en druk op ‘Gegevensbescherming’ om een exportbestand samen te stellen."
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Kies het te importeren exportbestand. \nGa naar het import-/exportmenu van Catima op een ander apparaat om een exportbestand samen te stellen."
+    },
+    {
+      "name": "importFidme",
+      "value": "Importeren uit FidMe"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importeren uit Catima"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "De afbeelding kan niet worden uitgelezen"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Geen barcode aangetroffen"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Afbeelding kiezen uit galerij"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Barcodewaarde instellen"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Gelijk aan kaart-id"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Barcodewaarde"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Dit type barcode kan nog niet worden getoond - we hopen hiervoor in een nieuwere versie ondersteuning toe te voegen."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Deze waarde komt niet overeen met het gekozen barcodetype"
+    },
+    {
+      "name": "app_resources",
+      "value": "Externe bronnen: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Externe bibliotheken: %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Auteursrecht © 2019–%d Sylvia van Os en bijdragers"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Ik wil kaarten met je delen"
+    },
+    {
+      "name": "no",
+      "value": "Nee"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Je hebt de kaart-id aangepast. Wil je dezelfde waarde toekennen aan de barcode?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Barcodewaarde bijwerken?"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Foto maken"
+    },
+    {
+      "name": "removeImage",
+      "value": "Afbeelding verwijderen"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Voorzijde kiezen"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Achterzijde kiezen"
+    },
+    {
+      "name": "photos",
+      "value": "Afbeeldingen"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Achterzijde van kaart"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Voorzijde van kaart"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Voer het wachtwoord in"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "De te delen link kan niet worden gegenereerd"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Zaklamp uitzetten"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Zaklamp aanzetten"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Kaart verwijderen"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Kaart verwijderen?"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Systeemtaal"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Taal"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Mede mogelijk gemaakt door: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Deze groep bevat geen kaarten"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Afbeelding van barcode %s"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sorteren op"
+    },
+    {
+      "name": "reverse",
+      "value": "…in omgekeerde volgorde"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Op vervaldatum"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Op onlangs gebruikt"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Op naam"
+    },
+    {
+      "name": "sort",
+      "value": "Sorteren"
+    },
+    {
+      "name": "report_error",
+      "value": "Fout melden"
+    },
+    {
+      "name": "on_google_play",
+      "value": "in Google Play"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Beoordeel deze app"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "en gegevensgebruik"
+    },
+    {
+      "name": "on_github",
+      "value": "op GitHub"
+    },
+    {
+      "name": "source_repository",
+      "value": "Broncode"
+    },
+    {
+      "name": "license",
+      "value": "Licentie"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Help deze app te vertalen"
+    },
+    {
+      "name": "credits",
+      "value": "Met dank aan"
+    },
+    {
+      "name": "version_history",
+      "value": "Versiegeschiedenis"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Voer een wachtwoord in"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Stel een wachtwoord in om je exportbestand te beveiligen (optioneel)"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Er is al een groep met deze naam"
+    },
+    {
+      "name": "group_updated",
+      "value": "De groep is bijgewerkt"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Voer een groepsnaam in"
+    },
+    {
+      "name": "editGroup",
+      "value": "Groep bewerken: %s"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Voeg kaarten toe om ze hier te kunnen groeperen"
+    },
+    {
+      "name": "group_edit",
+      "value": "Groep bewerken"
+    },
+    {
+      "name": "setIcon",
+      "value": "Miniatuur instellen"
+    },
+    {
+      "name": "selectColor",
+      "value": "Kies een kleur"
+    },
+    {
+      "name": "translate_platform",
+      "value": "op Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Kies een kaart"
+    },
+    {
+      "name": "options",
+      "value": "Opties"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Informatie tonen"
+    },
+    {
+      "name": "starred",
+      "value": "Favoriet"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Zwarte achtergrond gebruiken bij donker thema"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Als je ondersteuning wilt, voorzie je verzoek dan van de volgende informatie:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Klonen"
+    },
+    {
+      "name": "archive",
+      "value": "Archiveren"
+    },
+    {
+      "name": "unarchive",
+      "value": "Dearchiveren"
+    },
+    {
+      "name": "archived",
+      "value": "De kaart is gearchiveerd"
+    },
+    {
+      "name": "unarchived",
+      "value": "De kaart is gedearchiveerd"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Er is geen ondersteunde afbeeldingkiezer aangetroffen"
+    },
+    {
+      "name": "previousCard",
+      "value": "Vorige"
+    },
+    {
+      "name": "nextCard",
+      "value": "Volgende"
+    },
+    {
+      "name": "welcome",
+      "value": "Welkom bij Catima"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Installeer een webbrowser"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "De afbeelding kan niet worden opgehaald"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Geen cameratoegang"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Hoeveel heb je uitgegeven of ontvangen?"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Catima heeft toegang tot je camera nodig om barcodes te kunnen scannen. Druk hier om toegang te verlenen."
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Huidig saldo: %s"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Saldo bijwerken"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Voer een bedrag in"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Nieuw saldo: %s"
+    },
+    {
+      "name": "importCards",
+      "value": "Kaarten importeren"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Toestemming om de opslag uit te lezen benodigd voor deze actie…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Toestemming om de camera te openen benodigd voor deze actie…"
+    },
+    {
+      "name": "anyDate",
+      "value": "Iedere datum"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Geldig vanaf"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Geldig vanaf: %s"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Kies een geldige vanaf-datum"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Barcodehoogte instellen"
+    },
+    {
+      "name": "height",
+      "value": "Hoogte"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Voorzijde tonen"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Achterzijde tonen"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Barcode tonen"
+    },
+    {
+      "name": "donate",
+      "value": "Doneren"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Houd lang ingedrukt om miniatuur te bewerken"
+    },
+    {
+      "name": "show_balance",
+      "value": "Saldo tonen"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Naam onder miniatuur tonen"
+    },
+    {
+      "name": "show_note",
+      "value": "Aantekening tonen"
+    },
+    {
+      "name": "show_validity",
+      "value": "Geldigheid tonen"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catimakaarten uitlezen"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Hiermee kan de Gadgetbridge-app jouw kaarten synchroniseren met ondersteunde horloges"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Lees alle Catima-kaarten uit, inclusief alle details, aantekeningen en afbeeldingen"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Synchroniseren met Gadgetbridge"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Schermtijd verlengen bij de weergave van een kaart"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privacy"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Benodigd voor de werking van sommige scanners"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Schermvergrendeling omzeilen bij de weergave van een kaart"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Verlaagt het accuverbruik op oledschermen"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kaart"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Algemeen"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Auteursrecht © Sylvia van Os en bijdragers"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Weergave-instellingen"
+    },
+    {
+      "name": "view_online",
+      "value": "Online bekijken"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Gearchiveerde kaarten tonen"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Voer een kaart-id in"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Ongeldig saldo"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Kaart op andere manier toevoegen"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Voer het id-nummer of de tekst van je kaart in en druk vervolgens op de barcode die het meest overeenkomt."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Meer opties"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Voer het id-nummer of de tekst van je kaart in"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Kaart zonder barcode toevoegen"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Dit veld is vereist"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Scannen wordt aangeraden"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Bij sommige kaarten wijkt de barcodewaarde af van het nummer op de kaart. Hierdoor werkt het handmatig invoeren van een barcode niet altijd. Het wordt aangeraden om in plaats daarvan de barcode met je camera te scannen. Wil je nog steeds doorgaan?"
+    },
+    {
+      "name": "continue_",
+      "value": "Ga door"
+    },
+    {
+      "name": "spend",
+      "value": "Geef uit"
+    },
+    {
+      "name": "receive",
+      "value": "Ontvang"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Ongeldig bedrag"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Kies een pdf-bestand"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Lezen bestand mislukt"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Geen ondersteunde bestandsbeheerder aangetroffen"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Welke van de gevonden barcodes wil je gebruiken?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Pagina %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Jouw apparaat lijkt niet over een camera te beschikken. Als het dat wel doet, probeer het apparaat dan opnieuw op te starten. Gebruik anders de knop \"Meer opties\" beneden om handmatig een streepjescode in te voeren."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importeren geannuleerd"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Exporteren geannuleerd"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Gebruik voorzijde van kaart"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Gebruik achterzijde van kaart"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Verwissel kaart met de volume knoppen"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Gebruik de volume knoppen om te wisselen van getoonde kaart"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kaartenoverzicht"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Kolommen in landschapmodus"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatisch"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Kolommen in portretmodus"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Kies een Passbook bestand (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Dit bestand wordt niet ondersteund"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Er is een fout opgetreden"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Op geldig vanaf"
+    },
+    {
+      "name": "width",
+      "value": "Breedte"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Stel barcodebreedte in"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kaartenlijst"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Zodra er kaarten in Catima toegevoegd zijn worden deze hier getoond. Heb je al kaarten? Controleer dan of deze niet gearchiveerd zijn."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kaart %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kaart %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Draai niet je telefoon, dit annuleert de actie"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Sorry, %s is gecrasht. Je kunt ons helpen dit op te lossen door een foutrapport te sturen."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Voeg als het kan wat meer details toe over wat je aan het doen was:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s foutrapport"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Vraag om foutrapporten te versturen"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Als dit aanstaat, zal je gevraagd worden om foutrapporten te sturen als de app crasht. Dit zal nooit automatisch gebeuren."
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Geen waarde gevonden"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Gekopieerd naar klembord"
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopieer waarde"
+    },
+    {
+      "name": "back",
+      "value": "Terug"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Barcodecodering"
+    },
+    {
+      "name": "change_settings",
+      "value": "Verander instellingen"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC pauzeren"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Pauzeert NFC om te voorkomen dat NFC-betalingen activeren tijdens het bekijken van een kaart"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC is gepauzeerd"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "NFC pauzeren is mislukt"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Op onlangs toegevoegd"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Kaart ID tonen"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Voorzijde inzoomen"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Achterzijde inzoomen"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Open in afbeeldingsgalerij"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Synchroniseren met Wear OS"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima heeft toestemming nodig om te synchroniseren met je Wear OS smartwatch"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Toegestane Wear OS-apparaten"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Apparaten beheren die via Bluetooth kunnen worden gesynchroniseerd"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Geen toegestane apparaten"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Geblokkeerde Wear OS-apparaten"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Geblokkeerde Wear OS-apparaten beheren"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Geen geblokkeerde apparaten"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Apparaat verwijderen?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "%1$s van Catima verwijderen? Het zal je kaarten niet meer kunnen synchroniseren."
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "%1$s toestaan om toegang te krijgen tot jouw kaarten?"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Stelt de Wear OS companion app in staat om jouw kaarten via Bluetooth te lezen"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS companion"
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "%1$s van de blokkeringslijst verwijderen? Het zal opnieuw toegang kunnen aanvragen."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Verwijderen"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Tik op een apparaat om het te verwijderen."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS-apparaat koppelen"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS-apparaat wil synchroniseren"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Toestaan"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Blokkeren"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s mag niet synchroniseren."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s is geblokkeerd."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Nieuw autorisatieverzoek van %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Dit apparaat was eerder geautoriseerd, maar presenteert nu een ander identiteitstoken. Dit gebeurt wanneer de Wear OS-app opnieuw wordt geïnstalleerd of de gegevens ervan worden gewist. Het kan ook duiden op een Bluetooth MAC-spoofingpoging.\n\nAccepteer alleen als je onlangs de Catima Wear OS-app opnieuw op dit horloge hebt geïnstalleerd."
+    },
+    {
+      "name": "open_settings",
+      "value": "Instellingen openen"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS synchronisatie is geactiveerd"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Smartwatch-ondersteuning"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Starten van Wear OS-synchronisatieservice is mislukt"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Kritische fout met Wear OS-synchronisatie"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android blokkeerde het starten van de Wear OS-service"
+    },
+    {
+      "name": "view_more",
+      "value": "Bekijk meer"
+    }
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "הוספה"
+    },
+    {
+      "name": "cardId",
+      "value": "מזהה כרטיס"
+    },
+    {
+      "name": "cancel",
+      "value": "ביטול"
+    },
+    {
+      "name": "save",
+      "value": "שמור"
+    },
+    {
+      "name": "ok",
+      "value": "אישור"
+    },
+    {
+      "name": "action_search",
+      "value": "חיפוש"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "לחץ על כפתור הפלוס (+) כדי להוסיף כרטיס, או ייבא כרטיס מהתפריט ⋮."
+    },
+    {
+      "name": "share",
+      "value": "שיתוף"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "הוספת כרטיס"
+    },
+    {
+      "name": "star",
+      "value": "הוספה למועדפים"
+    },
+    {
+      "name": "unstar",
+      "value": "הסרה ממועדפים"
+    },
+    {
+      "name": "note",
+      "value": "הערות"
+    },
+    {
+      "name": "barcodeType",
+      "value": "סוג ברקוד"
+    },
+    {
+      "name": "noBarcode",
+      "value": "אין ברקוד"
+    },
+    {
+      "name": "edit",
+      "value": "עריכה"
+    },
+    {
+      "name": "exportFailed",
+      "value": "לא ניתן לייצא"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "צור מספר כרטיסים, ולאחר מכן שייך אותם לקבוצה."
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "נתיב לא נמצא"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "אין תוצאות. נסה חיפוש אחר."
+    },
+    {
+      "name": "storeName",
+      "value": "שם חנות"
+    },
+    {
+      "name": "delete",
+      "value": "מחיקה"
+    },
+    {
+      "name": "confirm",
+      "value": "אישור"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "מחק כרטיס"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "האם למחוק כרטיס זה?"
+    },
+    {
+      "name": "sendLabel",
+      "value": "שליחה…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "עריכת כרטיס"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "סריקת ברקוד"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "קיצור דרך"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "תחילה הוסף כרטיס"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "כרטיס לא נמצא"
+    },
+    {
+      "name": "importExport",
+      "value": "ייבוא/ייצוא"
+    },
+    {
+      "name": "exportName",
+      "value": "ייצוא"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "גיבוי המידע שלך מאפשר העברתו למכשיר אחר."
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "הייבוא הצליח"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "הייבוא נכשל"
+    },
+    {
+      "name": "importFailed",
+      "value": "לא ניתן לייבא"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "הייצוא הצליח"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "הייצוא נכשל"
+    },
+    {
+      "name": "importing",
+      "value": "מייבא…"
+    },
+    {
+      "name": "exporting",
+      "value": "ייצוא…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "המידע יכתב למיקום שאת/ה תבחר/י."
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "יבא ממערכת קבצים"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "בחר/י קובץ מסויים ממערכת הקבצים."
+    },
+    {
+      "name": "importCancelled",
+      "value": "ייבוא בוטל"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "ייצוא בוטל"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "בחר קובץ PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "לא ניתן לקרוא את הקובץ"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "לא נמצא קובץ ניהול נתמך"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "באיזה מהברקודים שנמצאו אתה רוצה להשתמש?"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "השתמש בתמונה קדמית"
+    },
+    {
+      "name": "useBackImage",
+      "value": "השתמש בתמונה אחורית"
+    }
+  ]
+}

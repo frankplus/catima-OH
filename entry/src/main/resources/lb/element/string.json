@@ -1,0 +1,288 @@
+{
+  "string": [
+    {
+      "name": "deleteTitle",
+      "value": "Kaart läschen"
+    },
+    {
+      "name": "action_search",
+      "value": "Sichen"
+    },
+    {
+      "name": "action_add",
+      "value": "Derbäisetzen"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Kee barcode"
+    },
+    {
+      "name": "star",
+      "value": "An meng Favoriten bäisetzen"
+    },
+    {
+      "name": "unstar",
+      "value": "Aus Favoriten ewechhuelen"
+    },
+    {
+      "name": "cancel",
+      "value": "Stornieren"
+    },
+    {
+      "name": "save",
+      "value": "Späicheren"
+    },
+    {
+      "name": "edit",
+      "value": "Änneren"
+    },
+    {
+      "name": "delete",
+      "value": "Läschen"
+    },
+    {
+      "name": "confirm",
+      "value": "Bestätegen"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Dës Kaart dauerhaft läschen?"
+    },
+    {
+      "name": "ok",
+      "value": "Okay"
+    },
+    {
+      "name": "share",
+      "value": "Aktie"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Schécken…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Kaart änneren"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Kaart derbäisetzen"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kaart Bréck"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportéieren"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Export fehlgeschlagen"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Kaarten konnten net exportéiert ginn"
+    },
+    {
+      "name": "importing",
+      "value": "Importéieren…"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Import aus dem Dateisystem"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Wielt eng bestëmmte Datei aus dem Dateisystem."
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Aus dem Dateisystem"
+    },
+    {
+      "name": "app_license",
+      "value": "Ënner Copyleft stehende fräi software, lizenséiert GPLv3+"
+    },
+    {
+      "name": "groups",
+      "value": "Gruppen"
+    },
+    {
+      "name": "importCatima",
+      "value": "Import aus Catima"
+    },
+    {
+      "name": "importFidme",
+      "value": "Import aus FidMe"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Import aus Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Barcode-Wäert"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Déiselwecht wéi kaart ID"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Vorderes Bild vun der Kaart"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "D ' hënnescht Bild vun der Kaart"
+    },
+    {
+      "name": "photos",
+      "value": "Fotoen"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Vorderes Bild einstellen"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Bild zerécksetzen"
+    },
+    {
+      "name": "removeImage",
+      "value": "Bild ewechhuelen"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Mach eng Foto"
+    },
+    {
+      "name": "no",
+      "value": "Neen"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Leeë Si e Passwuert fir de Schutz vun Hirem Exports fest (optional)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Passwuert aginn"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Ech hunn näischt fonnt. Probéieren Iech, Är Sich ze änneren."
+    },
+    {
+      "name": "note",
+      "value": "Beuechten"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Wann Dir Är Kaarten sécheren, kënnen Si se op een anert Instrument réckelen."
+    },
+    {
+      "name": "about",
+      "value": "Iwwer"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Wielt Barcode"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Ech wëll e puer Kaarten mat Iech deelen"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Aktualiséiert barcode-Wäert?"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Ech wëll eng Kaart mat dir deelen"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Anere sproochen"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Dee barcode-Typ kann net ugewise ginn. Et kann zu enger spéiderer Versioun vun der App ënnerstëtzt ginn."
+    },
+    {
+      "name": "yes",
+      "value": "Jo"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Import fehlgeschlagen"
+    },
+    {
+      "name": "importFailed",
+      "value": "Kaarten konnten net anere sproochen ginn"
+    },
+    {
+      "name": "exporting",
+      "value": "Ausführende…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "D ' Donnéeë ginn op eng Plaz vun Hirer Wal geschriwwen."
+    },
+    {
+      "name": "accept",
+      "value": "Averstane"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Erhellen barcode-Usiicht"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Import vun Loyalty Card Keychain"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Leeë Si barcode-Wäert"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "De Wäert ass fir de ausgewielt Barcode-Typ net gëllt"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Si hunn d ' Kaarten-ID geännert. Wëllt Dir och de Barcode aktualiséieren, fir deselwechte Wäert ze benotzen?"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Donkel"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Bildschierm spären verhënneren"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Liicht"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Hale Si op Bildschierm"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Kartendaten anere sproochen"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Exportierte Kartendaten"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Gruppenname aginn"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Dës Grupp ass keng Kaarten"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.4063,
+     0.9157,
+     0.6208
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.4063,
+     0.9157,
+     0.6208
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.4063,
+     0.9157,
+     0.6208
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.4063,
+     0.9157,
+     0.475
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.4063,
+     0.9157,
+     0.475
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Set a password to protect your export (optional)",
+    "b": [
+     0.1426,
+     0.4258,
+     0.8574,
+     0.475
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "customPanel",
+    "b": [
+     0.0843,
+     0.475,
+     0.9157,
+     0.5375
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "custom",
+    "b": [
+     0.0843,
+     0.475,
+     0.9157,
+     0.5375
+    ]
+   },
+   {
+    "type": "EditText",
+    "text": "Enter password",
+    "click": true,
+    "b": [
+     0.1306,
+     0.485,
+     0.8694,
+     0.5375
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_end_icon",
+    "desc": "Show password",
+    "click": true,
+    "checked": false,
+    "b": [
+     0.7528,
+     0.485,
+     0.8694,
+     0.5375
+    ]
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.5375,
+     0.9157,
+     0.6208
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.5167,
+     0.5529,
+     0.6824,
+     0.6054
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.7019,
+     0.5529,
+     0.8574,
+     0.6054
+    ]
+   }
+  ]
+ }
+}

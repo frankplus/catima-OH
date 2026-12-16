@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kaart"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kaarten"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d geselecteerd"
+        },
+        {
+          "quantity": "other",
+          "value": "%d geselecteerd"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kaart verwijderen"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kaarten verwijderen"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Weet je zeker dat je deze %d kaart wilt verwijderen?"
+        },
+        {
+          "quantity": "other",
+          "value": "Weet je zeker dat je deze %d kaarten wilt verwijderen?"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punt"
+        },
+        {
+          "quantity": "other",
+          "value": "%s punten"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kaart (%2$d gearchiveerd)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kaarten (%2$d gearchiveerd)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d apparaat toegestaan"
+        },
+        {
+          "quantity": "other",
+          "value": "%d apparaten toegestaan"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d apparaat geblokkeerd"
+        },
+        {
+          "quantity": "other",
+          "value": "%d apparaten geblokkeerd"
+        }
+      ]
+    }
+  ]
+}

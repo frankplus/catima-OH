@@ -1,0 +1,116 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0259,
+     0.3108,
+     0.9741,
+     0.7158
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "grant_singleton",
+    "click": true,
+    "b": [
+     0.0259,
+     0.3108,
+     0.9741,
+     0.7158
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "grant_dialog",
+    "click": true,
+    "b": [
+     0.0259,
+     0.3108,
+     0.9741,
+     0.7158
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content_container",
+    "b": [
+     0.0648,
+     0.3283,
+     0.9352,
+     0.4779
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "permission_icon",
+    "b": [
+     0.4611,
+     0.3479,
+     0.5389,
+     0.3829
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "permission_message",
+    "text": "Allow Catima to take pictures and record video?",
+    "b": [
+     0.1231,
+     0.3963,
+     0.8769,
+     0.4517
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "permission_allow_foreground_only_button",
+    "text": "While using the app",
+    "click": true,
+    "b": [
+     0.1231,
+     0.48,
+     0.8769,
+     0.5413
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "permission_allow_one_time_button",
+    "text": "Only this time",
+    "click": true,
+    "b": [
+     0.1231,
+     0.5454,
+     0.8769,
+     0.6067
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "permission_deny_button",
+    "text": "Don’t allow",
+    "click": true,
+    "b": [
+     0.1231,
+     0.6108,
+     0.8769,
+     0.6721
+    ]
+   }
+  ]
+ }
+}

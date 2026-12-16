@@ -1,0 +1,1532 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "A libre loyalty card wallet: keep store cards, vouchers and tickets with their barcodes on the device, and show a card's"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "A libre loyalty card wallet: keep store cards, vouchers and tickets with their barcodes on the device, and show a card's"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Catima"
+    },
+    {
+      "name": "kit_back",
+      "value": "Back"
+    },
+    {
+      "name": "kit_menu",
+      "value": "Open navigation"
+    },
+    {
+      "name": "kit_close",
+      "value": "Close"
+    },
+    {
+      "name": "kit_end_selection",
+      "value": "End selection"
+    },
+    {
+      "name": "kit_ok",
+      "value": "OK"
+    },
+    {
+      "name": "kit_cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "title_CardList",
+      "value": "Catima"
+    },
+    {
+      "name": "title_Scan",
+      "value": "Scan barcode"
+    },
+    {
+      "name": "title_BarcodeSelector",
+      "value": "Select barcode"
+    },
+    {
+      "name": "title_CardEdit",
+      "value": "Add card"
+    },
+    {
+      "name": "title_CardView",
+      "value": "Card"
+    },
+    {
+      "name": "permission_reason_camera",
+      "value": "To scan the barcode of a card"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "action_search",
+      "value": "Search"
+    },
+    {
+      "name": "action_add",
+      "value": "Add"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Click the + plus button to add a card, or import from the ⋮ menu"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Create some cards, and then assign them to the group here"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "No results. Try changing your search."
+    },
+    {
+      "name": "storeName",
+      "value": "Name"
+    },
+    {
+      "name": "note",
+      "value": "Note"
+    },
+    {
+      "name": "cardId",
+      "value": "Card ID"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Barcode type"
+    },
+    {
+      "name": "noBarcode",
+      "value": "No barcode"
+    },
+    {
+      "name": "star",
+      "value": "Add to favorites"
+    },
+    {
+      "name": "unstar",
+      "value": "Remove from favorites"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancel"
+    },
+    {
+      "name": "save",
+      "value": "Save"
+    },
+    {
+      "name": "edit",
+      "value": "Edit"
+    },
+    {
+      "name": "delete",
+      "value": "Delete"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirm"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Delete card"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Delete this card permanently?"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "share",
+      "value": "Share"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Send…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Edit card"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Add card"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Scan barcode"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Card shortcut"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Add a card first"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Image %s barcode"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Couldn't find that card"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Couldn't parse the import URI"
+    },
+    {
+      "name": "importExport",
+      "value": "Import/export"
+    },
+    {
+      "name": "exportName",
+      "value": "Export"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Backing up your data allows moving it to another device"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Imported"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Import failed"
+    },
+    {
+      "name": "importFailed",
+      "value": "Could not perform import"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exported"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Export failed"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Could not perform export"
+    },
+    {
+      "name": "importing",
+      "value": "Importing…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exporting…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Permission to read storage needed for this action…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Permission to access camera needed for this action…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Read Catima cards"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "read your Catima cards and all its details, including notes and images"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Couldn't access the camera"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "To scan barcodes, Catima will need access to your camera. Tap here to change your permission settings."
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "The data will be written to a location of your choice"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Import from filesystem"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Choose a specific file from the filesystem"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "From filesystem"
+    },
+    {
+      "name": "about",
+      "value": "About"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os and contributors"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os and contributors"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Based on Loyalty Card Keychain\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_license",
+      "value": "Copylefted libre software, licensed GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "About %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Version: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Third-party libraries: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Third-party resources: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Select barcode"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Thumbnail"
+    },
+    {
+      "name": "starImage",
+      "value": "Favorite star"
+    },
+    {
+      "name": "settings",
+      "value": "Settings"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Theme"
+    },
+    {
+      "name": "settings_key_theme",
+      "value": "pref_theme"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "System"
+    },
+    {
+      "name": "settings_key_system_theme",
+      "value": "system"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Light"
+    },
+    {
+      "name": "settings_key_light_theme",
+      "value": "light"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Dark"
+    },
+    {
+      "name": "settings_key_dark_theme",
+      "value": "dark"
+    },
+    {
+      "name": "settings_key_max_font_size_scale",
+      "value": "pref_max_font_size_scale"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Brighten screen"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Necessary for some scanners to work"
+    },
+    {
+      "name": "settings_key_display_barcode_max_brightness",
+      "value": "pref_display_card_max_brightness"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Keep screen on"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Extend screen timeout while viewing a card"
+    },
+    {
+      "name": "settings_key_keep_screen_on",
+      "value": "pref_keep_screen_on"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Display above lock screen"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Bypass screen locker while viewing a card"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Pause NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Pauses NFC to prevent NFC payments from triggering while viewing a card"
+    },
+    {
+      "name": "settings_key_disable_nfc_while_viewing_card",
+      "value": "pref_disable_nfc_while_viewing_card"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Sync with Gadgetbridge"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Allows the Gadgetbridge app to sync your cards to supported watches"
+    },
+    {
+      "name": "settings_key_disable_lockscreen_while_viewing_card",
+      "value": "pref_disable_lockscreen_while_viewing_card"
+    },
+    {
+      "name": "settings_key_allow_content_provider_read",
+      "value": "pref_allow_content_provider_read"
+    },
+    {
+      "name": "settings_key_oled_dark",
+      "value": "pref_oled_dark"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Switch cards using volume buttons"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Use the volume buttons to change which card is displayed"
+    },
+    {
+      "name": "settings_key_use_volume_keys_navigation",
+      "value": "pref_use_volume_keys_navigation"
+    },
+    {
+      "name": "sharedpreference_active_tab",
+      "value": "sharedpreference_active_tab"
+    },
+    {
+      "name": "sharedpreference_sort",
+      "value": "sharedpreference_sort"
+    },
+    {
+      "name": "sharedpreference_sort_order",
+      "value": "sharedpreference_sort_order"
+    },
+    {
+      "name": "sharedpreference_sort_direction",
+      "value": "sharedpreference_sort_direction"
+    },
+    {
+      "name": "sharedpreference_card_details",
+      "value": "sharedpreference_card_details"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "I want to share a card with you"
+    },
+    {
+      "name": "intent_import_card_from_url_host_catima_app",
+      "value": "catima.app"
+    },
+    {
+      "name": "intent_import_card_from_url_path_prefix_catima_app",
+      "value": "/share"
+    },
+    {
+      "name": "intent_import_card_from_url_host_thelastproject",
+      "value": "thelastproject.github.io"
+    },
+    {
+      "name": "intent_import_card_from_url_path_prefix_thelastproject",
+      "value": "/Catima/share"
+    },
+    {
+      "name": "intent_import_card_from_url_host_brarcher",
+      "value": "brarcher.github.io"
+    },
+    {
+      "name": "intent_import_card_from_url_path_prefix_brarcher",
+      "value": "/loyalty-card-locker/share"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Data imported"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Data exported"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Enter group name"
+    },
+    {
+      "name": "groups",
+      "value": "Groups"
+    },
+    {
+      "name": "group_edit",
+      "value": "Edit Group"
+    },
+    {
+      "name": "noGroups",
+      "value": "Click the + plus button to add groups for categorization"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "This group is empty"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Group name already in use"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Group name must not be empty"
+    },
+    {
+      "name": "group_updated",
+      "value": "Group updated"
+    },
+    {
+      "name": "all",
+      "value": "All"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Delete group?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Failed to open file manager"
+    },
+    {
+      "name": "moveUp",
+      "value": "Move upwards"
+    },
+    {
+      "name": "moveDown",
+      "value": "Move downwards"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Exit"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Leave without saving?"
+    },
+    {
+      "name": "addManually",
+      "value": "Enter the barcode manually"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Select an image from gallery"
+    },
+    {
+      "name": "groupsList",
+      "value": "Groups: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "Editing group: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Expires: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Expired: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Balance: %s"
+    },
+    {
+      "name": "card",
+      "value": "Card"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Edit barcode"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Expiry date"
+    },
+    {
+      "name": "never",
+      "value": "Never"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Choose expiry date"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Move the barcode to the top of the screen"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "No barcode was found"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Couldn't read the image"
+    },
+    {
+      "name": "balance",
+      "value": "Balance"
+    },
+    {
+      "name": "currency",
+      "value": "Currency"
+    },
+    {
+      "name": "points",
+      "value": "Points"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Invalid balance"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Import data from"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privacy policy"
+    },
+    {
+      "name": "accept",
+      "value": "Accept"
+    },
+    {
+      "name": "importCatima",
+      "value": "Import from Catima"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Select your export from Catima to import.\n\nCreate it from the \"Import/export\" menu of another Catima app by pressing \"Export\"."
+    },
+    {
+      "name": "importFidme",
+      "value": "Import from FidMe"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Select your export from FidMe to import, and select the barcode types manually afterwards.\n\nCreate it from your FidMe profile by choosing \"Data Protection\" and then pressing \"Extract my data\"."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Import from Loyalty Card Keychain"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Select your export from Loyalty Card Keychain to import.\n\nCreate it from the \"Import/Export\" menu in Loyalty Card Keychain by pressing \"Export\"."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Import from Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Select your export from Voucher Vault to import.\n\nCreate it by pressing \"Export\" in Voucher Vault."
+    },
+    {
+      "name": "barcodeId",
+      "value": "Barcode value"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Same as ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Set barcode value"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "This barcode type can't yet be displayed. It may be supported in a later version of the app."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "The value isn't valid for the selected barcode type"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "I want to share some cards with you"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Front image"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Back image"
+    },
+    {
+      "name": "photos",
+      "value": "Photos"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Set front image"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Set back image"
+    },
+    {
+      "name": "removeImage",
+      "value": "Remove image"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Take a photo"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Update barcode value?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "You changed the ID. Do you want to also update the barcode to use the same value?"
+    },
+    {
+      "name": "yes",
+      "value": "Yes"
+    },
+    {
+      "name": "no",
+      "value": "No"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Enter the password"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Set a password to protect your export (optional)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Enter password"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Couldn't generate sharable URL"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Turn flashlight on"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Turn flashlight off"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Language"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Pure black background for dark theme"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Reduces battery usage on OLED displays"
+    },
+    {
+      "name": "settings_key_locale",
+      "value": "pref_locale"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "System"
+    },
+    {
+      "name": "selectColor",
+      "value": "Select color"
+    },
+    {
+      "name": "setIcon",
+      "value": "Set thumbnail"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Made possible by: %s"
+    },
+    {
+      "name": "sort",
+      "value": "Sort"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Show info"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Update balance"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Failed to retrieve image file"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Name"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Most recently added"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Most recently used"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Valid from"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Expiry"
+    },
+    {
+      "name": "reverse",
+      "value": "…in reversed order"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sort by"
+    },
+    {
+      "name": "version_history",
+      "value": "Version history"
+    },
+    {
+      "name": "arrow",
+      "value": ">"
+    },
+    {
+      "name": "credits",
+      "value": "Credits"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Help translate this app"
+    },
+    {
+      "name": "license",
+      "value": "License"
+    },
+    {
+      "name": "source_repository",
+      "value": "Source repository"
+    },
+    {
+      "name": "on_github",
+      "value": "on GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "and data usage"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Rate this app"
+    },
+    {
+      "name": "on_google_play",
+      "value": "on Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Report error"
+    },
+    {
+      "name": "translate_platform",
+      "value": "on Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Select a card"
+    },
+    {
+      "name": "options",
+      "value": "Options"
+    },
+    {
+      "name": "starred",
+      "value": "Starred"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "If you want to request support, include the following info:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplicate"
+    },
+    {
+      "name": "archive",
+      "value": "Archive"
+    },
+    {
+      "name": "unarchive",
+      "value": "Unarchive"
+    },
+    {
+      "name": "archived",
+      "value": "Card archived"
+    },
+    {
+      "name": "unarchived",
+      "value": "Card unarchived"
+    },
+    {
+      "name": "overflowMenu",
+      "value": "Overflow menu"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Couldn't find a supported image picker"
+    },
+    {
+      "name": "previousCard",
+      "value": "Previous"
+    },
+    {
+      "name": "nextCard",
+      "value": "Next"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Install a web browser first"
+    },
+    {
+      "name": "welcome",
+      "value": "Welcome to Catima"
+    },
+    {
+      "name": "importCards",
+      "value": "Import cards"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "How much did you spend or receive?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Enter amount"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Current balance: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "New balance: %s"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Valid from"
+    },
+    {
+      "name": "anyDate",
+      "value": "Any date"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Choose valid from date"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Valid from: %s"
+    },
+    {
+      "name": "height",
+      "value": "Height"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Switch to front image"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Switch to back image"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Switch to barcode"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Zoom front image"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Zoom back image"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Set barcode height"
+    },
+    {
+      "name": "donate",
+      "value": "Donate"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Long press to edit thumbnail"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Show name below image thumbnail"
+    },
+    {
+      "name": "show_note",
+      "value": "Show note"
+    },
+    {
+      "name": "show_balance",
+      "value": "Show balance"
+    },
+    {
+      "name": "show_validity",
+      "value": "Show validity"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Show card ID"
+    },
+    {
+      "name": "sharedpreference_card_details_show_name_below_thumbnail",
+      "value": "sharedpreference_card_details_show_name_below_thumbnail"
+    },
+    {
+      "name": "sharedpreference_card_details_show_note",
+      "value": "sharedpreference_card_details_show_note"
+    },
+    {
+      "name": "sharedpreference_card_details_show_balance",
+      "value": "sharedpreference_card_details_show_balance"
+    },
+    {
+      "name": "sharedpreference_card_details_show_validity",
+      "value": "sharedpreference_card_details_show_validity"
+    },
+    {
+      "name": "sharedpreference_card_details_show_card_id",
+      "value": "sharedpreference_card_details_show_card_id"
+    },
+    {
+      "name": "sharedpreference_card_details_show_archived_cards",
+      "value": "sharedpreference_card_details_show_archived_cards"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Card view"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Cards overview"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Columns in portrait mode"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Columns in landscape mode"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatic"
+    },
+    {
+      "name": "settings_key_automatic_column_count",
+      "value": "default"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "setting_key_column_count_portrait",
+      "value": "pref_column_count_portrait"
+    },
+    {
+      "name": "setting_key_column_count_landscape",
+      "value": "pref_column_count_landscape"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "General"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privacy"
+    },
+    {
+      "name": "settings_key_wear_sync",
+      "value": "pref_wear_sync"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Sync with Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Allows the Wear OS companion app to read your cards over Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima needs the permissions you denied to sync with your Wear OS smartwatch"
+    },
+    {
+      "name": "settings_key_wear_sync_devices",
+      "value": "pref_wear_sync_devices"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Allowed Wear OS devices"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Manage devices allowed to sync over Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "No allowed devices"
+    },
+    {
+      "name": "settings_key_wear_sync_blocked_devices",
+      "value": "pref_wear_sync_blocked_devices"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Blocked Wear OS devices"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Manage blocked Wear OS devices"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "No blocked devices"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Remove device?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Remove %1$s from Catima? It will no longer be able to sync your cards."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Remove %1$s from the blocked list? It will be able to request access again."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Remove"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Tap a device to remove it."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS device pairing"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS device wants to sync"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Allow %1$s to access your cards?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Allow"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Block"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s is now allowed to sync."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s has been blocked."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "New authorization request from \"%1$s\""
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "This device was previously authorized but is now presenting a different identity token. This happens when the Wear OS app is reinstalled or its data is cleared. It can also indicate a Bluetooth MAC spoofing attempt.\n\nOnly accept if you recently reinstalled the Catima Wear OS app on this watch."
+    },
+    {
+      "name": "open_settings",
+      "value": "Open settings"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Display options"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Show archived cards"
+    },
+    {
+      "name": "view_online",
+      "value": "View online"
+    },
+    {
+      "name": "action_more_options",
+      "value": "More options"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Add a card with no barcode"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Enter the ID number or text on your card"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Card ID must not be empty"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Add a card in a different way"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Field must not be empty"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Enter the ID number or text on your card and press the barcode that looks like the one on your card."
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Scanning is recommended"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "For some cards, the barcode value differs from the number written on the card. Because of this, entering a barcode manually may not always work. It is recommended to scan the barcode with your camera instead. Do you still want to continue?"
+    },
+    {
+      "name": "continue_",
+      "value": "Continue"
+    },
+    {
+      "name": "spend",
+      "value": "Spend"
+    },
+    {
+      "name": "receive",
+      "value": "Receive"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Invalid amount"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Select a PDF file"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Couldn't read the file"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Couldn't find a supported file manager"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Which of the found barcodes do you want to use?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Page %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Your device does not seem to have a camera. If it does, try rebooting the device. Otherwise, use the \"More options\" button below to add a barcode another way."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Import cancelled"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Export cancelled"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Use front image"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Use back image"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Select a Passbook file (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "This file is not supported"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "An error occurred"
+    },
+    {
+      "name": "width",
+      "value": "Width"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Card list"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Set barcode width"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "After you add some loyalty cards in Catima, they will appear here. If you have cards, make sure they are not all archived."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Card %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Card %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Please do not rotate the device, as this will cancel the action"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "We're sorry, but %s has crashed. Please help us fix this issue by sending us an error report."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "If possible, please add more details on what you were doing here:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s crash report"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Ask to send crash reports"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "When enabled, you will be asked to report a crash when it happens. Crash reports are never sent automatically."
+    },
+    {
+      "name": "copy_value",
+      "value": "Copy value"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Copied to clipboard"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "No value found"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Barcode encoding"
+    },
+    {
+      "name": "back",
+      "value": "Back"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC is paused"
+    },
+    {
+      "name": "change_settings",
+      "value": "Change settings"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Failed to pause NFC"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Open in image gallery"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS companion"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS sync active"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Smartwatch support"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Failed to start Wear OS sync service"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS sync critical error"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android blocked starting the Wear OS service"
+    },
+    {
+      "name": "view_more",
+      "value": "View more"
+    },
+    {
+      "name": "port_error_load",
+      "value": "Could not load the cards"
+    },
+    {
+      "name": "port_error_save",
+      "value": "Could not save the change"
+    },
+    {
+      "name": "port_clear",
+      "value": "Clear"
+    },
+    {
+      "name": "port_exit_fullscreen",
+      "value": "Exit full screen"
+    },
+    {
+      "name": "port_camera_failed",
+      "value": "The camera could not be started. Use the \"More options\" button below to add a barcode another way."
+    },
+    {
+      "name": "port_card_id_example",
+      "value": "AB1234"
+    },
+    {
+      "name": "port_allow_camera",
+      "value": "Allow camera access"
+    },
+    {
+      "name": "title_ManageGroups",
+      "value": "Groups"
+    },
+    {
+      "name": "title_ManageGroup",
+      "value": "Edit group"
+    },
+    {
+      "name": "title_ImportExport",
+      "value": "Import/export"
+    },
+    {
+      "name": "title_Settings",
+      "value": "Settings"
+    },
+    {
+      "name": "title_About",
+      "value": "About"
+    },
+    {
+      "name": "cardview_previous_image",
+      "value": "Previous image"
+    },
+    {
+      "name": "cardview_next_image",
+      "value": "Next image"
+    }
+  ]
+}

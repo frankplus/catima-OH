@@ -1,0 +1,132 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.3913,
+     0.9157,
+     0.6354
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.3913,
+     0.9157,
+     0.6354
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.3913,
+     0.9157,
+     0.6354
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.3913,
+     0.9157,
+     0.4463
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.3913,
+     0.9157,
+     0.4463
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Bakery",
+    "b": [
+     0.1426,
+     0.4108,
+     0.3176,
+     0.4463
+    ],
+    "leaf": true
+   },
+   {
+    "type": "FrameLayout",
+    "id": "customPanel",
+    "b": [
+     0.0843,
+     0.4463,
+     0.9157,
+     0.5521
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "custom",
+    "b": [
+     0.0843,
+     0.4463,
+     0.9157,
+     0.5521
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Free coffee every 10th visit\n\nBalance: €25.00\n\nExpires: January 1, 2030",
+    "b": [
+     0.0843,
+     0.4463,
+     0.9157,
+     0.5521
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0843,
+     0.5521,
+     0.9157,
+     0.6354
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button1",
+    "text": "OK",
+    "click": true,
+    "b": [
+     0.7019,
+     0.5675,
+     0.8574,
+     0.62
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Gör skärmen ljusare"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Håll skärmen påslagen"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Välj den exporterade från FidMe som du vill importera och välj streckkodstyper manuellt efteråt.\nSkapa den från din FidMe-profil genom att välja \"Data Protection\" och sen trycka på \"Extract my data\"."
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Jag vill dela ett kort med dig"
+    },
+    {
+      "name": "noGroups",
+      "value": "Klicka på plus(+)-knappen för att lägga till kategorigrupper"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupper: %s"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Kunde inte läsa bilden"
+    },
+    {
+      "name": "currency",
+      "value": "Valuta"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Kunde inte skapa en delningsbar URL"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Välj det exporterade från Loyalty Card Keychain som du vill importera.\nSkapa det från Import/Export-menyn i Loyalty Card Keychain genom att trycka på Exportera."
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Välj den exporterade från Voucher Vault som du vill importera. \nSkapa den genom att trycka på Exportera i Voucher Vault."
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Ange gruppnamn"
+    },
+    {
+      "name": "groups",
+      "value": "Grupper"
+    },
+    {
+      "name": "all",
+      "value": "Alla"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Ta bort grupp?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Kunde ej öppna en filhanterare"
+    },
+    {
+      "name": "moveUp",
+      "value": "Flytta uppåt"
+    },
+    {
+      "name": "moveDown",
+      "value": "Flytta nedåt"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Avsluta"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Avsluta utan att spara?"
+    },
+    {
+      "name": "addManually",
+      "value": "Ange streckkoden manuellt"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Välj en bild från galleriet"
+    },
+    {
+      "name": "card",
+      "value": "Kort"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Redigera streckkod"
+    },
+    {
+      "name": "never",
+      "value": "Aldrig"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Flytta streckkoden högst upp på skärmen"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Hittade ingen streckkod"
+    },
+    {
+      "name": "points",
+      "value": "Poäng"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importera data från"
+    },
+    {
+      "name": "accept",
+      "value": "Acceptera"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importera från Catima"
+    },
+    {
+      "name": "importFidme",
+      "value": "Importera från FidMe"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importera från Loyalty Card Keychain"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importera från Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Streckkodsvärde"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Ange lösenordet"
+    },
+    {
+      "name": "no",
+      "value": "Nej"
+    },
+    {
+      "name": "yes",
+      "value": "Ja"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Du ändrade ID:t. Vill du uppdatera streckkoden så att den också använder samma värde?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Uppdatera streckkodsvärde?"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Ta ett foto"
+    },
+    {
+      "name": "removeImage",
+      "value": "Ta bort bild"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Ange baksidesbild"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Ange framsidesbild"
+    },
+    {
+      "name": "photos",
+      "value": "Foton"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Baksidesbild"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Framsidesbild"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Jag vill dela några kort med dig"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Värdet är inte giltigt för den valda streckkodstypen"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Denna streckkodstyp kan ännu inte visas. Den kan komma att stödjas i en senare version av appen."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Ange streckkodsvärde"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Samma som ID:t"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Sätt på ficklampa"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Stäng av ficklampa"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Mörkt"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Ljust"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "settings",
+      "value": "Inställningar"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatyrbild"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Välj streckkod"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Version: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Om %s"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Baserad på Loyalty Card Keychain\n\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "about",
+      "value": "Om"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Från filsystemet"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Välj en specifik fil från filsystemet"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importera från filsystem"
+    },
+    {
+      "name": "exporting",
+      "value": "Exporterar…"
+    },
+    {
+      "name": "importing",
+      "value": "Importerar…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Kunde inte genomföra export"
+    },
+    {
+      "name": "importFailed",
+      "value": "Kunde inte genomföra import"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importen lyckades"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Importen misslyckades"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Säkerhetskopiering av din data möjliggör förflyttning av den till en annan enhet"
+    },
+    {
+      "name": "importExport",
+      "value": "Importera/Exportera"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Kunde inte hitta det kortet"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Lägg till ett kort först"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kort-genväg"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Lägg till kort"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Redigera kort"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Skicka…"
+    },
+    {
+      "name": "share",
+      "value": "Dela"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Ta bort detta kort permanent?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Ta bort kort"
+    },
+    {
+      "name": "confirm",
+      "value": "Bekräfta"
+    },
+    {
+      "name": "delete",
+      "value": "Ta bort"
+    },
+    {
+      "name": "edit",
+      "value": "Redigera"
+    },
+    {
+      "name": "save",
+      "value": "Spara"
+    },
+    {
+      "name": "cancel",
+      "value": "Avbryt"
+    },
+    {
+      "name": "unstar",
+      "value": "Ta bort från favoriter"
+    },
+    {
+      "name": "star",
+      "value": "Lägg till i favoriter"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Ingen streckkod"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Streckkodstyp"
+    },
+    {
+      "name": "cardId",
+      "value": "Kort-ID"
+    },
+    {
+      "name": "storeName",
+      "value": "Namn"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Inget resultat. Försök justera din sökning."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Klicka på plus(+)-knappen för att lägga till ett kort, eller importera från ⋮-menyn"
+    },
+    {
+      "name": "action_add",
+      "value": "Lägg till"
+    },
+    {
+      "name": "action_search",
+      "value": "Sök"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Datan kommer att sparas till en plats som du väljer"
+    },
+    {
+      "name": "exportName",
+      "value": "Exportera"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Exporten misslyckades"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exporten lyckades"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skanna streckkod"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Systemtemat"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Integritetspolicy"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Förföll: %s"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Välj förfallodatum"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Förfallodatum"
+    },
+    {
+      "name": "starImage",
+      "value": "Favoritstjärna"
+    },
+    {
+      "name": "app_license",
+      "value": "Copyleftad fri programvara, under GPLv3+-licens"
+    },
+    {
+      "name": "app_resources",
+      "value": "Tredjepartsresurser: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Tredjepartsbibliotek: %s"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Visa ovanför låsskärm"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Välj den exporterade från Catima som du vill importera.\nSkapa den från Import/Export-menyn i en annan Catima-app genom att trycka på Exportera."
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Giltigt till: %s"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Data exporterad"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Data importerad"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Kunde inte tolka import-URI:n"
+    },
+    {
+      "name": "note",
+      "value": "Anteckning"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "System"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Språk"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Möjliggjordes av: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Denna grupp är tom"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Bild %s streckkod"
+    },
+    {
+      "name": "reverse",
+      "value": "...i omvänd ordning"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sortera efter"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Förfallodag"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Senast använda"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Namn"
+    },
+    {
+      "name": "sort",
+      "value": "Sortera"
+    },
+    {
+      "name": "license",
+      "value": "Licens"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "och dataanvändning"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Betygsätt den här appen"
+    },
+    {
+      "name": "on_google_play",
+      "value": "på Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Rapportera ett fel"
+    },
+    {
+      "name": "version_history",
+      "value": "Versionshistorik"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Hjälp till med översättningen av appen"
+    },
+    {
+      "name": "on_github",
+      "value": "på GitHub"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Sätt ett lösenord för att skydda din exporterade data (valfritt)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Ange lösenord"
+    },
+    {
+      "name": "group_updated",
+      "value": "Gruppen har uppdaterats"
+    },
+    {
+      "name": "group_edit",
+      "value": "Redigera grupp"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Gruppnamnet är redan upptaget"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Gruppnamnet får inte vara tomt"
+    },
+    {
+      "name": "editGroup",
+      "value": "Redigerar grupp: %s"
+    },
+    {
+      "name": "selectColor",
+      "value": "Välj färg"
+    },
+    {
+      "name": "setIcon",
+      "value": "Ställ in miniatyr"
+    },
+    {
+      "name": "credits",
+      "value": "Bidragsgivare"
+    },
+    {
+      "name": "source_repository",
+      "value": "Källkodslager"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Skapa några kort och placera dem sedan i den här gruppen"
+    },
+    {
+      "name": "translate_platform",
+      "value": "på Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Välj ett kort"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Visa info"
+    },
+    {
+      "name": "starred",
+      "value": "Stjärnmärkt"
+    },
+    {
+      "name": "options",
+      "value": "Alternativ"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Om du vill be om hjälp, inkludera då följande information:"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Helsvart bakgrund för mörkt tema"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Kunde ej hitta kompatibel bildväljare"
+    },
+    {
+      "name": "unarchive",
+      "value": "Ta tillbaks från arkiv"
+    },
+    {
+      "name": "archived",
+      "value": "Kort arkiverat"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Kopiera"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kort återläst från arkiv"
+    },
+    {
+      "name": "nextCard",
+      "value": "Nästa"
+    },
+    {
+      "name": "archive",
+      "value": "Arkivera"
+    },
+    {
+      "name": "previousCard",
+      "value": "Föregående"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Installera en webbläsare först"
+    },
+    {
+      "name": "welcome",
+      "value": "Välkommen till Catima"
+    },
+    {
+      "name": "importCards",
+      "value": "Importera kort"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Kunde inte komma åt kamera"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "För att skanna streckkoder kommer Catima att behöva åtkomst till din kamera. Tryck här för att ändra dina tillståndsinställningar."
+    },
+    {
+      "name": "anyDate",
+      "value": "Valfritt datum"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Välj giltigt från datum"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Giltigt från: %s"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Tillstånd att läsa lagring behövs för denna åtgärd…"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Nuvarande balans: %s"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Giltig från"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Behörighet att komma åt kameran krävs för denna åtgärd…"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Uppdatera balans"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Misslyckades att hämta bildfil"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Hur mycket spenderade du eller fick du?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Ange summa"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Ny balans: %s"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Visa namnet nedanför bildens miniatyr"
+    },
+    {
+      "name": "show_validity",
+      "value": "Visa giltighet"
+    },
+    {
+      "name": "view_online",
+      "value": "Visa på internet"
+    },
+    {
+      "name": "height",
+      "value": "Höjd"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Generellt"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Byt till streckkod"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Runda skärmlåset under tiden som ett kort visas"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "läsa dina Catima-kort med alla dess detaljer, inklusive anteckningar och bilder"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Visningsalternativ"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Nödvändigt för att en del skannrar ska fungera"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Reducerar batterianvändning på OLED-skärmar"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Tryck länge för att redigera miniatyr"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kortvy"
+    },
+    {
+      "name": "show_note",
+      "value": "Visa anteckning"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Byt till bilden på baksidan"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Upphovsrätt © Sylvia van Os och medverkande"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Byt till bilden på framsidan"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Tillåter att Gadgetbridge-appen synkroniserar dina kort mot klockor som stöds"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Ställ in streckkodens höjd"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Kopieringsskydd © 2019–%d Sylvia van Os och medverkande"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Synka med Gadgetbridge"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Läsa Catima-kort"
+    },
+    {
+      "name": "donate",
+      "value": "Donera"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Visa arkiverade kort"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Sekretess"
+    },
+    {
+      "name": "show_balance",
+      "value": "Visa konto"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Skjuter upp skärmtidsgränsen medan ett kort visas"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kort id får inte vara tomt"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Ogiltiga balanser"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Lägg till kort på annat sätt"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Lägg till kortets id-nummer eller text och klicka på streckkoden som ser ut som den på ditt kort."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Mer"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Lägg till kortets id-nummer eller text"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Lägg till kort utan streckkod"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Obligatoriskt fält"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "continue_",
+      "value": "Fortsätt"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatiskt"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Skanning rekommenderas"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Din enhet verkar inte ha en kamera. Om den har det, prova att starta om enheten. Annars, använd knappen Fler alternativ nedan för att lägga till en streckkod på ett annat sätt."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importeringen avbröts"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Exporteringen avbröts"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Välj en PDF-fil"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Kunde inte läsa filen"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Kunde inte hitta en filhanterare som stöds"
+    },
+    {
+      "name": "spend",
+      "value": "Spendera"
+    },
+    {
+      "name": "receive",
+      "value": "Ta emot"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Ogiltig summa"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Byt kort genom att använda volymknapparna"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Använd volymknapparna för att byta vilket kort som visas"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Kolumner i porträttläge"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Kolumner i landskapsläge"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Sida %d"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Använd den främre bilden"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Använd bakgrundsbild"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Vilka av de hittade streckkoderna vill du använda?"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kortlista"
+    },
+    {
+      "name": "width",
+      "value": "Bredd"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Giltigt från"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Den här filen stöds inte"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Välj en Passbook-fil (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kortöversikt"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Ett fel uppstod"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kort %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kort %d (%s)"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Ange streckkodsbredd"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Bonuskort som du lägger till i Catima kommer att dyka upp här. Om du redan har kort, kontrollera att de alla inte är arkiverade."
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "För vissa kort skiljer sig streckkodsvärdet från numret som är skrivet på kortet. På grund av detta kan det ibland ej vara möjligt att ange en streckkod manuellt. Det rekommenderas att istället skanna streckkoden med din kamera. Vill du ändå fortsätta?"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Var vänlig rotera ej enheten, då detta kommer att avbryta åtgärden"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Vi beklagar, men %s har kraschat. Vänligen hjälp oss att lösa detta problem genom att skicka en felrapport till oss."
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Kraschrapport för %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Be om att skicka kraschrapporter"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "När det är aktiverat kommer du att bli ombedd att rapportera en krasch när den inträffar. Kraschrapporter skickas aldrig automatiskt."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Om möjligt, var vänlig lägg till fler detaljer om vad du höll på med här:"
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopiera värde"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Kopierade till urklipp"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Inget värde hittades"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Streckkods-kodning"
+    },
+    {
+      "name": "back",
+      "value": "Tillbaka"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Pausa NFC"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC är pausad"
+    },
+    {
+      "name": "change_settings",
+      "value": "Ändra inställningar"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Lyckades inte pausa NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Pausar NFC för att förhindra att NFC-betalningar genomförs av misstag medan du tittar på ett kort"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Senast tillagda"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Zooma framsidesbilden"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Zooma baksidesbilden"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Visa kort-ID"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Öppna i bildgalleriet"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Synka med Wear OS"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima behöver få de behörigheter du nekade appen för att kunna synka med din smarta klocka med Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Tillåtna Wear OS-enheter"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Hantera enheter som tillåts synka över Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Inga tillåtna enheter"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Blockerade Wear OS-enheter"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Hantera blockerade Wear OS-enheter"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Inga blockerade enheter"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Tillåt"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Blockera"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s tillåts nu synka."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s har blockerats."
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Kritiskt fel vid Wear OS-synkning"
+    },
+    {
+      "name": "open_settings",
+      "value": "Öppna inställningar"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Tillåter att Wear OS:s medföljande app får läsa dina kort via Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Ta bort enhet?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Ta bort %1$s från Catima? Enheten kan då inte längre synkronisera dina kort."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Ta bort %1$s från blockeringslistan? Enheten kan då begära åtkomst igen."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Ta bort"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Tryck på en enhet för att ta bort den."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Parkoppling av Wear OS-enhet"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS-enheten vill synkronisera"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Tillåt att %1$s får åtkomst till dina kort?"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Ny auktoriseringsbegäran från %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Enheten har tidigare auktoriserats men presenterar nu en annan identitetstoken. Det händer när Wear OS-appen installeras om eller dess data rensas. Det kan också tyda på ett försök att förfalska en Bluetooth-MAC-adress.\n\nGodkänn endast om du nyligen installerade om Catima Wear OS-appen på den här klockan."
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS-kompanjon"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS-synkronisering är aktiv"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Stöd för smartklockor"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Kunde inte starta synkroniseringstjänsten för Wear OS"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android blockerade starten av Wear OS-tjänsten"
+    },
+    {
+      "name": "view_more",
+      "value": "Visa mer"
+    }
+  ]
+}

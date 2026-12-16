@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kiválasztva"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kiválasztva"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kártya törlése"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kártya törlése"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Véglegesen töröl %d kártyát?"
+        },
+        {
+          "quantity": "other",
+          "value": "Véglegesen töröl %d kártyát?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kártya"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kártya"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s pont"
+        },
+        {
+          "quantity": "other",
+          "value": "%s pontok"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kártya (%2$d archiválva)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kártya (%2$d archiválva)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d eszköz engedélyezve"
+        },
+        {
+          "quantity": "other",
+          "value": "%d eszköz engedélyezve"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d eszköz tiltva"
+        },
+        {
+          "quantity": "other",
+          "value": "%d eszköz tiltva"
+        }
+      ]
+    }
+  ]
+}

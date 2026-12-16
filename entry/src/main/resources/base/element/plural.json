@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d selected"
+        },
+        {
+          "quantity": "other",
+          "value": "%d selected"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Delete %d card"
+        },
+        {
+          "quantity": "other",
+          "value": "Delete %d cards"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Delete this %d card permanently?"
+        },
+        {
+          "quantity": "other",
+          "value": "Delete these %d cards permanently?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d card"
+        },
+        {
+          "quantity": "other",
+          "value": "%d cards"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s point"
+        },
+        {
+          "quantity": "other",
+          "value": "%s points"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d card (%2$d archived)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d cards (%2$d archived)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d device allowed"
+        },
+        {
+          "quantity": "other",
+          "value": "%d devices allowed"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d device blocked"
+        },
+        {
+          "quantity": "other",
+          "value": "%d devices blocked"
+        }
+      ]
+    }
+  ]
+}

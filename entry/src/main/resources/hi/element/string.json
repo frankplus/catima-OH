@@ -1,0 +1,1100 @@
+{
+  "string": [
+    {
+      "name": "storeName",
+      "value": "नाम"
+    },
+    {
+      "name": "note",
+      "value": "नोट"
+    },
+    {
+      "name": "cardId",
+      "value": "कार्ड आईडी"
+    },
+    {
+      "name": "star",
+      "value": "पसंदीदा में जोड़ें"
+    },
+    {
+      "name": "unstar",
+      "value": "पसंदीदा से निकाले"
+    },
+    {
+      "name": "cancel",
+      "value": "रद्द करें"
+    },
+    {
+      "name": "save",
+      "value": "रक्षित करें"
+    },
+    {
+      "name": "delete",
+      "value": "हटाएं"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "इस कार्ड को स्थायी रूप से हटाएं?"
+    },
+    {
+      "name": "ok",
+      "value": "ठीक"
+    },
+    {
+      "name": "share",
+      "value": "भेजें"
+    },
+    {
+      "name": "sendLabel",
+      "value": "भेजें…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "कार्ड संपादित करें"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "कार्ड जोड़ें"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "पहले एक कार्ड जोड़ें"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "वह कार्ड नहीं मिला"
+    },
+    {
+      "name": "importExport",
+      "value": "आयात / निर्यात"
+    },
+    {
+      "name": "exportName",
+      "value": "निर्यात"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "आयात हुआ"
+    },
+    {
+      "name": "importFailed",
+      "value": "आयात नहीं हो सका"
+    },
+    {
+      "name": "action_search",
+      "value": "खोज"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "कुछ कार्ड बनाएँ, और फिर उन्हें यहाँ समूह करें"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "कोई परिणाम नहीं। अपनी खोज बदलने का प्रयास करें।"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "कार्ड हटाएं"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "आयात विफल"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "डाटा आपके पसंद के स्थान पर लिखा जाएगा"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "फाईल सिस्टम से एक विशिष्ट फाईल चुनें"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "लोयलटी कार्ड कीचैंन पर आधारित\nकॉपीराइट © 2016–2020 ब्रांडन आर्चर"
+    },
+    {
+      "name": "action_add",
+      "value": "जोड़ें"
+    },
+    {
+      "name": "edit",
+      "value": "संपादित करें"
+    },
+    {
+      "name": "confirm",
+      "value": "पुष्टि करें"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "दी गई URL का विक्ष्लेषण नहीं हो सका"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "निर्यात सफल"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "निर्यात असफल"
+    },
+    {
+      "name": "exportFailed",
+      "value": "निर्यात नहीं हो सका"
+    },
+    {
+      "name": "importing",
+      "value": "आयात चल रहा है…"
+    },
+    {
+      "name": "exporting",
+      "value": "निर्यात चल रहा है…"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "फाईल सिस्टम से आयात करें"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "फाईल सिस्टम से"
+    },
+    {
+      "name": "about",
+      "value": "हमारे बारे में"
+    },
+    {
+      "name": "starImage",
+      "value": "पसंदीदा स्टार"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "हल्का(सफ़ेद)"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "गाढ़ा (काला)"
+    },
+    {
+      "name": "settings",
+      "value": "सेटिंग्स"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "सिस्टम"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "स्क्रीन की चमक बढ़ाएं"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "स्क्रीन को चालू रखें"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "कैमरे की अनुमति नहीं मिली"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "बारकोड स्कैन करने के लिए,को आपके कैमरा का इस्तेमाल करना होगा। अनुमति कि सेटिंग बदलने के लिए यहाँ दबायें।"
+    },
+    {
+      "name": "settings_theme",
+      "value": "थीम"
+    },
+    {
+      "name": "barcodeType",
+      "value": "बारकोड का प्रकार"
+    },
+    {
+      "name": "noBarcode",
+      "value": "बारकोड नहीं है"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "बारकोड स्कैन करें"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "कार्ड का सरल उपाय (शॉर्टकट)"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "कार्ड जोड़ने के लिए + प्लस बटन पर क्लिक करें, या ⋮ मेनू से आयात करें"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "आपके डाटा को बैकअप करना उसे दूसरे डिवाइस में भेजना संभव कर देता है"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s का बारकोड"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "लॉक स्क्रीन के ऊपर दिखाएँ"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "मैं तुम्हें एक कार्ड भेजना चाहता हूँ"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "बारकोड चुनें"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "छोटा चित्र"
+    },
+    {
+      "name": "noGroups",
+      "value": "+ दबा कर समूहों को वर्गीकरण के लिए चुनें"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "आई डी से निरंतर"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "में तुम्हें कुछ कार्ड्स भेजना चाहता हूँ"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "डाटा आयात किया गया"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "समूह का नाम लिखें"
+    },
+    {
+      "name": "group_edit",
+      "value": "समूह संपादित करें"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "यह समूह खाली है"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "समूह का नाम पहले ही उपयोग में है"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "समूह का नाम खाली नहीं हो सकता"
+    },
+    {
+      "name": "all",
+      "value": "सभी"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "समूह मिटाएं?"
+    },
+    {
+      "name": "moveUp",
+      "value": "ऊपर की ओर बढ़ें"
+    },
+    {
+      "name": "moveDown",
+      "value": "नीचे की ओर बढ़ें"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "निकास करें (बाहर निकलें)"
+    },
+    {
+      "name": "addFromImage",
+      "value": "गैलरी से एक चित्र चुनें"
+    },
+    {
+      "name": "card",
+      "value": "कार्ड"
+    },
+    {
+      "name": "editBarcode",
+      "value": "बारकोड संपादित करें"
+    },
+    {
+      "name": "expiryDate",
+      "value": "समाप्ति तिथी"
+    },
+    {
+      "name": "never",
+      "value": "कभी नहीं"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "समाप्ति का दिन चुनें"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "बार कोड को स्क्रीन के ऊपरी भाग पर लाएं"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "कोई बारकोड नहीं पाया गया"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "छवि को पढ़ा नहीं जा सका"
+    },
+    {
+      "name": "balance",
+      "value": "शेष राशि"
+    },
+    {
+      "name": "currency",
+      "value": "मुद्रा"
+    },
+    {
+      "name": "accept",
+      "value": "स्वीकार करें"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "डाटा निर्यात किया गया"
+    },
+    {
+      "name": "groupsList",
+      "value": "समूह: %s"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "आयात करने के लिए Catima से अपना निर्यात चुनें।\nइसे किसी अन्य Catima ऐप के आयात/निर्यात मेनू से \"निर्यात\" दबाकर बनाएँ।"
+    },
+    {
+      "name": "groups",
+      "value": "समूह"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "कॉपीराइट © 2019–%d Sylvia van Os और योगदाता"
+    },
+    {
+      "name": "group_updated",
+      "value": "समूह अपडेट किया गया"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "फ़ाइल मैनेजर खोलने में विफल"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "बिना सुरक्षित (सेव)किये छोड़े?"
+    },
+    {
+      "name": "addManually",
+      "value": "बारकोड को मैन्युअल रूप से दर्ज करें"
+    },
+    {
+      "name": "editGroup",
+      "value": "समूह संपादन: %s"
+    },
+    {
+      "name": "points",
+      "value": "पॉइंट्स"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "यहाँ से डेटा का आयात करें"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "गोपनीयता नीति"
+    },
+    {
+      "name": "importCatima",
+      "value": "कैटिमा से आयात करें"
+    },
+    {
+      "name": "app_license",
+      "value": "कॉपीलेफ्ट लिबर सॉफ्टवेयर, GPLv3+ लाइसेंस प्राप्त"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "%s के बारे में"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "संस्करण: %s"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "इस क्रिया के लिए कैमरा की अनुमति चाहिए…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "कैटीमा कार्ड्स पढ़ें"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "इस क्रिया के लिए स्टोरेज पढ़ने की अनुमति आवश्यक है…"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "अपने केटीमा कार्ड और सभी विवरण, सहित नोट्स और छवियों को पढ़ें"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "अमान्य शेष राशि"
+    },
+    {
+      "name": "takePhoto",
+      "value": "एक फोटो खींचें"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "चयनित बारकोड प्रकार के लिए मान्य नहीं है"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "लॉयल्टी कार्ड कीचेन"
+    },
+    {
+      "name": "no",
+      "value": "नहीं"
+    },
+    {
+      "name": "importFidme",
+      "value": "Fidme से आयात करें"
+    },
+    {
+      "name": "yes",
+      "value": "हाँ"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "बारकोड का मान सेट करें"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "वाउचर वॉल्ट (Voucher Vault) से आयात करें"
+    },
+    {
+      "name": "barcodeId",
+      "value": "बारकोड मूल्य"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "लॉयल्टी कार्ड कीचेन से आयात करें"
+    },
+    {
+      "name": "photos",
+      "value": "फ़ोटो"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "बारकोड का मान अपडेट करें?"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "कुछ स्कैनरों के काम करने के लिए यह आवश्यक है"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "कॉपीराइट © सिल्विया वैन ओएस और योगदानकर्ता"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "ऐप्स को अभी भी पहुंच प्रदान करने के लिए अनुमति का अनुरोध करना होगा"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "अन्य ऐप्स को मेरे डाटा की अनुमति दें"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "समय अवधि समाप्त: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "शेष राशि: %s"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "कार्ड देखते समय स्क्रीन का लॉक हो जाना बंद करें"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "समय अवधि समाप्त: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "तृतीय-पक्ष लाइब्रेरी: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "तृतीय-पक्ष संसाधन: %s"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "कार्ड देखते समय स्क्रीन टाइमआउट बढ़ाएँ"
+    },
+    {
+      "name": "removeImage",
+      "value": "छवि हटाएं"
+    },
+    {
+      "name": "setBackImage",
+      "value": "पीछे की छवि सेट करें"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "इस प्रकार का बारकोड को प्रदर्शित नहीं किया जा सकता। यह आने वाले संस्करण मे समर्थन हो सकता है।"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "सामने की छवि सेट करें"
+    },
+    {
+      "name": "app_name",
+      "value": "कैटिमा"
+    },
+    {
+      "name": "translate_platform",
+      "value": "वेबलेट पर"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "कार्ड आईडी खाली नहीं होनी चाहिए"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "प्रतिलिपि बनाए"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "पासवर्ड डालें"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "इस ऐप का अनुवाद करने में सहायता करें"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "और डेटा उपयोग"
+    },
+    {
+      "name": "show_validity",
+      "value": "वैधता दिखाएँ"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "पीछे की छवि"
+    },
+    {
+      "name": "view_online",
+      "value": "ऑनलाइन देखें"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "सामान्य"
+    },
+    {
+      "name": "action_more_options",
+      "value": "अधिक विकल्प"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "सामने की छवि"
+    },
+    {
+      "name": "anyDate",
+      "value": "कोई दिन"
+    },
+    {
+      "name": "action_display_options",
+      "value": "प्रदर्शन विकल्प"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "कार्ड"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "बिना बारकोड वाला कार्ड जोड़ें"
+    },
+    {
+      "name": "on_google_play",
+      "value": "गूगल प्ले पर"
+    },
+    {
+      "name": "report_error",
+      "value": "गलती की रिपोर्ट करें"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "कृपया पासवर्ड दर्ज करें"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "फ़ील्ड खाली नहीं होनी चाहिए"
+    },
+    {
+      "name": "options",
+      "value": "विकल्प"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "साझा करने योग्य URL जनरेट नहीं किया जा सकता. कृपया इसकी रिपोर्ट करें"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "सबसे हाल ही में उपयोग किया गया"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "राशि डालें"
+    },
+    {
+      "name": "on_github",
+      "value": "गिटहब पर"
+    },
+    {
+      "name": "donate",
+      "value": "दान करें /भेंट दें"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "एक कार्ड चुनें"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "गोपनीयता"
+    },
+    {
+      "name": "show_balance",
+      "value": "शेष राशि दिखाएं"
+    },
+    {
+      "name": "nextCard",
+      "value": "अगला"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "इस ऐप को रेट करें"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "सिस्टम"
+    },
+    {
+      "name": "setIcon",
+      "value": "छोटी छवि (थंबनेल) सेट करें"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "समाप्ति तिथि के अनुसार"
+    },
+    {
+      "name": "sort_by",
+      "value": "अनुसार क्रमबद्ध"
+    },
+    {
+      "name": "importCards",
+      "value": "कार्ड आयात करें"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "कार्ड को भिन्न तरीके से जोड़ें"
+    },
+    {
+      "name": "settings_locale",
+      "value": "भाषा"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "गाढ़े (गहरे) रंग की थीम के लिए शुद्ध काले रंग की पृष्ठभूमि"
+    },
+    {
+      "name": "selectColor",
+      "value": "रंग चुने"
+    },
+    {
+      "name": "app_contributors",
+      "value": "इनके द्वारा संभव बनाया गया: %s"
+    },
+    {
+      "name": "sort",
+      "value": "क्रमबद्ध करें"
+    },
+    {
+      "name": "show_note",
+      "value": "नोट दिखाएँ"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "आयात करने के लिए FidMe से अपना निर्यात चुनें, और उसके बाद मैन्युअल रूप से बारकोड प्रकार चुनें।\nडेटा सुरक्षा चुनकर और फिर मेरा डेटा निकालें दबाकर इसे अपनी FidMe प्रोफ़ाइल से बनाएँ।"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "आयात करने के लिए Loyalty Card Keychain से अपना निर्यात चुनें।\nइसे लॉयल्टी कार्ड कीचेन में आयात/निर्यात मेनू से निर्यात बटन दबाकर बनाएँ।"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "आपने आईडी बदल दी. क्या आप समान मान का उपयोग करने के लिए बारकोड को भी अपडेट करना चाहते हैं?"
+    },
+    {
+      "name": "exportPassword",
+      "value": "अपने निर्यात की सुरक्षा के लिए एक पासवर्ड सेट करें (वैकल्पिक)"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "टॉर्च बंद करें"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "OLED डिस्प्ले पर बैटरी का उपयोग कम होता है"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "जानकारी दिखाएँ"
+    },
+    {
+      "name": "updateBalance",
+      "value": "शेष राशि अद्यतन (अपडेट) करें"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "छवि फ़ाइल पुनः प्राप्त करने में विफल"
+    },
+    {
+      "name": "version_history",
+      "value": "वर्जन तिहास"
+    },
+    {
+      "name": "archive",
+      "value": "पुरालेख/संग्रहित (Archive)"
+    },
+    {
+      "name": "archived",
+      "value": "कार्ड संग्रहीत (Archived)"
+    },
+    {
+      "name": "license",
+      "value": "अनुज्ञप्ति (लाइसेंस)"
+    },
+    {
+      "name": "source_repository",
+      "value": "स्रोत रिपोजिटरी"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "यदि आप सहायता का अनुरोध करना चाहते हैं, तो निम्नलिखित जानकारी शामिल करें:"
+    },
+    {
+      "name": "starred",
+      "value": "तारांकित / चिन्हित"
+    },
+    {
+      "name": "unarchived",
+      "value": "कार्ड असंग्रहित (उनर्चवेद)"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "आपने कितना खर्च या प्राप्त किया?"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "दिनांक से वैध/मान्य चुनें"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "छवि थंबनेल के नीचे नाम दिखाएँ"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "संग्रहीत(Archived) कार्ड दिखाएँ"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "अपने कार्ड पर आईडी नंबर या टेक्स्ट दर्ज करें और अपने कार्ड पर मौजूद बारकोड की तरह दिखने वाले बारकोड को दबाएं।"
+    },
+    {
+      "name": "welcome",
+      "value": "कैटिमा में आपका स्वागत है"
+    },
+    {
+      "name": "previousCard",
+      "value": "पिछला"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "समर्थित छवि चयनकर्ता नहीं मिल सका"
+    },
+    {
+      "name": "reverse",
+      "value": "...उल्टे क्रम में"
+    },
+    {
+      "name": "height",
+      "value": "ऊँचाई"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "आयात करने के लिए वाउचर वॉल्ट से अपना निर्यात चुनें।\nवाउचर वॉल्ट में एक्सपोर्ट दबाकर इसे बनाएं।"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "टॉर्च चालू करें"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "नाम"
+    },
+    {
+      "name": "credits",
+      "value": "आभार"
+    },
+    {
+      "name": "unarchive",
+      "value": "असंग्रहित (Unarchive)"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "सबसे पहले एक वेब ब्राउज़र इंस्टॉल करें"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "वर्तमान शेष राशि: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "नई शेष राशि: %s"
+    },
+    {
+      "name": "validFromDate",
+      "value": "मान्य तिथि"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "मान्य तिथि %s"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "सामने वाली छवि पर स्विच करें"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "पिछली छवि पर स्विच करें"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "बारकोड पर स्विच करें"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "बारकोड ऊंचाई सेट करें"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "छोटी छवि (थंबनेल) संपादित करने के लिए देर तक दबाएँ"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "अपने कार्ड पर आईडी नंबर या टेक्स्ट दर्ज करें"
+    },
+    {
+      "name": "continue_",
+      "value": "जारी रखें"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "कुछ दुकानों के लिए, बारकोड का मान कार्ड पर लिखे नंबर से भिन्न होता है। इस वजह से, बारकोड को मैन्युअल रूप से दर्ज करना हमेशा काम नहीं कर सकता है। इसके बजाय बारकोड को अपने कैमरे से स्कैन करने की सलाह दी जाती है। क्या आप अब भी जारी रखना चाहते हैं?"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "स्कैनिंग की सलाह दी जाती है"
+    },
+    {
+      "name": "spend",
+      "value": "खर्च किया"
+    },
+    {
+      "name": "receive",
+      "value": "प्राप्त किया"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "अमान्य राशि"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "आप पाए गए बारकोड में से कौन सा उपयोग करना चाहते हैं?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "पेज %d"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "एक PDF फाइल चुनें"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "फाइल को पढ़ा नहीं जा सका"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "समर्थित फाइल मैनेजर नहीं मिल सका"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "ऐसा लगता है कि आपके डिवाइस में कैमरा नहीं है। अगर है, तो डिवाइस को रीबूट करने का प्रयास करें। अन्यथा, किसी अन्य तरीके से बारकोड जोड़ने के लिए नीचे दिए गए अधिक विकल्प बटन का उपयोग करें।"
+    },
+    {
+      "name": "importCancelled",
+      "value": "आयात रद्द"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "निर्यात रद्द"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "सामने की छवि का प्रयोग करें"
+    },
+    {
+      "name": "useBackImage",
+      "value": "पीछे की छवि का उपयोग करें"
+    },
+    {
+      "name": "width",
+      "value": "चौड़ाई"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "बारकोड की चौड़ाई सेट करें"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "क्षमा करें, कुछ ग़लत हो गया"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "कौन सा कार्ड प्रदर्शित किया जाए, यह बदलने के लिए वॉल्यूम बटन का उपयोग करें"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "मान्य तिथि के अनुसार"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "वॉल्यूम से कार्ड बदलें"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "पासबुक फ़ाइल चुनें (.pkpass/.pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "यह फ़ाइल समर्थित नहीं है"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "कार्ड अवलोकन"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "स्वचालित/ऑटोमैटिक"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "लंबवत (पोर्ट्रेट) मोड में कॉलम"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "क्षैतिज मोड में कॉलम"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "कार्ड सूची"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "कैटिमा में कुछ लॉयल्टी कार्ड जोड़ने के बाद, वे यहाँ दिखाई देंगे। अगर आपके पास कार्ड हैं, तो सुनिश्चित करें कि वे सभी संग्रहित न हों।"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "कार्ड %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "कार्ड %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "कृपया डिवाइस को घुमाएँ नहीं, क्योंकि इससे कार्रवाई रद्द हो जाएगी"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "हमें खेद है, लेकिन %s क्रैश हो गया है। कृपया हमें एक त्रुटि रिपोर्ट भेजकर इस समस्या को ठीक करने में हमारी सहायता करें।"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "यदि संभव हो तो कृपया यहां आप क्या कर रहे थे, इसके बारे में अधिक विवरण जोड़ें:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s क्रैश रिपोर्ट"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "दुर्घटना रिपोर्ट भेजने के लिए कहें"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "सक्षम होने पर, क्रैश होने पर आपको रिपोर्ट करने के लिए कहा जाएगा। क्रैश रिपोर्ट कभी भी स्वचालित रूप से नहीं भेजी जाती हैं।"
+    },
+    {
+      "name": "copy_value",
+      "value": "मान कॉपी करें"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "क्लिपबोर्ड पर कॉपी किया गया"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "कोई मूल्य नहीं मिला"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "बारकोड एन्कोडिंग"
+    },
+    {
+      "name": "back",
+      "value": "वापस"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC रोकें"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "tokens": {
+    "type": {
+      "title": 22,
+      "subtitle": 18,
+      "body": 16
+    },
+    "radius": {
+      "m": 8
+    }
+  },
+  "brand": "#A83536",
+  "brandDark": "#FFB3AE",
+  "evidence": [
+    {
+      "token": "type.body",
+      "value": 16,
+      "unit": "sp",
+      "from": "a style in themes.xml, and 4 more use(s)",
+      "uses": 5
+    },
+    {
+      "token": "type.subtitle",
+      "value": 18,
+      "unit": "sp",
+      "from": "android:textSize in barcode_layout.xml, and 5 more use(s)",
+      "uses": 6
+    },
+    {
+      "token": "type.title",
+      "value": 22,
+      "unit": "sp",
+      "from": "android:textSize in import_export_activity.xml, and 2 more use(s)",
+      "uses": 3
+    },
+    {
+      "token": "radius.m",
+      "value": 8,
+      "unit": "dp",
+      "from": "a corner radius in loyalty_card_layout.xml, and 2 more use(s)",
+      "uses": 3
+    },
+    {
+      "token": "",
+      "value": 14,
+      "unit": "sp",
+      "from": "a text size: android:textSize in group_layout.xml",
+      "uses": 2
+    },
+    {
+      "token": "",
+      "value": 11,
+      "unit": "sp",
+      "from": "a text size: fontSize in CardListScreen.kt",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 12,
+      "unit": "sp",
+      "from": "a text size: fontSize in CardViewScreen.kt",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 20,
+      "unit": "sp",
+      "from": "a text size: android:textSize in barcode_selector_activity.xml",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 28,
+      "unit": "sp",
+      "from": "a text size: android:textSize in group_layout.xml",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 8,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in layout_chip_choice.xml",
+      "uses": 19
+    },
+    {
+      "token": "",
+      "value": 10,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in barcode_layout.xml",
+      "uses": 19
+    },
+    {
+      "token": "",
+      "value": 16,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in alertdialog_row_with_icon.xml",
+      "uses": 9
+    },
+    {
+      "token": "",
+      "value": 12,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in loyalty_card_view_layout.xml",
+      "uses": 8
+    },
+    {
+      "token": "",
+      "value": 20,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in barcode_selector_activity.xml",
+      "uses": 6
+    },
+    {
+      "token": "",
+      "value": 15,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in loyalty_card_view_layout.xml",
+      "uses": 4
+    },
+    {
+      "token": "",
+      "value": 4,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in loyalty_card_layout.xml",
+      "uses": 2
+    },
+    {
+      "token": "",
+      "value": 24,
+      "unit": "dp",
+      "from": "a side padding: padding or margin in alertdialog_row_with_icon.xml",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 4,
+      "unit": "dp",
+      "from": "a corner radius: a corner radius in loyalty_card_edit_activity.xml",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 10,
+      "unit": "dp",
+      "from": "a corner radius: a corner radius in round_outline.xml",
+      "uses": 1
+    },
+    {
+      "token": "",
+      "value": 46,
+      "unit": "dp",
+      "from": "an icon size: an image in loyalty_card_edit_activity.xml",
+      "uses": 3
+    },
+    {
+      "token": "",
+      "value": 21,
+      "unit": "dp",
+      "from": "an icon size: an image in loyalty_card_edit_activity.xml",
+      "uses": 1
+    }
+  ],
+  "corrections": []
+}

@@ -1,0 +1,55 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d נבחר"
+        },
+        {
+          "quantity": "two",
+          "value": "%d נבחרו"
+        },
+        {
+          "quantity": "other",
+          "value": "%d נבחרו"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "הסר %d כרטיסייה"
+        },
+        {
+          "quantity": "two",
+          "value": "הסר %d כרטיסיות"
+        },
+        {
+          "quantity": "other",
+          "value": "הסר %d כרטיסיות"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "להסיר את %d הכרטיסייה לצמיתות?"
+        },
+        {
+          "quantity": "two",
+          "value": "להסיר את %d הכרטיסיות לצמיתות?"
+        },
+        {
+          "quantity": "other",
+          "value": "להסיר את %d הכרטיסיות לצמיתות?"
+        }
+      ]
+    }
+  ]
+}

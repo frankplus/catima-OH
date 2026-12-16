@@ -1,0 +1,800 @@
+{
+  "string": [
+    {
+      "name": "save",
+      "value": "সংরক্ষণ"
+    },
+    {
+      "name": "cancel",
+      "value": "বাতিল"
+    },
+    {
+      "name": "unstar",
+      "value": "তারা মুক্ত"
+    },
+    {
+      "name": "star",
+      "value": "পছন্দের তালিকায় যোগ করুন"
+    },
+    {
+      "name": "barcodeType",
+      "value": "বারকোডের ধরন"
+    },
+    {
+      "name": "note",
+      "value": "উল্লেখ্য"
+    },
+    {
+      "name": "storeName",
+      "value": "নাম"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "কোনো ফলাফল পাওয়া যায়নি। অনুসন্ধানের বাক্যটি বদলে দেখুন।"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "প্লাস বোতামটি টিপে একটি কার্ড যোগ করুন বা ⋮ মেনু থেকে কিছু নিয়ে আসুন।"
+    },
+    {
+      "name": "action_add",
+      "value": "যোগ করুন"
+    },
+    {
+      "name": "all",
+      "value": "সব"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "এই গ্রুপটি খালি"
+    },
+    {
+      "name": "noGroups",
+      "value": "+ যোগ বোতামটি টিপে গ্রুপ যোগ করুন যাতে তাদের শ্রেণীকরণ করা যায়।"
+    },
+    {
+      "name": "groups",
+      "value": "গোষ্ঠীগুলি"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "গোষ্ঠী নাম লিখুন"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "তথ্য রপ্তানি করা শেষ"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "তথ্য আনা শেষ"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "url শেয়ার টেক্সট থেকে ইন্টেন্ট ইম্পোর্ট কার্ড"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "স্ক্রীন লক হতে দেবেন না"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "সেটিংস পর্দা খোলা রাখুন"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "সাদাটে থিম"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "যন্ত্রর থিম"
+    },
+    {
+      "name": "settings_theme",
+      "value": "থিম"
+    },
+    {
+      "name": "starImage",
+      "value": "তারা ছবি"
+    },
+    {
+      "name": "importCatima",
+      "value": "ক্যাতিনা আগম"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "আমদানি লয়্যালটি কার্ড কীচেন"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "আমদানি ভাউচার ভল্ট"
+    },
+    {
+      "name": "barcodeId",
+      "value": "বারকোড আইডি"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "আইডি আর এটা এক"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "বারকোড আইডি সেট করুন"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "এই বারকোডের টাইপটি এখন দেখানো যাচ্ছে না। অ্যাপের পরের সংস্করণে হয়ত এটি সমর্থন করা যেতে পারে।"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "বারকোড টাইপের জন্য ভুল মান"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "url থেকে ইন্টেন্ট ইম্পোর্ট কার্ড একাধিক টেক্সট শেয়ার করে"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "সামনের চিত্র"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "পিছনের চিত্র"
+    },
+    {
+      "name": "photos",
+      "value": "ছবি"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "সদর ছবি স্থাপন"
+    },
+    {
+      "name": "setBackImage",
+      "value": "পিছনের ছবি স্থাপন"
+    },
+    {
+      "name": "removeImage",
+      "value": "ছবি অপসারণ"
+    },
+    {
+      "name": "takePhoto",
+      "value": "ছবি নেত্তয়া"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "বারকোডের মানটি আপডেট করবেন?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "আপনি আইডিটি পাল্টেছেন, এটির কোনো বারকোড দিয়ে কি এখনের বারকোডটি আপডেট করে দেবেন?"
+    },
+    {
+      "name": "yes",
+      "value": "হাঁ"
+    },
+    {
+      "name": "no",
+      "value": "না"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "পাসওয়ার্ড প্রয়োজন"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "শেয়ার করার ইউআরএল তৈরি করা গেল না। অনুগ্রহ করে এটিকে রিপোর্ট করে দিন।"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "টর্চলাইট চালু করুন"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "টর্চলাইট বন্ধ করুন"
+    },
+    {
+      "name": "settings_locale",
+      "value": "লোকেল"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "সিস্টেম লোকেল"
+    },
+    {
+      "name": "sort",
+      "value": "সাজান"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "নামের দ্বারা সাজান"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "সর্বাধিক সম্প্রতি ব্যবহৃত দ্বারা সাজান"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "মেয়াদ শেষ করে সাজান"
+    },
+    {
+      "name": "reverse",
+      "value": "...উল্টো ক্রমে"
+    },
+    {
+      "name": "sort_by",
+      "value": "ক্রমানুসার"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "কার্ডটি খুঁজে পাওয়া গেল না"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "কোন কার্ড বার্তা নেই"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "কার্ডের শিরোনাম যোগ করুন"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "কার্ডের শিরোনাম সম্পাদনা করুন"
+    },
+    {
+      "name": "sendLabel",
+      "value": "পাঠান…"
+    },
+    {
+      "name": "share",
+      "value": "ভাগ"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "এই কার্ডটি চিরকালের জন্য মুছে দেবো?"
+    },
+    {
+      "name": "confirm",
+      "value": "নিশ্চিত করুন"
+    },
+    {
+      "name": "delete",
+      "value": "মুছে ফেলুন"
+    },
+    {
+      "name": "edit",
+      "value": "সম্পাদনা"
+    },
+    {
+      "name": "action_search",
+      "value": "খুঁজুন"
+    },
+    {
+      "name": "card",
+      "value": "কার্ড"
+    },
+    {
+      "name": "currency",
+      "value": "মুদ্রা"
+    },
+    {
+      "name": "cardId",
+      "value": "কার্ড আইডি"
+    },
+    {
+      "name": "noBarcode",
+      "value": "বারকোড নেই"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "কার্ড ডিলিট করুন"
+    },
+    {
+      "name": "ok",
+      "value": "ঠিক আছে"
+    },
+    {
+      "name": "about",
+      "value": "সম্পর্কিত"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "সংস্করণ: %s"
+    },
+    {
+      "name": "moveUp",
+      "value": "উপরে উঠান"
+    },
+    {
+      "name": "moveDown",
+      "value": "নিচে নামান"
+    },
+    {
+      "name": "expiryDate",
+      "value": "মেয়াদোত্তীর্ণ তারিখ"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "কোনো বারকোড পাওয়া যায়নি"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "এই কাজটির জন্য ক্যামেরা ব্যবহার করার অনুমতি লাগবে…"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "বারকোড স্ক্যান করার জন্য, Catima কে ক্যামেরাটি ব্যবহার করার অনুমতি দিতে হবে। এইখানে টাচ করে আপনার অনুমতি সেটিংস পালটে নিন।"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "মেধাস্বত্ব © 2019–%d Sylvia van Os"
+    },
+    {
+      "name": "app_license",
+      "value": "কপিলেফট দ্বারা রক্ষা করা মুক্ত সফটওয়্যার, লাইসেন্স করা GPLv3+ এর অধীনে"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "ক্যামেরাটি ব্যবহার করা যাচ্ছে না"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "স্টোরেজ থেকে নির্দিষ্ট একটি ফাইল বাছুন।"
+    },
+    {
+      "name": "app_libraries",
+      "value": "মুক্ত লাইব্রেরি যেগুলি আমার নয়: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "%sটির সম্পর্কে"
+    },
+    {
+      "name": "app_resources",
+      "value": "মুক্ত সম্পদ যেগুলি আমার নয়: %s"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "থাম্বনেইল"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "ছবি %s বারকোড"
+    },
+    {
+      "name": "exportName",
+      "value": "রপ্তানি"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "আমদানির URI-টি বোঝা যাচ্ছে না"
+    },
+    {
+      "name": "importExport",
+      "value": "আমদানি/রপ্তানি"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "কার্ড শর্টকাট"
+    },
+    {
+      "name": "exportFailed",
+      "value": "রপ্তানি করা যাচ্ছে না"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "নিজের ডেটা অন্য কোথাও সংরক্ষণ করে রাখলে পরে সেটা অন্য ডিভাইসে সরিয়ে নিতে পারবেন।"
+    },
+    {
+      "name": "importFailed",
+      "value": "আমদানি করা গেল না"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "কিছু কার্ড বানান আর এই গ্রুপে স্থির করুন।"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "বারকোড স্ক্যান করুন"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "আমদানি শেষ"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "আমদানি ব্যর্থ"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "রপ্তানি শেষ"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "রপ্তানি ব্যর্থ"
+    },
+    {
+      "name": "importing",
+      "value": "আমদানি করা হচ্ছে…"
+    },
+    {
+      "name": "exporting",
+      "value": "রপ্তানি করা হচ্ছে…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "এই কাজটির জন্য ফোনের স্টোরেজ দেখার অনুমতি লাগবে…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "ডেটাটি আপনার পছন্দের জায়গায় রাখা হবে।"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "স্টোরেজ থেকে আমদানি করুন"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "স্টোরেজ থেকে"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Loyalty Card Keychain এর উপর ভিত্তি করে\n\nমেধাস্বত্ব © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "বারকোড নির্বাচন করুন"
+    },
+    {
+      "name": "settings",
+      "value": "সেটিংস"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "অন্ধকার"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "গ্রুপটির নাম আগে একবার ব্যবহার করে ফেলেছেন"
+    },
+    {
+      "name": "group_edit",
+      "value": "গ্রুপ সম্পাদনা করুন"
+    },
+    {
+      "name": "group_updated",
+      "value": "গ্রুপটি আপডেট করা হল"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "গ্রুপের একটি নাম থাকতে হবে"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "গ্রুপটি মুছে দেবেন?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "প্রথমে একটি ফাইল ম্যানেজার ইনস্টল করুন।"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "সংরক্ষণ না করেই চলে যাবেন?"
+    },
+    {
+      "name": "addManually",
+      "value": "নিজে হাতে আইডি লিখুন"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "প্রস্থান"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "বারকোড উজ্জ্বল করুন"
+    },
+    {
+      "name": "editGroup",
+      "value": "যেই গ্রুপ সম্পাদনা করা হচ্ছে: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "মেয়াদ শেষ হয়ে গিয়েছে: %s"
+    },
+    {
+      "name": "editBarcode",
+      "value": "বারকোড সম্পাদন করুন"
+    },
+    {
+      "name": "never",
+      "value": "কখনই না"
+    },
+    {
+      "name": "addFromImage",
+      "value": "গ্যালারি থেকে ছবি বাছুন"
+    },
+    {
+      "name": "groupsList",
+      "value": "গ্রুপগুলি: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "মেয়াদ শেষ হবে: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "ব্যালেন্স: %s"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "মেয়াদ শেষ হওয়ার তারিখ মনোনীত করুন"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "বারকোডটি স্ক্রিনের উপরে উঠিয়ে দিন"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "ছবিটি স্ক্যান করা যাচ্ছে না"
+    },
+    {
+      "name": "balance",
+      "value": "ব্যালান্স"
+    },
+    {
+      "name": "points",
+      "value": "পয়েন্ট"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "এখান থেকে তথ্য আমদানি করুন"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "আনুগত্য কার্ড কীচেন"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "ব্যক্তিগত তথ্যের গোপনীয়তা নীতি"
+    },
+    {
+      "name": "accept",
+      "value": "গ্রহণ"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "ছবি ফাইল পুনরুদ্ধার করতে ব্যর্থ হয়েছে"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHub -এ"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "আমদানি করতে লয়্যালটি কার্ড কীচেন থেকে আপনার LoyaltyCardKeychain.csv এক্সপোর্ট নির্বাচন করুন।\n\nলয়্যালটি কার্ড কীচেনের আমদানি/রপ্তানি মেনু থেকে প্রথমে সেখানে রপ্তানি টিপে এটি তৈরি করুন।"
+    },
+    {
+      "name": "selectColor",
+      "value": "রঙ নির্বাচন করুন"
+    },
+    {
+      "name": "unarchived",
+      "value": "কার্ড সংরক্ষণাগারমুক্ত করা হয়েছে"
+    },
+    {
+      "name": "report_error",
+      "value": "ভুল প্রতিবেদন"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "একটি সমর্থিত গ্যালারি অ্যাপ খুঁজে পাওয়া যায়নি"
+    },
+    {
+      "name": "nextCard",
+      "value": "পরবর্তী"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "প্রথমে একটি ওয়েব ব্রাউজার ইন্সটল করুন"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "নতুন ব্যালেন্স: %s"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "তারিখ থেকে বৈধ নির্বাচন করুন"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "এর থেকে বৈধ: %s"
+    },
+    {
+      "name": "version_history",
+      "value": "সংস্করণ ইতিহাস"
+    },
+    {
+      "name": "credits",
+      "value": "ক্রেডিট"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "এই অ্যাপটি অনুবাদ করতে সাহায্য করুন"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "তথ্য দেখান"
+    },
+    {
+      "name": "app_contributors",
+      "value": "এর দ্বারা সম্ভব হয়েছে: %s"
+    },
+    {
+      "name": "importCards",
+      "value": "কার্ড আমদানি করুন"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "FidMe থেকে আমদানি করতে আপনার fidme-export-request-xxxxxx.zip রপ্তানি নির্বাচন করুন এবং পরে বারকোডের ধরন ম্যানুয়ালি নির্বাচন করুন।\n\nআপনার FidMe প্রোফাইল থেকে ডেটা সুরক্ষা নির্বাচন করে এবং তারপর প্রথমে আমার ডেটা বের করুন টিপে এটি তৈরি করুন।"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "ক্যাটিমা থেকে আমদানি করতে আপনার catima.zip রপ্তানি নির্বাচন করুন।\n\nঅন্য Catima অ্যাপের আমদানি/রপ্তানি মেনু থেকে প্রথমে সেখানে রপ্তানি টিপে এটি তৈরি করুন।"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "আমদানি করতে ভাউচার ভল্ট থেকে আপনার vouchervault.json এক্সপোর্ট নির্বাচন করুন।\n\nপ্রথমে ভাউচার ভল্টে এক্সপোর্ট টিপে এটি তৈরি করুন।"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "অন্ধকার থিমের জন্য খাঁটি কালো পটভূমি"
+    },
+    {
+      "name": "setIcon",
+      "value": "আইকন সেট করুন"
+    },
+    {
+      "name": "updateBalance",
+      "value": "ব্যালেন্স আপডেট করুন"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblate-এ"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Play-তে"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "একটি কার্ড নির্বাচন করুন"
+    },
+    {
+      "name": "options",
+      "value": "অপশন"
+    },
+    {
+      "name": "starred",
+      "value": "তারকাচিহ্নিত"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "নকল"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "আপনি যদি সমর্থনের জন্য অনুরোধ করতে চান তবে নিম্নলিখিত তথ্যগুলি অন্তর্ভুক্ত করুন:"
+    },
+    {
+      "name": "importFidme",
+      "value": "FidMe থেকে আমদানি করুন"
+    },
+    {
+      "name": "validFromDate",
+      "value": "বৈধ হবে"
+    },
+    {
+      "name": "anyDate",
+      "value": "যেকোনো তারিখ"
+    },
+    {
+      "name": "previousCard",
+      "value": "আগে"
+    },
+    {
+      "name": "exportPassword",
+      "value": "আপনার রপ্তানি রক্ষা করার জন্য একটি পাসওয়ার্ড সেট করুন (ঐচ্ছিক)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "পাসওয়ার্ড লিখুন"
+    },
+    {
+      "name": "license",
+      "value": "লাইসেন্স"
+    },
+    {
+      "name": "source_repository",
+      "value": "Source Repository"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "এবং ডেটা ব্যবহার"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "এই অ্যাপ্লিকেশন রেট করুন"
+    },
+    {
+      "name": "archive",
+      "value": "সংরক্ষণ করুন"
+    },
+    {
+      "name": "unarchive",
+      "value": "সংরক্ষণাগারমুক্ত করুন"
+    },
+    {
+      "name": "archived",
+      "value": "কার্ড সংরক্ষণাগারভুক্ত"
+    },
+    {
+      "name": "welcome",
+      "value": "Catima-তে স্বাগতম"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "আপনি কত খরচ করেছেন?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "পরিমান লিখুন"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "বর্তমান ব্যালেন্স: %s"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "ছবির থাম্বনেইল এর নিচে নামটি দেখান"
+    },
+    {
+      "name": "show_note",
+      "value": "নোট দেখান"
+    },
+    {
+      "name": "show_validity",
+      "value": "বৈধতা দেখান"
+    },
+    {
+      "name": "height",
+      "value": "উচ্চতা"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "পিছনের ছবিটিতে সুইচ করুন"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "সামনের ছবিটিতে সুইচ করুন"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "বারকোডে সুইচ করুন"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "বারকোডের উচ্চতা সেট করুন"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "দীর্ঘক্ষন টাচ করে থাম্বনেইল এডিট করবেন"
+    },
+    {
+      "name": "show_balance",
+      "value": "ব্যালান্স দেখান"
+    },
+    {
+      "name": "donate",
+      "value": "দান করুন"
+    }
+  ]
+}

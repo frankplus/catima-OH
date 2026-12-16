@@ -1,0 +1,336 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Bæta"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Ekkert strikamerki"
+    },
+    {
+      "name": "action_search",
+      "value": "Leita að"
+    },
+    {
+      "name": "delete",
+      "value": "Eyða"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Smelltu á + plús takka til að bæta korti, eða að flytja inn frá ⋮ Valmynd"
+    },
+    {
+      "name": "note",
+      "value": "Athugið"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Strikamerkið tegund"
+    },
+    {
+      "name": "cancel",
+      "value": "Hætta"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Engar niðurstöður. Prófaðu að breyta leitarorði."
+    },
+    {
+      "name": "storeName",
+      "value": "Nafnið"
+    },
+    {
+      "name": "star",
+      "value": "Bæta við eftirlæti"
+    },
+    {
+      "name": "unstar",
+      "value": "Fjarlægja frá eftirlæti"
+    },
+    {
+      "name": "save",
+      "value": "Vista"
+    },
+    {
+      "name": "edit",
+      "value": "Breyta"
+    },
+    {
+      "name": "confirm",
+      "value": "Staðfesta"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Sendu…"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Eyða þessu korti til frambúðar?"
+    },
+    {
+      "name": "share",
+      "value": "Deila"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Breyta Korti"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Bæta við korti"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skanna Strikamerkið"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Bæta fyrst við korti"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Útflutningur mistókst"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Flutt út"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Gat ekki fundið þetta kort"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Get ekki flutt inn URI"
+    },
+    {
+      "name": "exportName",
+      "value": "Flytja út"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Afritun gagna gerir þér kleift að færa það á annað tæki"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Flutt inn"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Innflutningur mistókst"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Gögnin verðs skrifuð á stað sem þú velur"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Innflutningur frá möppuna"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Velja ákveðna skrá úr skráakerfinu"
+    },
+    {
+      "name": "starImage",
+      "value": "Uppáhalds stjörnu"
+    },
+    {
+      "name": "never",
+      "value": "Aldrei"
+    },
+    {
+      "name": "currency",
+      "value": "Mynt"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Færa strikamerkið að efst á skjánum"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Gat ekki lesið mynd"
+    },
+    {
+      "name": "about",
+      "value": "Um"
+    },
+    {
+      "name": "settings",
+      "value": "Stillingar"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Halda á skjánum"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Koma í veg fyrir skjálæsingu"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Breyta strikamerkið"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Ljós"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Frá möppuna"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Flytja gögn úr"
+    },
+    {
+      "name": "balance",
+      "value": "Jafnvægi"
+    },
+    {
+      "name": "points",
+      "value": "Stig"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Velja strikamerki"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Táknmynd"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Þema"
+    },
+    {
+      "name": "app_license",
+      "value": "Copylefted frítt hugbúnaður, leyfi GPLv3+"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Nei strikamerkið var komist"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Kerfi"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Dökk"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Bjartari skjá"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Inn nafn hópur"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Ég vil deila kort með þér"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Gögn flutt inn"
+    },
+    {
+      "name": "groups",
+      "value": "Tekur"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Gögn flutt út"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Gat ekki opnað skráakerfistjóra"
+    },
+    {
+      "name": "moveUp",
+      "value": "Fara upp"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Brottför"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Fara án þess að bjarga?"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Veldu mynd úr gallerí"
+    },
+    {
+      "name": "card",
+      "value": "Kort"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Fyrningu"
+    },
+    {
+      "name": "moveDown",
+      "value": "Fara neðar"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Velja rennur"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Búðu til nokkur kort og settu þau síðan í hópinn hér"
+    },
+    {
+      "name": "sort",
+      "value": "flokka"
+    },
+    {
+      "name": "sort_by",
+      "value": "flokka Eftir"
+    },
+    {
+      "name": "nextCard",
+      "value": "Næsta"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Mynd %s strikamerki"
+    },
+    {
+      "name": "importExport",
+      "value": "Flytja inn/út"
+    },
+    {
+      "name": "importFailed",
+      "value": "Gat ekki flutt inn"
+    },
+    {
+      "name": "previousCard",
+      "value": "Fyrra"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Settu inn vef-vafra fyrst"
+    },
+    {
+      "name": "welcome",
+      "value": "Velkomin að Catima"
+    },
+    {
+      "name": "importCards",
+      "value": "Flytja inn kort"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    }
+  ]
+}

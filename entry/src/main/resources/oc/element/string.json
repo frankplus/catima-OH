@@ -1,0 +1,212 @@
+{
+  "string": [
+    {
+      "name": "exporting",
+      "value": "Exportacion…"
+    },
+    {
+      "name": "importing",
+      "value": "Importacion…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Exportacion pas possibla"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportat"
+    },
+    {
+      "name": "importFailed",
+      "value": "Importacion impossibla"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Fracàs de l’importacion"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importat"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "La salvagarda de vòstras cartas vos permet de las recuperar sus un autre aparelh."
+    },
+    {
+      "name": "exportName",
+      "value": "Exportar"
+    },
+    {
+      "name": "importExport",
+      "value": "Importar/Exportar"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Analisi impossibla l’URI d’importacion"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Impossible de trobar aquesta carta"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Apondètz d’en primièr una carta"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Acorchi de carta"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Numerizar lo còdi de barras"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Apondre una carta"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Modificar la carta"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Enviar…"
+    },
+    {
+      "name": "share",
+      "value": "Partejar"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirmar"
+    },
+    {
+      "name": "delete",
+      "value": "Suprimir"
+    },
+    {
+      "name": "edit",
+      "value": "Modificar"
+    },
+    {
+      "name": "save",
+      "value": "Enregistrar"
+    },
+    {
+      "name": "cancel",
+      "value": "Anullar"
+    },
+    {
+      "name": "unstar",
+      "value": "Tirar dels favorits"
+    },
+    {
+      "name": "star",
+      "value": "Apondre als favorits"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tipe còdi de barras"
+    },
+    {
+      "name": "cardId",
+      "value": "Numèro"
+    },
+    {
+      "name": "note",
+      "value": "Nòta"
+    },
+    {
+      "name": "storeName",
+      "value": "Nom"
+    },
+    {
+      "name": "action_add",
+      "value": "Apondre"
+    },
+    {
+      "name": "action_search",
+      "value": "Recercar"
+    },
+    {
+      "name": "ok",
+      "value": "D'acòrdi"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Suprimir aquesta carta ?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Suprimir la carta"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Cap de còdi de barras"
+    },
+    {
+      "name": "settings",
+      "value": "Paramètres"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tèma"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Clicatz lo boton + per apondre una carta o n’importar una menú ⋮"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Cap de resultat. Ensajatz de modificar vòstra recèrca."
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Clar"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Escur"
+    },
+    {
+      "name": "noGroups",
+      "value": "Clicatz lo boton + per apondre de grops de categorizar."
+    },
+    {
+      "name": "addManually",
+      "value": "Picar l’ID a la man"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistèma"
+    },
+    {
+      "name": "about",
+      "value": "A prepaus"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "A prepaus de %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Causir a la galariá"
+    },
+    {
+      "name": "groups",
+      "value": "Grops"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grops : %s"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Lenga"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Creatz de cartas puèi ligatz-las al grop aicí."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d valið"
+        },
+        {
+          "quantity": "other",
+          "value": "%d valin"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Eyða þessu %d korti varanlega?"
+        },
+        {
+          "quantity": "other",
+          "value": "Eyða þessum %d kortum varanlega?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Eyða %d korti"
+        },
+        {
+          "quantity": "other",
+          "value": "Eyða %d kortum"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kort"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kort"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punktur"
+        },
+        {
+          "quantity": "other",
+          "value": "%s punktar"
+        }
+      ]
+    }
+  ]
+}

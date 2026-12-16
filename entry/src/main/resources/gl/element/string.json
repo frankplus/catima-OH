@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "action_add",
+      "value": "Engadir"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Preme no botón + para engadir unha tarxeta ou desde o menú ⋮"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Crea tarxetas e despois engádeas aquí ao grupo"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Sen resultados. Intenta cambiar a busca."
+    },
+    {
+      "name": "storeName",
+      "value": "Nome"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tipo de código de barras"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Sen código de barras"
+    },
+    {
+      "name": "star",
+      "value": "Engadir a favoritas"
+    },
+    {
+      "name": "save",
+      "value": "Gardar"
+    },
+    {
+      "name": "edit",
+      "value": "Editar"
+    },
+    {
+      "name": "cancel",
+      "value": "Desbotar"
+    },
+    {
+      "name": "delete",
+      "value": "Eliminar"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirmar"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Eliminar definitivamente esta tarxeta?"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "share",
+      "value": "Compartir"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Enviar…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Editar tarxeta"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Engadir tarxeta"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Escanear código de barras"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Atallo á tarxeta"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Primeiro engade a tarxeta"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Imaxe do código de barras de %s"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Non se puido procesar o URI de importación"
+    },
+    {
+      "name": "importExport",
+      "value": "Importar/Exportar"
+    },
+    {
+      "name": "exportName",
+      "value": "Exportar"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Ao facer copia de apoio dos datos podes movelos a outro dispositivo"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importados"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Fallou a importación"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportado"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Fallou a exportación"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Non se puido exportar"
+    },
+    {
+      "name": "importFailed",
+      "value": "Non se puido importar"
+    },
+    {
+      "name": "importing",
+      "value": "Importando…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportando…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "O preciso o permiso de lectura para realizar esta acción…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "O preciso o acceso á cámara para realizar esta acción…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Ler tarxetas Catima"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "ler as tarxetas Catima e os seus detalles, incluíndo notas e imaxes"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Non puido acceder á cámara"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Catima precisa acceso á cámara para escanear códigos de barras. Toca aquí para cambiar os axustes do permiso."
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Os datos vanse escribir na localización que elixas"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importar desde o sistema de ficheiros"
+    },
+    {
+      "name": "about",
+      "value": "Sobre"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os e colaboradoras"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os e colaboradoras"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Baseada en Loyalty Card Keychain\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_license",
+      "value": "Software Libre con Copyleft, licenza GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Sobre %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versión: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Bibliotecas alleas: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Recursos alleos: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Elixir código de barras"
+    },
+    {
+      "name": "settings",
+      "value": "Axustes"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Decorado"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Brillo da pantalla"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Extende o tempo coa pantalla activada cando se ve unha tarxeta"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Mostrar sobre o bloqueo da pantalla"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Obvia o bloqueo da pantalla cando se mostra unha tarxeta"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Sincronizar con Gadgetbridge"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Permite á app Gadgetbridge sincronizar as túas tarxetas cos reloxos compatibles"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Cambiar de tarxeta cos botóns de volume"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Usar os botóns de volume para cambiar a tarxeta que se mostra"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Quero compartir unha tarxeta contigo"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Datos importados"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Datos exportados"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Escribe o nome do grupo"
+    },
+    {
+      "name": "groups",
+      "value": "Grupos"
+    },
+    {
+      "name": "group_edit",
+      "value": "Editar Grupo"
+    },
+    {
+      "name": "noGroups",
+      "value": "Preme no botón + para engadir grupos por categorías"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "O grupo está baleiro"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "O nome xa se está a usar"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "O nome do grupo non pode estar baleiro"
+    },
+    {
+      "name": "moveUp",
+      "value": "Mover arriba"
+    },
+    {
+      "name": "moveDown",
+      "value": "Mover abaixo"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Saír"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Saír antes de gardar?"
+    },
+    {
+      "name": "addManually",
+      "value": "Escribir manualmente o código"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Elixe unha imaxe desde a galería"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupos: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "Editando o grupo: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Caducidade: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Caducou: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Saldo: %s"
+    },
+    {
+      "name": "card",
+      "value": "Tarxeta"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Editar código"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Data de caducidade"
+    },
+    {
+      "name": "never",
+      "value": "Nunca"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Elixir data de caducidade"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Mover o código de barra á parte superior da pantalla"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Non se atopou un código de barras"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Non se puido ler a imaxe"
+    },
+    {
+      "name": "balance",
+      "value": "Saldo"
+    },
+    {
+      "name": "currency",
+      "value": "Divisa"
+    },
+    {
+      "name": "points",
+      "value": "Puntos"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Saldo non válido"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importar datos desde"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Directiva de privacidade"
+    },
+    {
+      "name": "accept",
+      "value": "Aceptar"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importar desde Catima"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Selecciona o ficheiro de exportación para importalo.\nCréao no menú Importar/Exportar noutra app Catima premendo en Exportar."
+    },
+    {
+      "name": "importFidme",
+      "value": "Importar desde FidMe"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Elixe o ficheiro exportado desde FidMe, e despois elixe manualmente o tipo de código de barras.\nCréao no teu perfil FidMe en Protección de Datos e despois premendo en Extraer os meus datos."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importar desde Loyalty Card Keychain"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Elixe o ficheiro de exportación desde Loyalty Card Keychain \nCréao no menú Importar/Exportar en Loyalty Card Keychain premendo en Exportar."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importar desde Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Selecciona o ficheiro de exportación desde Voucher Vault.\nCréao premendo en Exportar en Voucher Vault."
+    },
+    {
+      "name": "barcodeId",
+      "value": "Valor do código de barras"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Igual que o ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Establecer valor do código de barras"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Este tipo de código de barras aínda non se pode mostrar. Intentaremos engadir a compatibilidade no futuro."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "O valor non é válido para o tipo de código de barras seleccionado"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Quero compartir unhas tarxetas contigo"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Imaxe frontal"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Imaxe posterior"
+    },
+    {
+      "name": "photos",
+      "value": "Fotos"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Establecer imaxe frontal"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Establecer imaxe posterior"
+    },
+    {
+      "name": "removeImage",
+      "value": "Retirar a imaxe"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Facer unha foto"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Actualizar o valor do código?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Cambiaches o ID. Queres cambiar tamén o código de barras para que use o mesmo valor?"
+    },
+    {
+      "name": "yes",
+      "value": "Si"
+    },
+    {
+      "name": "no",
+      "value": "Non"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Non se puido crear un URL para compartir"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Acender o flash"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Apagar o flash"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Fondo en negro puro para o decorado escuro"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Diminúe o uso da batería nas pantallas OLED"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistema"
+    },
+    {
+      "name": "selectColor",
+      "value": "Elixir cor"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Creada grazas a: %s"
+    },
+    {
+      "name": "sort",
+      "value": "Orde"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Ver info"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Actualizar saldo"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Fallou a obtención do ficheiro de imaxe"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nome"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Usadas recentemente"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Caducidade"
+    },
+    {
+      "name": "reverse",
+      "value": "…orde inversa"
+    },
+    {
+      "name": "sort_by",
+      "value": "Orde por"
+    },
+    {
+      "name": "version_history",
+      "value": "Historial das versións"
+    },
+    {
+      "name": "credits",
+      "value": "Recoñecementos"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Axuda a traducir a app"
+    },
+    {
+      "name": "license",
+      "value": "Licenza"
+    },
+    {
+      "name": "source_repository",
+      "value": "Repositorio do código"
+    },
+    {
+      "name": "on_github",
+      "value": "en GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "e uso de datos"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Valora esta app"
+    },
+    {
+      "name": "on_google_play",
+      "value": "en Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Informar de fallo"
+    },
+    {
+      "name": "translate_platform",
+      "value": "en Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Elixe unha tarxeta"
+    },
+    {
+      "name": "options",
+      "value": "Opcións"
+    },
+    {
+      "name": "starred",
+      "value": "Con estrela"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Se queres pedir axuda, inclúe esta información:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplicar"
+    },
+    {
+      "name": "archive",
+      "value": "Arquivar"
+    },
+    {
+      "name": "unarchive",
+      "value": "Sacar do arquivo"
+    },
+    {
+      "name": "archived",
+      "value": "Arquivouse a tarxeta"
+    },
+    {
+      "name": "unarchived",
+      "value": "Sacouse do arquivo"
+    },
+    {
+      "name": "previousCard",
+      "value": "Anterior"
+    },
+    {
+      "name": "nextCard",
+      "value": "Seguinte"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Primeiro instala un navegador web"
+    },
+    {
+      "name": "welcome",
+      "value": "Ben vida a Catima"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Canto gastaches ou recibiches?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Escribe a cantidade"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Saldo actual: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Novo saldo: %s"
+    },
+    {
+      "name": "anyDate",
+      "value": "Calquera data"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Elixe data de inicio válida"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Válida desde: %s"
+    },
+    {
+      "name": "height",
+      "value": "Altura"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Cambiar á imaxe frontal"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Cambiar á imaxe posterior"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Establecer altura do código de barras"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Pulsación longa para editar a miniatura"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Mostrar nome debaixo da miniatura"
+    },
+    {
+      "name": "show_note",
+      "value": "Ver nota"
+    },
+    {
+      "name": "show_balance",
+      "value": "Ver saldo"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Vista de tarxeta"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Vista xeral de tarxetas"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Columnas no modo retrato"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automático"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Xeral"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privacidade"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Opcións ao mostrar"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Mostrar tarxetas arquivadas"
+    },
+    {
+      "name": "view_online",
+      "value": "Ver en liña"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Máis opcións"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Engadir unha tarxeta sen código de barras"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Escribe o número ID ou texto na túa tarxeta"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "O ID da tarxeta non pode estar baleiro"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Engadir unha tarxeta doutro xeito"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "O campo non pode quedar baleiro"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Escribe o número ID ou texto na túa tarxeta e preme no código de barras que se pareza ao da túa tarxeta."
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Recomendamos escanear"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Nalgunhas tarxetas o código de barras é diferente ao número escrito na tarxeta. Debido a isto escribir o código de barras manualmente non sempre funciona. Recomendamos que escanees o código de barras coa cámara. Queres continuar igualmente?"
+    },
+    {
+      "name": "continue_",
+      "value": "Continuar"
+    },
+    {
+      "name": "spend",
+      "value": "Gastar"
+    },
+    {
+      "name": "receive",
+      "value": "Recibir"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Cantidade non válida"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Non se atopa un xestor de ficheiros compatible"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Cal destes códigos de barras atopados queres usar?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Páxina %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Parece que o teu dispositivo non ten cámara. Se a ten, intenta reiniciar o dispositivo. Se non, usa o botón inferior de Máis Opcións para engadir o código de barras doutro xeito."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Cancelouse a importación"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Cancelouse a exportación"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Usar imaxe frontal"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Usar imaxe posterior"
+    },
+    {
+      "name": "action_search",
+      "value": "Buscar"
+    },
+    {
+      "name": "note",
+      "value": "Nota"
+    },
+    {
+      "name": "cardId",
+      "value": "ID da tarxeta"
+    },
+    {
+      "name": "unstar",
+      "value": "Retirar das favoritas"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Eliminar tarxeta"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Non atopamos esa tarxeta"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Claro"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Desde sistema de ficheiros"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Elixe un ficheiro concreto no sistema de ficheiros"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatura"
+    },
+    {
+      "name": "starImage",
+      "value": "Estrela de favorita"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistema"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Preciso para que algúns escáneres funcionen"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Manter pantalla acendida"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Escuro"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grupo actualizado"
+    },
+    {
+      "name": "all",
+      "value": "Todo"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Eliminar grupo?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Non puido abrir un xestor de ficheiros"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Idioma"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Escribe o contrasinal"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Establece un contrasinal para protexer a exportación (optativo)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Escribe o contrasinal"
+    },
+    {
+      "name": "setIcon",
+      "value": "Establecer miniatura"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Non se atopa un selector de imaxes compatible"
+    },
+    {
+      "name": "importCards",
+      "value": "Importar tarxetas"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Válida desde"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Cambiar ao código de barras"
+    },
+    {
+      "name": "donate",
+      "value": "Doar"
+    },
+    {
+      "name": "show_validity",
+      "value": "Ver validez"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Columnas no modo paisaxe"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Elixe un ficheiro PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Non se puido ler o ficheiro"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Este ficheiro non é compatible"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Selecciona un ficheiro Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Houbo un fallo"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Válido desde"
+    },
+    {
+      "name": "width",
+      "value": "Anchura"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Establecer anchura do código de barras"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Lista de tarxetas"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Aquí aparecerán as tarxetas fidelidade cando as engadas a Catima. Se tes tarxetas mira que non estean arquivadas."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Tarxeta %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Tarxeta %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Por favor non rotes o dispositivo, porque isto cancelará a acción"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Lamentámolo, pero %s fallou. Axúdanos a resolver a incidencia enviando un informe co erro."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Se é posible engade algún detalle máis como o que estabas a facer:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Informe do fallo de %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Solicitar informar sobre os fallos"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Se está activo, váiseche pedir informar sobre os fallos cando acontezan. Os informes nunca se envían automaticamente."
+    },
+    {
+      "name": "copy_value",
+      "value": "Copiar valor"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Copiado ao portapapeis"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Non hai ningún valor"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Códificación do código de barras"
+    },
+    {
+      "name": "back",
+      "value": "Volver"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC en pausa"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Detén o NFC para evitar a activación de pago con NFC cando se mira unha tarxeta"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC está en pausa"
+    },
+    {
+      "name": "change_settings",
+      "value": "Cambiar axustes"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Non se detivo NFC"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Máis recentes"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Zoom na imaxe frontal"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Zoom na imaxe posterior"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Mostrar ID da tarxeta"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Abrir na galería de imaxes"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Sincronizar con Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Permite que a app asocidada de Wear OS lea as túas tarxetas utilizando Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima precisa os permisos que non concedeches para sincronizar co teu reloxo Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Dispositivos Wear OS permitidos"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Xestiona os dispositivos con permiso para sincronizar usando Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Sen dispositivos permitidos"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Dispositivos Wear OS bloqueados"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Xestiona os dispositivos Wear OS bloquedos"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Sen dispositivos bloqueados"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Retirar dispositivo?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Retirar %1$s de Catima? Non poderá seguir sincronizándose coas túas tarxetas."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Retirar %1$s da lista de bloqueados? Poderá volver a solicitar o acceso."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Retirar"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Toca nun dispositivo para retiralo."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Emparellando dispositivo Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "O dispositivo Wear OS quere sincronizar"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Permitirlle a %1$s que acceda ás tarxetas?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Permitir"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Bloquear"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "Agora %1$s ten permiso para sincronizar."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "Bloqueaches a %1$s."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Nova solicitude de autorización desde %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "O dispositivo tiña permiso anteriormente pero agora presenta un token de identidade diferente. Isto acontece cando se reinstala a app Wear OS ou se limparon os datos. Tamén pode indicar un intento de suplantación utilizando a MAC de Bluetooth.\n\nSó acepta se reinstalaches recentemente a app Catima Wear OS neste reloxo."
+    },
+    {
+      "name": "open_settings",
+      "value": "Abrir os axustes"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Aplicación Wear OS"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Sincronización activa Wear OS para Catima"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Compatibilidade con reloxos"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Fallou o inicio do servizo de sincronización con Wear OS"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Erro crítico ao sincronizar con Wear OS"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android bloqueou o inicio do servizo Wear OS"
+    },
+    {
+      "name": "view_more",
+      "value": "Ver máis"
+    }
+  ]
+}

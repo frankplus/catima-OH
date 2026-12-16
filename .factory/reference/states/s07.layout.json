@@ -1,0 +1,288 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.1321,
+     0.9611,
+     0.1846
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Version history",
+    "b": [
+     0.0389,
+     0.1321,
+     0.3102,
+     0.1583
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Version: 2.46.1",
+    "b": [
+     0.0389,
+     0.1583,
+     0.3167,
+     0.1846
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.2021,
+     0.9611,
+     0.2546
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Credits",
+    "b": [
+     0.0389,
+     0.2021,
+     0.1694,
+     0.2283
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Copyright © Sylvia van Os and contributors",
+    "b": [
+     0.0389,
+     0.2283,
+     0.8278,
+     0.2546
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.2721,
+     0.9611,
+     0.3246
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Help translate this app",
+    "b": [
+     0.0389,
+     0.2721,
+     0.4463,
+     0.2983
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "on Weblate",
+    "b": [
+     0.0389,
+     0.2983,
+     0.2454,
+     0.3246
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.3421,
+     0.9611,
+     0.3946
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "License",
+    "b": [
+     0.0389,
+     0.3421,
+     0.1796,
+     0.3683
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Copylefted libre software, licensed GPLv3+",
+    "b": [
+     0.0389,
+     0.3683,
+     0.8269,
+     0.3946
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.4121,
+     0.9611,
+     0.4646
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Source repository",
+    "b": [
+     0.0389,
+     0.4121,
+     0.3583,
+     0.4383
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "on GitHub",
+    "b": [
+     0.0389,
+     0.4383,
+     0.2241,
+     0.4646
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.4821,
+     0.9611,
+     0.5346
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Privacy policy",
+    "b": [
+     0.0389,
+     0.4821,
+     0.2907,
+     0.5083
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "and data usage",
+    "b": [
+     0.0389,
+     0.5083,
+     0.3241,
+     0.5346
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.5521,
+     0.9611,
+     0.6046
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Donate",
+    "b": [
+     0.0389,
+     0.5521,
+     0.1676,
+     0.5783
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0389,
+     0.6221,
+     0.9611,
+     0.6746
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Report error",
+    "b": [
+     0.0389,
+     0.6221,
+     0.2574,
+     0.6483
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "on GitHub",
+    "b": [
+     0.0389,
+     0.6483,
+     0.2241,
+     0.6746
+    ]
+   },
+   {
+    "type": "View",
+    "click": true,
+    "b": [
+     0.0111,
+     0.0625,
+     0.1278,
+     0.115
+    ]
+   },
+   {
+    "type": "View",
+    "desc": "Back",
+    "b": [
+     0.0398,
+     0.0754,
+     0.0981,
+     0.1017
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "About Catima",
+    "b": [
+     0.137,
+     0.0729,
+     0.4593,
+     0.1038
+    ],
+    "leaf": true
+   }
+  ]
+ }
+}

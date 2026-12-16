@@ -1,0 +1,40 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "ድለ"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "ገለ ካርድታት ፍጠሩ፣ ድሕሪኡ ኣብዚ ጉጅለ ምደቦም።"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "ውጽኢት የለን። ምድላይካ ክትቅይር ፈትን።"
+    },
+    {
+      "name": "note",
+      "value": "መዝገብ"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "storeName",
+      "value": "ስም"
+    },
+    {
+      "name": "cardId",
+      "value": "ካርድ መለለዪ መንነት"
+    },
+    {
+      "name": "barcodeType",
+      "value": "ዓይነት ባርኮድ"
+    },
+    {
+      "name": "noBarcode",
+      "value": "ባርኮድ የለን"
+    }
+  ]
+}

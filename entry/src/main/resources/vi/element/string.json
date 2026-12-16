@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "translate_platform",
+      "value": "trên Weblate"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Không thể mở trình quản lý tập tin"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Tôi muốn chia sẻ vài cái thẻ với bạn"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID thẻ không thể bỏ trống"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Tạo bản sao"
+    },
+    {
+      "name": "points",
+      "value": "Điểm"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Số dư không hợp lệ"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Không tìm thấy thẻ đó"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Nhập mật khẩu"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Giới thiệu %s"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Ảnh mã vạch loại %s"
+    },
+    {
+      "name": "save",
+      "value": "Lưu"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Thoát mã vạch"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Hiện thị tên bên dưới ảnh con"
+    },
+    {
+      "name": "removeImage",
+      "value": "Xóa ảnh"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Giúp dịch ứng dụng này"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Ngày hết hạn"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Thêm thẻ theo cách khác"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Chụp ảnh"
+    },
+    {
+      "name": "storeName",
+      "value": "Tên"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Có hiệu lực từ"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Không thể truy cập camera"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Giá trị không hợp lệ cho loại mã vạch đã chọn"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Ngày hết hạn"
+    },
+    {
+      "name": "currency",
+      "value": "Tiền tệ"
+    },
+    {
+      "name": "welcome",
+      "value": "Chào mừng tới Catima"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Không thể phân tích URI đã nhập"
+    },
+    {
+      "name": "exporting",
+      "value": "Đang xuất dữ liệu…"
+    },
+    {
+      "name": "group_edit",
+      "value": "Sửa nhóm"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Phiên bản: %s"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Ảnh mặt sau"
+    },
+    {
+      "name": "view_online",
+      "value": "Xem online"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Để quét mã vạch, Catima sẽ cần truy cập vào camera của bạn. Nhấn vào đây để thay đổi cài đặt việc cấp quyền."
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Mở đèn pin"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Nhập dữ liệu từ hệ thống"
+    },
+    {
+      "name": "height",
+      "value": "Chiều cao"
+    },
+    {
+      "name": "no",
+      "value": "Không"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Thoát"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Hết hạn: %s"
+    },
+    {
+      "name": "all",
+      "value": "Tất cả"
+    },
+    {
+      "name": "setIcon",
+      "value": "Đặt ảnh con"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Lối tắt thẻ"
+    },
+    {
+      "name": "moveUp",
+      "value": "Đẩy lên"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Không tìm thấy mã vạch nào"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Tổng quan"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Nhập số ID hoặc văn bản trên thẻ của bạn và chọn vào mã vạch giống với cái có trên thẻ của bạn."
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Số dư: %s"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Chuyển sang mã vạch"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tối"
+    },
+    {
+      "name": "importFidme",
+      "value": "Nhập dữ liệu từ FidMe"
+    },
+    {
+      "name": "cardId",
+      "value": "ID thẻ"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Tắt tính năng khóa màn hình khi đang xem thẻ"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Tùy chọn mở rộng"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Dữ liệu sẽ được ghi vào vị trí mà bạn chọn"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Dựa trên Loyalty Card Keychain\n\nbản quyền © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Chọn tập tin đã xuất từ Voucher Vault để nhập liệu. \nTạo tập tin này bằng cách bấm Export trong ứng dụng Voucher Vault."
+    },
+    {
+      "name": "importFailed",
+      "value": "Không thể nhập dữ liệu"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Nhập dữ liệu từ"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Ảnh mặt trước"
+    },
+    {
+      "name": "edit",
+      "value": "Sửa"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Hiện thông tin"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Hệ thống"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Trước tiên, hãy cài đặt trình duyệt web"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Đặt ảnh mặt sau"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Tăng sáng màn hình"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Chọn ngày hết hạn"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "đọc thẻ Catima của bạn và mọi thông tin trong đó, bao gồm cả ghi chú và ảnh"
+    },
+    {
+      "name": "anyDate",
+      "value": "Bất cứ ngày nào"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Loại mã vạch này chưa thể hiện thị được. Ửng dụng có thể hỗ trợ nó ở những phiên bản sau này."
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Không tìm thấy ứng dụng thư viện ảnh được hỗ trợ"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Quá hạn: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Nhóm: %s"
+    },
+    {
+      "name": "yes",
+      "value": "Có"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Loại mã vạch"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Nhập số ID hoặc văn bản lên thẻ của bạn"
+    },
+    {
+      "name": "unarchived",
+      "value": "Đã hủy lưu trữ thẻ"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Không có mã vạch"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Chọn ngày hợp lệ"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Tùy chỉnh hiển thị"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Cần thiết để một vài máy quét có thể hoạt động"
+    },
+    {
+      "name": "starImage",
+      "value": "Ngôi sao ưa thích"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Tiết kiệm pin khi dùng màn hình OLED"
+    },
+    {
+      "name": "delete",
+      "value": "Xóa"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Đưa mã vạch này lên đầu màng hình"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Xóa vĩnh viễn thẻ này chứ?"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Không thể để trống tên nhóm"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Giữ màng hình mở"
+    },
+    {
+      "name": "importCards",
+      "value": "Nhập thẻ"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Nhấn đè để sửa ảnh con"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Nhập dữ liệu hỏng"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Xem thẻ"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Đặt giá trị mã vạch"
+    },
+    {
+      "name": "ok",
+      "value": "Đồng ý"
+    },
+    {
+      "name": "unarchive",
+      "value": "Bỏ lưu trữ"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Thêm thẻ không có mã vạch"
+    },
+    {
+      "name": "importCatima",
+      "value": "Nhập dữ liệu từ Catima"
+    },
+    {
+      "name": "sort_by",
+      "value": "Xếp theo"
+    },
+    {
+      "name": "on_google_play",
+      "value": "trên CH Play"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Tắt đèn pin"
+    },
+    {
+      "name": "show_note",
+      "value": "Hiện ghi chú"
+    },
+    {
+      "name": "report_error",
+      "value": "Báo lỗi"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Xin mời nhập mật khẩu"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Tôi muốn chia sẻ thẻ với bạn"
+    },
+    {
+      "name": "star",
+      "value": "Đánh dấu ưa thích"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Chọn ảnh từ thư viện ảnh"
+    },
+    {
+      "name": "reverse",
+      "value": "...theo trật tự đảo ngược"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Bản quyền © Sylvia van Os và các cộng sự"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Sao lưu cho phép bạn chuyển dữ liệu của mình đến thiết bị khác"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Nền đen tuyền cho chủ đề tối"
+    },
+    {
+      "name": "starred",
+      "value": "Ưa thích"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Không được để ô trống"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Chọn 1 tập tin cụ thể từ hệ thống (filesystem)"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Hợp lệ từ: %s"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Xuất dữ liệu xong"
+    },
+    {
+      "name": "previousCard",
+      "value": "Trước"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Cho phép Gadgetbridge đồng bộ thẻ của bạn với các đồng hồ được hỗ trợ"
+    },
+    {
+      "name": "license",
+      "value": "Giấy phép"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Số dư mới: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "Sửa nhóm: %s"
+    },
+    {
+      "name": "noGroups",
+      "value": "Bấm vào dấu cộng + để thêm nhóm cho việc phân loại"
+    },
+    {
+      "name": "importExport",
+      "value": "Nhập/Xuất dữ liệu"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Hiển thị trên màn hình khoá"
+    },
+    {
+      "name": "importing",
+      "value": "Đang nhập dữ liệu…"
+    },
+    {
+      "name": "about",
+      "value": "Giới thiệu"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Giống như ID"
+    },
+    {
+      "name": "options",
+      "value": "Tùy chọn"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Gửi…"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Lấy từ hệ thống"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Không tạo được URL để chia sẻ"
+    },
+    {
+      "name": "selectColor",
+      "value": "Chọn màu"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Đặt chiều cao cho mã vạch"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Chính sách quyền riêng tư"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Nhập tên nhóm"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Thêm Thẻ"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Không thể xuất dữ liệu"
+    },
+    {
+      "name": "exportName",
+      "value": "Xuất dữ liệu"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Hệ thống"
+    },
+    {
+      "name": "addManually",
+      "value": "Nhập mã vạch thủ công"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Cập nhật số dư"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Bản quyền © 2019–%d Sylvia van Os và các cộng sự"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Sử dụng gần đây nhất"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Bấm nút dấu cộng + để thêm thẻ, hoặc nhập dữ liệu từ ⋮ menu"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Nhập dữ liệu từ Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Giá trị mã vạch"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Ngôn ngữ"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Tên"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Tìm không thấy. Thử dùng câu chữ khác đi."
+    },
+    {
+      "name": "cancel",
+      "value": "Hủy"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Không thể xem được ảnh"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Đặt ảnh mặt trước"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Chủ đề"
+    },
+    {
+      "name": "balance",
+      "value": "Số dư"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Tác vụ này cần được cấp quyền sử dụng camera…"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Đồng bộ với Gadgetbridge"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Bạn đã thay đổi ID. Bạn có muốn cập nhật mã vạch dùng chung giá trị này?"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Chọn tập tin được xuất từ Loyalty Card Keychain để nhập liệu. \nTạo tập tin này bằng cách vào menu Import/Export của Loyalty Card Keychain và bấm Export."
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Sáng"
+    },
+    {
+      "name": "moveDown",
+      "value": "Kéo xuống"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Nhập dữ liệu xong"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Xuất dữ liệu xong"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Số dư hiện tại: %s"
+    },
+    {
+      "name": "confirm",
+      "value": "Xác nhận"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Nhập dữ liệu từ Loyalty Card Keychain"
+    },
+    {
+      "name": "unstar",
+      "value": "Bỏ dấu ưa thích"
+    },
+    {
+      "name": "group_updated",
+      "value": "Cập nhật nhóm"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Quét Mã Vạch"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Nhập số lượng"
+    },
+    {
+      "name": "action_search",
+      "value": "Tìm kiếm"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Tạo vài thẻ, và sắp xếp chúng vào nhóm này"
+    },
+    {
+      "name": "on_github",
+      "value": "trên Github"
+    },
+    {
+      "name": "sort",
+      "value": "Sắp Xếp"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Đọc thẻ Catima"
+    },
+    {
+      "name": "groups",
+      "value": "Nhóm"
+    },
+    {
+      "name": "photos",
+      "value": "Ảnh"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Tác vụ này cần được cấp quyền đọc bộ nhớ…"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Nhóm này đang trống"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Đặt mật khẩu để bảo vệ dữ liệu xuất ra (tùy chọn)"
+    },
+    {
+      "name": "archived",
+      "value": "Thẻ lưu trữ"
+    },
+    {
+      "name": "donate",
+      "value": "Quyên góp"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Tên nhóm đã tạo rồi"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Xuất dữ liệu thất bại"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Bỏ không lưu chứ?"
+    },
+    {
+      "name": "card",
+      "value": "Thẻ"
+    },
+    {
+      "name": "never",
+      "value": "Không bao giờ"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Nếu bạn muốn yêu cầu hỗ trợ, hãy cung cấp những thông tin sau:"
+    },
+    {
+      "name": "settings",
+      "value": "Cài đặt"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Hiện thẻ lưu trữ"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Chọn Mã Vạch"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Nhập dữ liệu xong"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Thư viện mở từ bên thứ ba: %s"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Bạn đã chi tiêu hoặc nhận được bao nhiêu?"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Sửa thẻ"
+    },
+    {
+      "name": "archive",
+      "value": "Lưu trữ"
+    },
+    {
+      "name": "app_resources",
+      "value": "Tài nguyên mở từ bên thứ ba: %s"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Chọn một thẻ"
+    },
+    {
+      "name": "accept",
+      "value": "Đồng ý"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Thêm danh sách thẻ"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Riêng tư"
+    },
+    {
+      "name": "show_balance",
+      "value": "Hiện số dư"
+    },
+    {
+      "name": "share",
+      "value": "Chia sẻ"
+    },
+    {
+      "name": "nextCard",
+      "value": "Kế tiếp"
+    },
+    {
+      "name": "version_history",
+      "value": "Lịch sử phiên bản"
+    },
+    {
+      "name": "note",
+      "value": "Ghi chú"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Chọn tập tin được xuất từ Catima để nhập liệu.\nTạo tập tin từ menu Nhập/Xuất dữ liệu ở ứng dụng Catima khác và bấm Xuất dữ liệu."
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Chọn tập tin được xuất từ FidMe để nhập liệu, sau đó chọn thủ công loại mã vạch. \nTạo tập tin này bằng cách vào tài khoản FidMe, chọn Data Protection, rồi bấm Extract my data."
+    },
+    {
+      "name": "action_add",
+      "value": "Thêm"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Cập nhật giá trị cho mã vạch chứ?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Xóa thẻ"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Tăng thời gian tắt màng hình khi đang xem thẻ"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Ảnh con"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Xóa nhóm?"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Đánh giá ứng dụng"
+    },
+    {
+      "name": "credits",
+      "value": "Ghi nhận"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "và sử dụng dữ liệu"
+    },
+    {
+      "name": "show_validity",
+      "value": "Hiển thị tính hợp lệ"
+    },
+    {
+      "name": "source_repository",
+      "value": "Kho lưu trữ nguồn"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Chuyển sang hình ảnh phía sau"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Chuyển sang hình ảnh phía trước"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Không thể truy xuất tệp hình ảnh"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Được thực hiện bởi: %s"
+    },
+    {
+      "name": "app_license",
+      "value": "Phần mềm miễn phí có bản quyền theo giấy phép GPLv3+"
+    },
+    {
+      "name": "continue_",
+      "value": "Tiếp tục"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Nên quét"
+    },
+    {
+      "name": "spend",
+      "value": "Tiêu"
+    },
+    {
+      "name": "receive",
+      "value": "Nhận được"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Số tiền không hợp lệ"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Đối với một số thẻ, giá trị mã vạch khác với số ghi trên thẻ. Vì lý do này, việc nhập mã vạch theo cách thủ công không phải lúc nào cũng hiệu quả. Thay vào đó, bạn nên quét mã vạch bằng máy ảnh của mình. Bạn vẫn muốn tiếp tục chứ?"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Chọn tệp PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Không thể đọc tập tin"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Page %d"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Bạn muốn sử dụng mã vạch nào được tìm thấy?"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Không thể tìm thấy trình quản lý tập tin được hỗ trợ"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Có vẻ như thiết bị của bạn không có camera. Nếu có, hãy thử khởi động lại thiết bị. Nếu không, hãy sử dụng nút Tùy chọn khác bên dưới để thêm mã vạch theo cách khác."
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Sử dụng hình ảnh phía trước"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Sử dụng hình ảnh phía sau"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Đã huỷ nhập"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Đã hủy xuất"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Thay đổi thẻ bằng cách sử dụng phím âm lượng"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Sử dụng phím âm lượng để thay đổi thẻ được hiển thị"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Tổng quan thẻ"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Cột trong chế độ dọc"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Cột trong chế độ ngang"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Tự động"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Có hiệu lực từ"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Chọn tập tin Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Tập tin này không được hỗ trợ"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Có lỗi xảy ra"
+    },
+    {
+      "name": "width",
+      "value": "Chiều rộng"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Đặt chiều rộng mã vạch"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Danh sách thẻ"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Sau khi được nhập vào Catima, thẻ hội viên của bạn sẽ xuất hiện ở đây. Hãy đảm bảo tất cả các thẻ không ở trạng thái đã lưu trữ."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Thẻ %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Thẻ %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Vui lòng không quay thiết bị, thao tác này sẽ huỷ hành động"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Rất tiếc, %s đã bị lỗi. Vui lòng giúp chúng tôi sửa vấn đề này bằng cách gửi báo cáo lỗi."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Nếu được, bạn vui lòng mô tả rõ hơn về thao tác đã thực hiện tại đây:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Báo cáo lỗi %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Yêu cầu gửi báo cáo lỗi"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Khi nhấn cho phép, bạn sẽ được yêu cầu gửi báo cáo khi lỗi xảy ra. Báo cáo lỗi sẽ không bao giờ được tự động gửi đi."
+    },
+    {
+      "name": "copy_value",
+      "value": "Sao chép giá trị"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Sao chép vào bộ nhớ tạm"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Không tìm thấy giá trị"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Mã hoá mã vạch"
+    },
+    {
+      "name": "back",
+      "value": "Quay lại"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Tạm dừng NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Tạm dừng NFC để tránh tự động kích hoạt thanh toán NFC khi đang xem một thẻ"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "Đã tạm dừng NFC"
+    },
+    {
+      "name": "change_settings",
+      "value": "Thay đổi cài đặt"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Không thể tạm dừng NFC"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Đã thêm gần đây nhất"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Phóng ảnh mặt trước"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Phóng ảnh mặt sau"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Hiện ID của thẻ"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Mở trong thư viện ảnh"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Đồng bộ với Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Cho phép ứng dụng hỗ trợ Wear OS đọc thẻ của bạn qua Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima cần quyền bạn đã từ chối cấp để đồng bộ với đồng hồ thông minh Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Các thiết bị Wear OS được cho phép"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Quản lý các thiết bị được phép đồng bộ qua Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Không có thiết bị được cho phép"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Các thiết bị Wear OS bị chặn"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Quản lý các thiết bị Wear OS bị chặn"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Không có thiết bị đã chặn"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Xoá thiết bị?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Xoá %1$s khỏi Catima? Thiết bị sẽ không thể đồng bộ các thẻ của bạn nữa."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Xoá %1$s khỏi danh sách chặn? Thiết bị có thể yêu cầu lại quyền truy cập."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Xoá"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Chạm một thiết bị để xoá."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Ghép đôi thiết bị Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Thiết bị Wear OS muốn đồng bộ"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Cho phép %1$s truy cập thẻ của bạn?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Cho phép"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Chặn"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s đã được cho phép đồng bộ."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s đã bị chặn."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Yêu cầu xác thực mới từ %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Thiết bị này đã được xác thực trước đây nhưng hiện đang hiển thị một mã nhận dạng khác. Tình trạng này xảy ra khi ứng dụng Wear OS được cài đặt lại hoặc dữ liệu của ứng dụng bị xóa. Đây cũng có thể là dấu hiệu của một nỗ lực giả mạo địa chỉ MAC Bluetooth.\n\nChỉ chấp nhận nếu bạn vừa cài đặt lại ứng dụng Catima Wear OS trên đồng hồ này."
+    },
+    {
+      "name": "open_settings",
+      "value": "Mở cài đặt"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Ứng dụng đồng hành Wear OS"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Đồng bộ Catima Wear OS đang bật"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Hỗ trợ đồng hồ thông minh"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Khởi động dịch vụ đồng bộ Wear OS thất bại"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Lỗi nghiêm trọng đồng bộ Wear OS"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android chặn khởi động dịch vụ Wear OS"
+    },
+    {
+      "name": "view_more",
+      "value": "Xem thêm"
+    }
+  ]
+}

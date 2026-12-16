@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kort"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kort"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d valgt"
+        },
+        {
+          "quantity": "other",
+          "value": "%d valgt"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Slette dette %d kortet for godt?"
+        },
+        {
+          "quantity": "other",
+          "value": "Slette disse %d kortene for godt?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Slett %d kort"
+        },
+        {
+          "quantity": "other",
+          "value": "Slett %d kort"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s poeng"
+        },
+        {
+          "quantity": "other",
+          "value": "%s poeng"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kort (%2$d arkivert)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kort (%2$d arkivert)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d tillatt enhet"
+        },
+        {
+          "quantity": "other",
+          "value": "%d tillatte enheter"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d blokkert enhet"
+        },
+        {
+          "quantity": "other",
+          "value": "%d blokkerte enheter"
+        }
+      ]
+    }
+  ]
+}

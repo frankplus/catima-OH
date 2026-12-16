@@ -1,0 +1,304 @@
+{
+  "string": [
+    {
+      "name": "noCardExistsError",
+      "value": "ते कार्ड सापडले नाही"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "बारकोड %s चित्र"
+    },
+    {
+      "name": "save",
+      "value": "सेव्ह करा"
+    },
+    {
+      "name": "storeName",
+      "value": "नाव"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "कॅमेरा ऍक्सेस करू शकले नाही"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "\"import URI \",parse करू शकले नाही"
+    },
+    {
+      "name": "exporting",
+      "value": "निर्यात करत आहे…"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "बारकोड स्कॅन करण्यासाठी Catima ला कॅमेरा परमिशन हवी आहे. परमिशन देण्यासाठी येथे क्लिक करा."
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "फाईल सिस्टिम मधून आयात करा"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "कार्ड शॉर्टकट"
+    },
+    {
+      "name": "cardId",
+      "value": "कार्ड आयडी"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "तुमचा डेटा तुम्हाला हवी असलेली स्टोरेज लोकेशन मध्ये सेव्ह होईल."
+    },
+    {
+      "name": "importFailed",
+      "value": "आयात करता आले नाही"
+    },
+    {
+      "name": "edit",
+      "value": "एडीट"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "तुमची Catima कार्डे आणि त्याचे सर्व तपशील, नोट्स आणि प्रतिमांसह वाचा"
+    },
+    {
+      "name": "barcodeType",
+      "value": "बारकोड प्रकार"
+    },
+    {
+      "name": "noBarcode",
+      "value": "बारकोड न्हवे"
+    },
+    {
+      "name": "delete",
+      "value": "हटवा"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "हे कार्ड कायमचे हटवायचे?"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "आयात अयशस्वी झाले"
+    },
+    {
+      "name": "ok",
+      "value": "ठीक"
+    },
+    {
+      "name": "star",
+      "value": "आवडींमध्ये मध्ये ॲड करा"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "तुमच्‍या डेटाचा बॅकअप घेतल्याने दुसऱ्या डिव्हाइस ला पाठवण्याची सोय होऊ शकते."
+    },
+    {
+      "name": "importExport",
+      "value": "आयात/निर्यात"
+    },
+    {
+      "name": "importing",
+      "value": "आयात करत आहे…"
+    },
+    {
+      "name": "sendLabel",
+      "value": "पाठवा…"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "कार्ड जोडा"
+    },
+    {
+      "name": "exportFailed",
+      "value": "निर्यात करता आले नाही"
+    },
+    {
+      "name": "exportName",
+      "value": "निर्यात"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "कार्ड समाविष्ट करण्यासाठी + वरती क्लिक करा, अन्यथा इम्पोर्ट करण्या हेतू ⋮ वरती क्लिक करा."
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "कोणतेही परिणाम आढळले नाहीत.आणि एकदा सर्च करण्याचा प्रयत्न करा."
+    },
+    {
+      "name": "cancel",
+      "value": "रद्द करा"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "हे कृती/क्रिया करण्यासाठी कॅमेरा/फोटो परमिशन/परवानगी पाहिजे…"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "आयात केले"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "निर्यात केले"
+    },
+    {
+      "name": "confirm",
+      "value": "पुष्टी"
+    },
+    {
+      "name": "unstar",
+      "value": "आवडींमध्ये मधून काडून टाका"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "बारकोड स्कॅन करा"
+    },
+    {
+      "name": "action_search",
+      "value": "शोधणे"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "काही कार्डे तयार करा, आणि त्यांना गृप ला नियुक्त करा."
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catima कार्ड्स वाचा"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "हे कृती/क्रिया करण्यासाठी स्टोरेज परमिशन/परवानगी पाहिजे…"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "निर्यात अयशस्वी झाले"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "कार्ड संपादित करा"
+    },
+    {
+      "name": "app_name",
+      "value": "कटिमा"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "आधी कार्ड आड करा"
+    },
+    {
+      "name": "share",
+      "value": "शेअर"
+    },
+    {
+      "name": "note",
+      "value": "टिप्पणी"
+    },
+    {
+      "name": "action_add",
+      "value": "समाविष्ट"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "कार्ड हटवा"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "विषयक %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Version: %s"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Based on Loyalty Card Keychain\n\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os and contributors"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "सिस्टममधून आयात करण्यासाठी बॅकअप फाइल निवडा."
+    },
+    {
+      "name": "about",
+      "value": "विषयक"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "फाइल सिस्टम मधुन निवडा"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os and contributors"
+    },
+    {
+      "name": "app_license",
+      "value": "कॉपीलिफ्ट libre software, licensed GPLv3+"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "बारकोड निवडा"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Libre third-party libraries: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Libre third-party resources: %s"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "गडद"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "प्रणाली"
+    },
+    {
+      "name": "starImage",
+      "value": "आवड"
+    },
+    {
+      "name": "settings_theme",
+      "value": "थीम"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "उजळ"
+    },
+    {
+      "name": "settings",
+      "value": "सेटिंग्ज"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "लघुप्रतिमा"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "कार्ड पाहताना स्क्रीन टाइमआउट बंद करते"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "स्क्रीन उजळवा"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "काही स्कॅनर्सना काम करण्यासाठी आवश्यक"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "स्क्रीन चालू ठेवा"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "स्क्रीन लॉक प्रतिबंधित करा"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "कार्ड पाहताना स्क्रीन लॉक बंद करते"
+    }
+  ]
+}

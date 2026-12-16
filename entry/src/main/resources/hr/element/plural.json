@@ -1,0 +1,106 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kartica"
+        },
+        {
+          "quantity": "few",
+          "value": "%d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartica"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d odabrana"
+        },
+        {
+          "quantity": "few",
+          "value": "%d odabrane"
+        },
+        {
+          "quantity": "other",
+          "value": "%d odabranih"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s bod"
+        },
+        {
+          "quantity": "few",
+          "value": "%s boda"
+        },
+        {
+          "quantity": "other",
+          "value": "%s bodova"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kartica (%2$d je arhivirana)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d kartice (%2$d su arhivirane)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kartica (%2$d je arhivirano)"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Izbriši %d karticu"
+        },
+        {
+          "quantity": "few",
+          "value": "Izbriši %d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "Izbriši %d kartica"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Izbrisati ovu %d karticu zauvijek?"
+        },
+        {
+          "quantity": "few",
+          "value": "Izbrisati ove %d kartice zauvijek?"
+        },
+        {
+          "quantity": "other",
+          "value": "Izbrisati ovih %d kartica zauvijek?"
+        }
+      ]
+    }
+  ]
+}

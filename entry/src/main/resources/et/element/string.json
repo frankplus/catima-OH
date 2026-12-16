@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Lisa"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Lisa mõned kaardid ja siis jaga nad gruppidesse"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Tulemusi pole. Palun proovi muuta otsingut."
+    },
+    {
+      "name": "storeName",
+      "value": "Nimi"
+    },
+    {
+      "name": "note",
+      "value": "Märkus"
+    },
+    {
+      "name": "cardId",
+      "value": "Kaardi tunnus"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Triipkoodi tüüp"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Triipkood puudub"
+    },
+    {
+      "name": "star",
+      "value": "Lisa lemmikuks"
+    },
+    {
+      "name": "edit",
+      "value": "Muuda"
+    },
+    {
+      "name": "delete",
+      "value": "Kustuta"
+    },
+    {
+      "name": "confirm",
+      "value": "Kinnita"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Kas kustutame selle kaardi jäädavalt?"
+    },
+    {
+      "name": "ok",
+      "value": "Sobib"
+    },
+    {
+      "name": "share",
+      "value": "Jaga"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Saada…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Muuda kaarti"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Lisa kaart"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skaneeri triipkoodi"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Kaardi lisamiseks klõpsi + pluss nuppu või impordi ⋮ikooniga menüüst"
+    },
+    {
+      "name": "action_search",
+      "value": "Otsi"
+    },
+    {
+      "name": "unstar",
+      "value": "Eemalda lemmikute hulgast"
+    },
+    {
+      "name": "cancel",
+      "value": "Katkesta"
+    },
+    {
+      "name": "save",
+      "value": "Salvesta"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Kustuta kaart"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Autoriõigused © 2019–%d Sylvia van Os ja kaasautorid"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Põhineb sarnasel rakendusel Loyalty Card Keychain\n\nautoriõigused © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Vali triipkood"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Hele kujundus"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tume kujundus"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Pisipilt"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Kujundus"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Tee ekraan eredamaks"
+    },
+    {
+      "name": "app_license",
+      "value": "Copyleft-tüüpi autoriõiguste alusel loodud avatud lähtekoodiga tarkvara, mis on avaldatud GPLv3+ all"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Hoia ekraan sisselülitatuna"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kaardi kiirviide"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Esmalt lisa kaart"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Kaardi %s tiipkood"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Seda kaarti ei leidu"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Importimise aadressi töötlemine ei õnnestunud"
+    },
+    {
+      "name": "importExport",
+      "value": "Import/eksport"
+    },
+    {
+      "name": "exportName",
+      "value": "Ekspordi"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Andmete varundamine võimaldab sul neid tõsta mõnda teise seadmesse"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Imporditud"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Import ei õnnestunud"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Eksporditud"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Eksportimine ei õnnestunud"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Eksportimist ei õnnestunud teha"
+    },
+    {
+      "name": "importing",
+      "value": "Impordime…"
+    },
+    {
+      "name": "exporting",
+      "value": "Ekspordime…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Selle tegevuse jaoks on vajalikud õigused andmekandalt lugemiseks…"
+    },
+    {
+      "name": "importFailed",
+      "value": "Importimist ei õnnestunud teha"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Selle tegevuse jaoks on vajalikud õigused kaamera kasutamiseks…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Loe Catima kaarte"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "loe kõiki oma Catima kaarte koos nende üksikasjadega, sealhulgas märkuste ja piltidega"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Puudub ligipääs kaamerale"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Triipkoodide skaneerimiseks vajab Catima õigust asutada kaamerat. Õiguste andmiseks klõpsi siin."
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Andmed salvestame sinu valitud asukohta"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Impordi failisüsteemist"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Vali vajalik impordifail failisüsteemist"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Vali failisüsteemist"
+    },
+    {
+      "name": "about",
+      "value": "Rakenduse teave"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Autoriõigused © Sylvia van Os ja kaasautorid"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Teave %s kohta"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versioon: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Kolmandate osapoolte teegid: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Kolmandate osapoolte materjalid: %s"
+    },
+    {
+      "name": "starImage",
+      "value": "Lemmikut märkiv täht"
+    },
+    {
+      "name": "settings",
+      "value": "Seadistused"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Süsteemi kujundus"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "See on vajalik mõnede skännerite toimimiseks"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Aegus: %s"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Selle valiku sisselülitamisel lubad Gadgetbridge'i abil sünkroonida kaarte toetatud nutikelladesse"
+    },
+    {
+      "name": "noGroups",
+      "value": "Kui soovid sarnaseid kaarte omavahel liigitada, siis + pluss nupuga lisa kaardigruppe"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Kaardigrupi nimi ei saa jääda tühjaks"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupid: %s"
+    },
+    {
+      "name": "moveUp",
+      "value": "Liiguta ülespoole"
+    },
+    {
+      "name": "moveDown",
+      "value": "Liiguta allapoole"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Kas väljume ilma salvestamata?"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Vali aegumise kuupäev"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Välju"
+    },
+    {
+      "name": "addManually",
+      "value": "Sisesta triipkood käsitsi"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Vali galeriist pilt"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Maksejääk: %s"
+    },
+    {
+      "name": "card",
+      "value": "Kaart"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Muuda triipkoodi"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Aegumise kuupäev"
+    },
+    {
+      "name": "never",
+      "value": "Mitte kunagi"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Näita teavet"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Importimiseks vali Loyalty Card Keychaini ekspordifail. \nSellise faili saad teha rakendusest Loyalty Card Keychain valides menüüst Import/Eksport valiku Eksport."
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Sellist triipkoodi tüüpi pole veel võimalik kuvada, aga mõnes hilisemas rakenduse versioonis võib see võimalik olla."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Väärtus ei sobi selle triipkoodi tüübiga"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Sisesta salasõna"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Kas uuendame triipkoodi väärtust?"
+    },
+    {
+      "name": "yes",
+      "value": "Jah"
+    },
+    {
+      "name": "no",
+      "value": "Ei"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Viimati kasutatud"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Aegumine"
+    },
+    {
+      "name": "reverse",
+      "value": "…tagurpidi järjekorras"
+    },
+    {
+      "name": "sort_by",
+      "value": "Järjestuse alus"
+    },
+    {
+      "name": "version_history",
+      "value": "Versioonide ajalugu"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Aita seda rakendust tõlkida"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHubis"
+    },
+    {
+      "name": "license",
+      "value": "Litsents"
+    },
+    {
+      "name": "source_repository",
+      "value": "Lähtekoodi hoidla"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "ja andmekasutus"
+    },
+    {
+      "name": "options",
+      "value": "Valikud"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Hinda seda rakendust"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Play rakendustepoes"
+    },
+    {
+      "name": "report_error",
+      "value": "Teata vigadest"
+    },
+    {
+      "name": "translate_platform",
+      "value": "tõlkerakenduses Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Vali kaart"
+    },
+    {
+      "name": "starred",
+      "value": "Tähekesega märgitud"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Ma soovin sinuga jagada mõnda oma kliendikaarti"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Pikenda kaardi vaatamise ajal ekraani väljalülitamise viiteaega"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Kuva lukustusvaate kohal"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Lülita kaardi vaatamise ajaks ekraanilukustus välja"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Sünkrooni Gadgetbridge'iga"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Andmed on imporditud"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Andmed on eksporditud"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Sisesta kaardigrupi nimi"
+    },
+    {
+      "name": "groups",
+      "value": "Grupid"
+    },
+    {
+      "name": "group_edit",
+      "value": "Muuda gruppi"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "See grupp on tühi"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Selline kaardigrupi nimi on juba kasutusel"
+    },
+    {
+      "name": "group_updated",
+      "value": "Kaardigrupp on uuendatud"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Kas kustutame grupi?"
+    },
+    {
+      "name": "all",
+      "value": "Kõik"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Failihalduri avamine ei õnnestunud"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Ma soovin sinuga jagada ühte oma kliendikaarti"
+    },
+    {
+      "name": "editGroup",
+      "value": "Grupp on muutmisel: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Aegub: %s"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Tõsta triipkood ekraani ülaossa"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Ühtegi triipkoodi ei leidunud"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Pildi lugemine ei õnnestunud"
+    },
+    {
+      "name": "balance",
+      "value": "Maksejääk"
+    },
+    {
+      "name": "currency",
+      "value": "Valuuta"
+    },
+    {
+      "name": "points",
+      "value": "Punkte"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Vigane maksejääk"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Andmekaitsepõhimõtted"
+    },
+    {
+      "name": "accept",
+      "value": "Nõustu"
+    },
+    {
+      "name": "importCatima",
+      "value": "Impordi Catima varukoopiast"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Importimiseks vali varem tehtud Catima ekspordifail. \nSellise faili saad luua mõnes teises seadmes olevast Catima rakendusest Import/Eksport menüüst valikust Eksport."
+    },
+    {
+      "name": "importFidme",
+      "value": "Impordi FidMe varukoopiast"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Importimiseks vali fail, mille oled FidMe rakendusest eksportinud. Peale importi määra triipkoodi tüübid käsistsi. \nSellise faili loomiseks vali oma FidMe profiilist eelistuse Andmekaitse-Paki lahti."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Impordi rakendusest Loyalty Card Keychain"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importimise valikud"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Impordi rakendusest Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Importimiseks vali oma Voucher Vaulti ekspordifail. \nSellise faili saad teha rakenduses Voucher Vault menüüvalikust Eksport."
+    },
+    {
+      "name": "barcodeId",
+      "value": "Triipkoodi väärtus"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Sama, kui ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Sisesta triipkoodi väärtus"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Esikülje pilt"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Tagakülje pilt"
+    },
+    {
+      "name": "photos",
+      "value": "Fotod"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Halda esikülje pilti"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Halda tagakülje pilti"
+    },
+    {
+      "name": "removeImage",
+      "value": "Eemalda pilt"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Pildista"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Sa muutsid ID väärtust? Kas sa soovid ka triipkoodiväärtuse vastavalt uuendada?"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Sinu eksporditavate andmete turvamiseks palun sisesta salasõna (kui soovid seda)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Sisesta salasõna"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Jagatava võrguaadressi loomine ei õnnestunud"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Lülita taskulamp sisse"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Lülita taskulamp välja"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Keel"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Süsimust taust tumeda kujunduse puhul"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "OLED-ekraani puhul võimaldab see akukasutust vähendada"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Süsteemi keel"
+    },
+    {
+      "name": "selectColor",
+      "value": "Vali värv"
+    },
+    {
+      "name": "setIcon",
+      "value": "Lisa pisipilt"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Seda rakendust on aidanud teha: %s"
+    },
+    {
+      "name": "sort",
+      "value": "Järjesta"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Uuenda maksejääki"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Pildifaili laadimine ei õnnestunud"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nimi"
+    },
+    {
+      "name": "importCards",
+      "value": "Impordi kaardid"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Kui palju sa kulutasid või teenisid?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Sisesta summa"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Praegune maksejääk: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Uus maksejääk: %s"
+    },
+    {
+      "name": "show_balance",
+      "value": "Näita maksejääki"
+    },
+    {
+      "name": "credits",
+      "value": "Tänuavaldused"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Kasutajatoe päringusse palun lisa alljärgnev teave:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Tee koopia"
+    },
+    {
+      "name": "archive",
+      "value": "Arhiveeri"
+    },
+    {
+      "name": "unarchive",
+      "value": "Eemalda arhiivist"
+    },
+    {
+      "name": "archived",
+      "value": "Kaart on arhiveeritud"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kaart on arhiivist eemaldatud"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Ei õnnestunud leida toetatud pildivalijat"
+    },
+    {
+      "name": "previousCard",
+      "value": "Eelmine"
+    },
+    {
+      "name": "nextCard",
+      "value": "Järgmine"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Esmalt paigalda veebibrauser"
+    },
+    {
+      "name": "welcome",
+      "value": "Tere tulemast kasutama kliendikaartide haldurit Catima"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Kehtib alates"
+    },
+    {
+      "name": "anyDate",
+      "value": "Ükspuha, mis kuupäev"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Vali korrektne kehtivuse alguse kuupäev"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Kehtib alates: %s"
+    },
+    {
+      "name": "height",
+      "value": "Kõrgus"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Vaata esikülje pilti"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Vaata tagakülje pilti"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Vaata triipkoodi"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Määra triipkoodi kõrgus"
+    },
+    {
+      "name": "donate",
+      "value": "Toeta rahaliselt"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Pisipildi muutmiseks vajuta pikalt"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Näita pisipildi all nime"
+    },
+    {
+      "name": "show_note",
+      "value": "Näita märkust"
+    },
+    {
+      "name": "show_validity",
+      "value": "Näita kehtivust"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Sinu nutiseadmed ei tundu olema kaamerat. Kui ta siiski on olemas, siis esmalt proovi, kas taaskäivitamine aitab. Lisaks võid nupust „Veel“ leida muid valikuid triipkoodi lisamiseks."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Lisavalikud"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Import on katkestatud"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Vahekaartide vaade"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Üldised seadistused"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privaatsus"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Ekraani valikud"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Näita arhiveeritud kaarte"
+    },
+    {
+      "name": "view_online",
+      "value": "Vaata võrgus"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Lisa ilma triipkoodita kaart"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Sisesta kaardil kuvatav tunnusnumber või -tekst"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kaardi tunnus ei tohi olla tühi"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Lisa kaart mõnel muul viisil"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Väli ei tohi olla tühi"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Sisesta sinu kaardil kuvatav tunnusnumber või -tekst ja klõpsi triipkoodi, millelaadset kuvatakse kaardil."
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Soovitame, et skaneerid triipkoodi"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Mõnede poodide ja äride puhul triipkoodi väärtus erineb kaardile kirjutatud numbrist. Seetõttu ei pruugi triipkoodi käsitsi lisamine alati toimida. Me soovitame, et pigem skaneerid triipkoodi kaameraga. Kas sa siiski soovid jätkata?"
+    },
+    {
+      "name": "continue_",
+      "value": "Jätka"
+    },
+    {
+      "name": "spend",
+      "value": "Kuluta"
+    },
+    {
+      "name": "receive",
+      "value": "Võta vastu"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Vigane summa"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Vali PDF-fail"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Faili lugemine ei õnnestunud"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Ei õnnestunud leida toetatud failihaldurit"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Missugust leitud triipkoodidest soovid kasutada?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "%d. leht"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Eksport on tühistatud"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Kasuta esikülje pilti"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Kasuta tagakülje pilti"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Vaheta kaarte helivaljuse nuppudega"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Vaheta kuvatavaid vahekaarte helivaljuse nuppudega"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kaartide ülevaade"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Veerge rõhtvaates"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automaatne"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Veerge püstvaates"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Tekkis viga"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "See fail pole toetatud"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Vali Passbooki fail (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Kehtib alates"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Määratle triipkoodi laius"
+    },
+    {
+      "name": "width",
+      "value": "Laius"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kaartide loend"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Kui lisad Catimasse kliendikaarte, siis saavad nad olema nähtavad siin. Kui sul on kaardid lisatud, siis palun kontrolli, et nad kõik poleks arhiveeritud."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Kaart: %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Kaart: %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Palun ära pööra nutiseadet - see katkestab tegevuse"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Vabandus, aga %s on kokku jooksnud. Kui saadad meile veakirjelduse, siis aitad seda viga parandada."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Kui vähegi võimalik, siis palun kirjelda, mida sa antud hetkel tegid:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Kokkujooksmise aruanne: %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Küsi luba kokkujooksmiste aruannete saatmiseks"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Kui eelistus on kasutusel, siis rakendus küsib sinult luba veateate saatmiseks. Seda ei tehta iialgi automaatselt."
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopeeri väärtus"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Kopeeritud lõikelauale"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Ühtegi väärtust ei leidu"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Triipkoodi kodeerimine"
+    },
+    {
+      "name": "back",
+      "value": "Tagasi"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Peata lähiväljaside (NFC)"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "Lähiväljaside (NFC) on peatatud"
+    },
+    {
+      "name": "change_settings",
+      "value": "Muuda seadistusi"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Vältimaks, et lähiväljaside (NFC) abil toimiv makseliides käivitub, lülitatakse kaardi vaatamisel lähiväljaside (NFC) välja"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Lähiväljaside (NFC) peatamine ei õnnestunud"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Viimasena lisatud"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Suumi esikaane pilti"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Suumi tagakaane pilti"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Näita kaardi tunnust"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Ava pildigaleriis"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Sünkrooni Wear OS-iga"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Lubatud Wear OS-i seadmed"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Halda seadmeid, mis võivad Bluetoothi abil kaarte sünkroonida"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Võimaldab Wear OS-i kaasrakendusel lugeda sinu kaarte Bluetoothi abil"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima sinu Wear OS-i põhise nutikellaga sünkroonimiseks sinu luba"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Ühtegi lubatud seadet pole"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Blokeeritud Wear OS-i seadmed"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Halda blokeeritud Wear OS-i seadmeid"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Ühtegi blokeeritud seadet pole"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Kas eemaldad seadme?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Kas eemaldad %1$s seadme Catimast? Peale seda pole enam sinu kaarte võimalik sinna sünkroonida."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Kas eemaldad %1$s seadme blokeeritud seadmete loendist? Peale seda saab ta uuesti küsida ligipääsuõigusi."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Eemalda"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Seadme eemaldamiseks klõpsa temal."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Paardumine Wear OS-i seadmega"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS-i seade soovib sünkroonida"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Kas lubad %1$s seadmele ligipääsu sinu kaartidele?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Luba"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Blokeeri"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s võib nüüd sünkroonida."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s on nüüd blokeeritud."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Uus autentimispäring %1$s seadmest"
+    },
+    {
+      "name": "open_settings",
+      "value": "Ava seadistused"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS-i kaaslasrakendus"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS-i sünkroonimine on aktiivne"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Nutikellade tugi"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Wear OS-i sünkroonimisteenuse käivitamine ei õnnestunud"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Kriitiline viga Wear OS-iga sünkroonimisel"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "See seade oli varem autoriseeritud, kuid esitab nüüd päringutele teise tunnusloa. See juhtub siis, kui Wear OS-i rakendus on uuesti paigaldatud või selle andmed on kustutatud. See võib viidata ka Bluetoothi MAC-aadressi võltsimise katsele.\n\nNõustu sellega ainult juhul, kui oled hiljuti sellele kellale Catima Wear OS-i rakenduse uuesti paigaldanud."
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android blokeeris Wear OS-i teenuse käivitamise"
+    },
+    {
+      "name": "view_more",
+      "value": "Vaata veel"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ"
+        },
+        {
+          "quantity": "other",
+          "value": "%d ಆಯ್ಕೆಮಾಡಲಾಗಿದೆ"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d \\u0020ಕಾರ್ಡನ್ನು ಅಳಿಸಿ"
+        },
+        {
+          "quantity": "other",
+          "value": "%d \\u0020ಕಾರ್ಡುಗಳನ್ನು ಅಳಿಸಿ"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d ಈ ಕಾರ್ಡ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುವುದೇ?"
+        },
+        {
+          "quantity": "other",
+          "value": "%d ಈ ಕಾರ್ಡ್ಗಳನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುವುದೇ?"
+        }
+      ]
+    }
+  ]
+}

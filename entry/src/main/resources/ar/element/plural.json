@@ -1,0 +1,207 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%d محددة"
+        },
+        {
+          "quantity": "one",
+          "value": "%d محددة"
+        },
+        {
+          "quantity": "two",
+          "value": "%d محددتين"
+        },
+        {
+          "quantity": "few",
+          "value": "%d محددة"
+        },
+        {
+          "quantity": "many",
+          "value": "%d محددة"
+        },
+        {
+          "quantity": "other",
+          "value": "%d محددة"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%1$d بطاقة ( %2$d مؤرشفة)"
+        },
+        {
+          "quantity": "one",
+          "value": "%1$d بطاقة ( %2$d مؤرشفة)"
+        },
+        {
+          "quantity": "two",
+          "value": "%1$d بطاقة ( %2$d مؤرشفة)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d بطاقات ( %2$d مؤرشفة)"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d بطاقات ( %2$d مؤرشفة)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d بطاقات ( %2$d مؤرشفة)"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "حذف %d بطاقة"
+        },
+        {
+          "quantity": "one",
+          "value": "حذف %d بطاقة"
+        },
+        {
+          "quantity": "two",
+          "value": "حذف %d بطاقتَين"
+        },
+        {
+          "quantity": "few",
+          "value": "حذف %d من البطاقات"
+        },
+        {
+          "quantity": "many",
+          "value": "حذف %d من البطاقات"
+        },
+        {
+          "quantity": "other",
+          "value": "حذف %d من البطاقات"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "حذف هذه %d البطاقة نهائيًا؟"
+        },
+        {
+          "quantity": "one",
+          "value": "حذف هذه %d البطاقة نهائيًا؟"
+        },
+        {
+          "quantity": "two",
+          "value": "حذف هذه %d البطاقتين نهائيًا؟"
+        },
+        {
+          "quantity": "few",
+          "value": "هل ترغب في حذف هذه البطاقات الـ %d نهائيًّا؟"
+        },
+        {
+          "quantity": "many",
+          "value": "هل ترغب في حذف هذه البطاقات الـ %d نهائيًّا؟"
+        },
+        {
+          "quantity": "other",
+          "value": "هل ترغب في حذف هذه البطاقات الـ %d نهائيًا؟"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%d بطاقة"
+        },
+        {
+          "quantity": "one",
+          "value": "%d بطاقة"
+        },
+        {
+          "quantity": "two",
+          "value": "%d بطاقة"
+        },
+        {
+          "quantity": "few",
+          "value": "%d بطاقات"
+        },
+        {
+          "quantity": "many",
+          "value": "%d بطاقات"
+        },
+        {
+          "quantity": "other",
+          "value": "%d بطاقات"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%s نقطة"
+        },
+        {
+          "quantity": "one",
+          "value": "%s نقطة"
+        },
+        {
+          "quantity": "two",
+          "value": "%s نقطة"
+        },
+        {
+          "quantity": "few",
+          "value": "%s نقطات"
+        },
+        {
+          "quantity": "many",
+          "value": "%s نقطات"
+        },
+        {
+          "quantity": "other",
+          "value": "%s نقطات"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "zero",
+          "value": "%d جهاز مسموح"
+        },
+        {
+          "quantity": "one",
+          "value": "%d جهاز مسموح"
+        },
+        {
+          "quantity": "two",
+          "value": "%d جهازان مسموحان"
+        },
+        {
+          "quantity": "few",
+          "value": "%d أجهزة مسموحة"
+        },
+        {
+          "quantity": "many",
+          "value": "%d أجهزة مسموحة"
+        },
+        {
+          "quantity": "other",
+          "value": "%d جهاز مسموح"
+        }
+      ]
+    }
+  ]
+}

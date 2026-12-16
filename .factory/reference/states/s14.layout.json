@@ -1,0 +1,209 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0648,
+     0.2825,
+     0.9352,
+     0.7442
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0648,
+     0.2825,
+     0.9352,
+     0.7442
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0648,
+     0.2825,
+     0.9352,
+     0.7442
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0648,
+     0.2825,
+     0.9352,
+     0.3458
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0648,
+     0.2825,
+     0.9352,
+     0.3283
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Columns in landscape mode",
+    "b": [
+     0.1231,
+     0.3021,
+     0.6741,
+     0.3283
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0648,
+     0.3283,
+     0.9352,
+     0.3458
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0648,
+     0.3458,
+     0.9352,
+     0.6608
+    ]
+   },
+   {
+    "type": "ListView",
+    "id": "select_dialog_listview",
+    "b": [
+     0.0648,
+     0.3458,
+     0.9352,
+     0.6608
+    ]
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Automatic",
+    "checked": true,
+    "b": [
+     0.0648,
+     0.3458,
+     0.9352,
+     0.3983
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "3",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.3983,
+     0.9352,
+     0.4508
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "4",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.4508,
+     0.9352,
+     0.5033
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "5",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.5033,
+     0.9352,
+     0.5558
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "6",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.5558,
+     0.9352,
+     0.6083
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "7",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.6083,
+     0.9352,
+     0.6608
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0648,
+     0.6608,
+     0.9352,
+     0.7442
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.7111,
+     0.6763,
+     0.8769,
+     0.7288
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0648,
+     0.3567,
+     0.9352,
+     0.67
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0648,
+     0.3567,
+     0.9352,
+     0.67
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0648,
+     0.3567,
+     0.9352,
+     0.67
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0648,
+     0.3567,
+     0.9352,
+     0.4292
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0648,
+     0.3567,
+     0.9352,
+     0.4117
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Theme",
+    "b": [
+     0.1231,
+     0.3762,
+     0.3028,
+     0.4117
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0648,
+     0.4117,
+     0.9352,
+     0.4292
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0648,
+     0.4292,
+     0.9352,
+     0.5867
+    ]
+   },
+   {
+    "type": "ListView",
+    "id": "select_dialog_listview",
+    "b": [
+     0.0648,
+     0.4292,
+     0.9352,
+     0.5867
+    ]
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "System",
+    "checked": true,
+    "b": [
+     0.0648,
+     0.4292,
+     0.9352,
+     0.4817
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Light",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.4817,
+     0.9352,
+     0.5342
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Dark",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.5342,
+     0.9352,
+     0.5867
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0648,
+     0.5867,
+     0.9352,
+     0.67
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.7111,
+     0.6021,
+     0.8769,
+     0.6546
+    ]
+   }
+  ]
+ }
+}

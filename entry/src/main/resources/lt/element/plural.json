@@ -1,0 +1,106 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kortelę"
+        },
+        {
+          "quantity": "few",
+          "value": "%d kortelės"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kortelių"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Pasirinkta: %d kortelė"
+        },
+        {
+          "quantity": "few",
+          "value": "Pasirinktos: %d kortelės"
+        },
+        {
+          "quantity": "other",
+          "value": "Pasirinkta: %d kortelių"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Ištrinti šią %d kortelę visam laikui?"
+        },
+        {
+          "quantity": "few",
+          "value": "Ištrinti šias %d korteles visam laikui?"
+        },
+        {
+          "quantity": "other",
+          "value": "Ištrinti šias %d kortelių visam laikui?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Ištrinti %d kortelę"
+        },
+        {
+          "quantity": "few",
+          "value": "Ištrinti %d korteles"
+        },
+        {
+          "quantity": "other",
+          "value": "Ištrinti %d kortelių"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kortelė ( archyvuota)%2$d"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d kortelės ( archyvuotos)%2$d"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kortelių ( archyvuotų)%2$d"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s taškas"
+        },
+        {
+          "quantity": "few",
+          "value": "%s taškai"
+        },
+        {
+          "quantity": "other",
+          "value": "%s taškų"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d valitud"
+        },
+        {
+          "quantity": "other",
+          "value": "%d valitud"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Kustuta %d kaart"
+        },
+        {
+          "quantity": "other",
+          "value": "Kustuta %d kaarti"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Kas kustutame %d kaardi jäädavalt?"
+        },
+        {
+          "quantity": "other",
+          "value": "Kas kustutame %d kaarti jäädavalt?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kaart (%2$d arhiveeritud)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kaarti (%2$d arhiveeritud)"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s punkt"
+        },
+        {
+          "quantity": "other",
+          "value": "%s punkti"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kaart"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kaarti"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d lubatud seade"
+        },
+        {
+          "quantity": "other",
+          "value": "%d lubatud seadet"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d blokeeritud seade"
+        },
+        {
+          "quantity": "other",
+          "value": "%d blokeeritud seadet"
+        }
+      ]
+    }
+  ]
+}

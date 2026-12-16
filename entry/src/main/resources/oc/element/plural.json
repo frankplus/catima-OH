@@ -1,0 +1,30 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Suprimir %d carta"
+        },
+        {
+          "quantity": "other",
+          "value": "Suprimir %d cartas"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d seleccionada"
+        },
+        {
+          "quantity": "other",
+          "value": "%d seleccionadas"
+        }
+      ]
+    }
+  ]
+}

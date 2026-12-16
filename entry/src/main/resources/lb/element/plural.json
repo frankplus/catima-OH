@@ -1,0 +1,17 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d Kaart"
+        },
+        {
+          "quantity": "other",
+          "value": "%d Netzwerkkarten"
+        }
+      ]
+    }
+  ]
+}

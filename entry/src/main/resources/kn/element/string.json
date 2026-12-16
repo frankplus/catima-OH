@@ -1,0 +1,244 @@
+{
+  "string": [
+    {
+      "name": "storeName",
+      "value": "ಹೆಸರು"
+    },
+    {
+      "name": "cardId",
+      "value": "ಕಾರ್ಡ್ ಐಡಿ"
+    },
+    {
+      "name": "barcodeType",
+      "value": "ಬಾರ್ಕೋಡ್ ಪ್ರಕಾರ"
+    },
+    {
+      "name": "noBarcode",
+      "value": "ಬಾರ್‌ಕೋಡ್ ಇಲ್ಲ"
+    },
+    {
+      "name": "sendLabel",
+      "value": "ಕಳುಹಿಸು…"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "ಕಾರ್ಡ್ ಸೇರಿಸಲು + ಪ್ಲಸ್ ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ ಅಥವಾ ⋮ ಮೆನುವಿನಿಂದ ಆಮದು ಮಾಡಿ."
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "ಯಾವುದೇ ಫಲಿತಾಂಶಗಳಿಲ್ಲ. ನಿಮ್ಮ ಹುಡುಕಾಟವನ್ನು ಬದಲಾಯಿಸಲು ಪ್ರಯತ್ನಿಸಿ."
+    },
+    {
+      "name": "cancel",
+      "value": "ರದ್ದುಮಾಡಿ"
+    },
+    {
+      "name": "action_search",
+      "value": "ಹುಡುಕಿ"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "ಕೆಲವು ಕಾರ್ಡ್‌ಗಳನ್ನು ರಚಿಸಿ, ತದನಂತರ ಅವುಗಳನ್ನು ಇಲ್ಲಿ ಗುಂಪಿಗೆ ನಿಯೋಜಿಸಿ."
+    },
+    {
+      "name": "share",
+      "value": "ಹಂಚಿಕೊಳ್ಳಿ"
+    },
+    {
+      "name": "note",
+      "value": "ಸೂಚನೆ"
+    },
+    {
+      "name": "action_add",
+      "value": "ಸೇರಿಸಿ"
+    },
+    {
+      "name": "addFromImage",
+      "value": "ಗ್ಯಾಲರಿಯಿಂದ ಚಿತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+    },
+    {
+      "name": "balance",
+      "value": "ಸಮತೋಲನ"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "ಅಮಾನ್ಯ ಬ್ಯಾಲೆನ್ಸ್"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "ನಿಂದ ಡೇಟಾವನ್ನು ಆಮದು ಮಾಡಿ"
+    },
+    {
+      "name": "currency",
+      "value": "ಕರೆನ್ಸಿ"
+    },
+    {
+      "name": "action_display_options",
+      "value": "ಪ್ರದರ್ಶನ ಆಯ್ಕೆಗಳು"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "ಸ್ಕ್ಯಾನಿಂಗ್ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "ಕ್ಯಾಮರಾವನ್ನು ಪ್ರವೇಶಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+    },
+    {
+      "name": "addManually",
+      "value": "ಬಾರ್ಕೋಡ್ ಅನ್ನು ಹಸ್ತಚಾಲಿತವಾಗಿ ನಮೂದಿಸಿ"
+    },
+    {
+      "name": "card",
+      "value": "ಕಾರ್ಡ್"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "ಮುಕ್ತಾಯ ದಿನಾಂಕವನ್ನು ಆರಿಸಿ"
+    },
+    {
+      "name": "barcodeId",
+      "value": "ಬಾರ್ಕೋಡ್ ಮೌಲ್ಯ"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "ಹಿಂದಿನ ಚಿತ್ರ"
+    },
+    {
+      "name": "credits",
+      "value": "ಸಾಲಗಳು"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "ಮತ್ತು ಡೇಟಾ ಬಳಕೆ"
+    },
+    {
+      "name": "anyDate",
+      "value": "ಯಾವುದೇ ದಿನಾಂಕ"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ಕಾರ್ಡ್ ಐಡಿ ಖಾಲಿಯಾಗಿರಬಾರದು"
+    },
+    {
+      "name": "donate",
+      "value": "ದಾನ ಮಾಡಿ"
+    },
+    {
+      "name": "action_more_options",
+      "value": "ಹೆಚ್ಚಿನ ಆಯ್ಕೆಗಳು"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "ಬೇರೆ ರೀತಿಯಲ್ಲಿ ಕಾರ್ಡ್ ಸೇರಿಸಿ"
+    },
+    {
+      "name": "all",
+      "value": "ಎಲ್ಲವೂ"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "ದಿನಾಂಕದಿಂದ ಮಾನ್ಯವಾಗಿ ಆಯ್ಕೆಮಾಡಿ"
+    },
+    {
+      "name": "delete",
+      "value": "ಅಳಿಸಿ"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "ಕಾರ್ಡ್ ಶಾರ್ಟ್‌ಕಟ್"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "ಕಾರ್ಡ್ ಸೇರಿಸಿ"
+    },
+    {
+      "name": "about",
+      "value": "ಸುಮಾರು"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "ಈ ಕ್ರಿಯೆಗೆ ಕ್ಯಾಮರಾವನ್ನು ಪ್ರವೇಶಿಸಲು ಅನುಮತಿ ಅಗತ್ಯವಿದೆ…"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "ಅಮಾನ್ಯ ಮೊತ್ತ"
+    },
+    {
+      "name": "accept",
+      "value": "ಸ್ವೀಕರಿಸಿ"
+    },
+    {
+      "name": "confirm",
+      "value": "ದೃಢೀಕರಿಸಿ"
+    },
+    {
+      "name": "app_name",
+      "value": "ಕ್ಯಾಟಿಮಾ"
+    },
+    {
+      "name": "save",
+      "value": "ಉಳಿಸಿ"
+    },
+    {
+      "name": "edit",
+      "value": "ಸಂಪಾದಿಸಿ"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "ಕಾರ್ಡನ್ನು ಅಳಿಸಿ"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "ಈ ಕಾರ್ಡ್ ಅನ್ನು ಶಾಶ್ವತವಾಗಿ ಅಳಿಸುವುದೇ?"
+    },
+    {
+      "name": "ok",
+      "value": "ಸರಿ"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "ಕಾರ್ಡನ್ನು ಸಂಪಾದಿಸಿ"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "ಬಾರ್ ಕೋಡನ್ನು ಸ್ಕಾನ್ ಮಾಡಿ"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "ಮೊದಲು ಒಂದು ಕಾರ್ಡನ್ನು ಸೇರಿಸಿ"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s ಬಾರ್ಕೋಡ್ ನ ಚಿತ್ರವಾಗಿದೆ"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "ಆ ಕಾರ್ಡನ್ನು ಹುಡುಕಲಾಗಲಿಲ್ಲ"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "ಆಮದು ಆದ URI ಅನ್ನು ವಿಶ್ಲೇಷಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ"
+    },
+    {
+      "name": "importExport",
+      "value": "ಬೇರೆಡೆಯಿಂದ ತೆಗೆದುಕೊ / ಬೇರೆಡೆಗೆ ವರ್ಗಾಯಿಸು"
+    },
+    {
+      "name": "exportName",
+      "value": "ಬೇರೆಡೆಗೆ ಸಾಗಿಸು"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಬ್ಯಾಕಪ್ ಮಾಡುವುದರಿಂದ ಅದನ್ನು ಮತ್ತೊಂದು ಸಾಧನಕ್ಕೆ ಸಾಗಿಸಲು ಅನುಮತಿಸುತ್ತದೆ."
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "ಬೇರೆಡೆಯಿಂದ ತಂದಿರುವ"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "ತೆಗೆದುಕೊಂಡು ಬರಲು ವಿಫಲ"
+    }
+  ]
+}

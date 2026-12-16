@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "action_search",
+      "value": "Поиск"
+    },
+    {
+      "name": "action_add",
+      "value": "Добавить"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Нажмите кнопку \"+\" для добавления карты или используйте меню \"⋮\" для импортирования"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Ничего не найдено. Попробуйте изменить поисковый запрос."
+    },
+    {
+      "name": "storeName",
+      "value": "Название"
+    },
+    {
+      "name": "note",
+      "value": "Примечание"
+    },
+    {
+      "name": "cardId",
+      "value": "Номер карты"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Тип штрих-кода"
+    },
+    {
+      "name": "cancel",
+      "value": "Отмена"
+    },
+    {
+      "name": "save",
+      "value": "Сохранить"
+    },
+    {
+      "name": "edit",
+      "value": "Изменить"
+    },
+    {
+      "name": "delete",
+      "value": "Удалить"
+    },
+    {
+      "name": "confirm",
+      "value": "Подтвердить"
+    },
+    {
+      "name": "ok",
+      "value": "ОК"
+    },
+    {
+      "name": "share",
+      "value": "Переслать"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Отправить…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Изменить карту"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Добавить карту"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Сканировать штрих-код"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Ярлык карты"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Сначала добавьте карту"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Карта не найдена"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Невозможно разобрать импортируемый URI"
+    },
+    {
+      "name": "importExport",
+      "value": "Импорт/экспорт"
+    },
+    {
+      "name": "exportName",
+      "value": "Экспорт"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Резервное копирование данных позволяет перенести их на другое устройство"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Импортировано"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Импорт не выполнен"
+    },
+    {
+      "name": "importFailed",
+      "value": "Невозможно выполнить импорт"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Экспортировано"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Экспорт не выполнен"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Невозможно выполнить экспорт"
+    },
+    {
+      "name": "importing",
+      "value": "Импорт…"
+    },
+    {
+      "name": "exporting",
+      "value": "Экспорт…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Данные будут сохранены в выбранное место"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Импорт из файла"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Выберете файл в файловой системе"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Выбрать файл"
+    },
+    {
+      "name": "about",
+      "value": "О приложении"
+    },
+    {
+      "name": "app_license",
+      "value": "Авторское лево свободного программного обеспечения, лицензия GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "О приложении %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Версия: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Выбор штрих-кода"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Логотип"
+    },
+    {
+      "name": "settings",
+      "value": "Настройки"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Тема"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Системная"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Светлая"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Тёмная"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Максимальная яркость экрана"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Я хочу поделиться с вами картой"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Данные успешно экспортированы"
+    },
+    {
+      "name": "all",
+      "value": "Все"
+    },
+    {
+      "name": "noGroups",
+      "value": "Нажмите кнопку \"+\", чтобы добавить группы для распределения записей"
+    },
+    {
+      "name": "groups",
+      "value": "Группы"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Введите название группы"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Данные успешно импортированы"
+    },
+    {
+      "name": "starImage",
+      "value": "Звезда избранного"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "На основе Loyalty Card Keychain\n\nавторские права © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "unstar",
+      "value": "Удалить из избранного"
+    },
+    {
+      "name": "star",
+      "value": "Добавить в избранное"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Нет штрих-кода"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Удалить группу?"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Выйти без сохранения?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Выход"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Требуется файловый менеджер"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Баланс: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Срок действия истёк: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Срок действия истекает: %s"
+    },
+    {
+      "name": "points",
+      "value": "Баллы"
+    },
+    {
+      "name": "addManually",
+      "value": "Ручной ввод номера"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Политика конфиденциальности"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Откуда импортировать данные"
+    },
+    {
+      "name": "balance",
+      "value": "Баланс"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Переместить штрих-код в верхнюю часть экрана"
+    },
+    {
+      "name": "currency",
+      "value": "Валюта"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Выбор срока действия"
+    },
+    {
+      "name": "never",
+      "value": "Нет"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Срок действия"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Изменить штрих-код"
+    },
+    {
+      "name": "card",
+      "value": "Карта"
+    },
+    {
+      "name": "groupsList",
+      "value": "Группы: %s"
+    },
+    {
+      "name": "moveDown",
+      "value": "Перейти вниз"
+    },
+    {
+      "name": "moveUp",
+      "value": "Переместить выше"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Отображение на экране блокировки"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Не отключать экран"
+    },
+    {
+      "name": "accept",
+      "value": "Принять"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Выберите для импортирования файл, экспортированный из Voucher Vault. \nФайл можно создать в приложении Voucher Vault, нажав кнопку \"Экспорт\"."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Импорт из Voucher Vault"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Выберите для импортирования файл, экспортированный из FidMe, а затем вручную укажите типы штрих-кодов. \nФайл можно создать в приложении FidMe, перейдя в свой профиль, выбрав функцию \"Защита данных\", и затем нажав кнопку \"Извлечь мои данные\"."
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Выберите для импортирования файл, экспортированный из Loyalty Card Keychain. \nФайл можно создать в приложении Loyalty Card Keychain, перейдя в меню \"Импорт/Экспорт\" и нажав кнопку \"Экспорт\"."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Импорт из Loyalty Card Keychain"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Выберите для импортирования файл, экспортированный из Catima. \nФайл можно создать в другой копии Catima, перейдя в меню \"Импорт/экспорт\" и нажав кнопку \"Экспорт\"."
+    },
+    {
+      "name": "importFidme",
+      "value": "Импорт из FidMe"
+    },
+    {
+      "name": "importCatima",
+      "value": "Импорт из Catima"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Невозможно считать изображение"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Штрих-код не найден"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Выбрать изображение из галереи"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Указать значение"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Как номер"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Значение штрих-кода"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "В настоящее время данный тип штрих-кодов не отображается. Его поддержка может быть добавлена в следующих версиях приложения."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Недопустимое значение для выбранного типа штрих-кода"
+    },
+    {
+      "name": "app_resources",
+      "value": "Сторонние ресурсы: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Сторонние библиотеки: %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Авторские права © 2019–%d Sylvia van Os и помощники"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Поделиться картами"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Вы изменили номер. Обновить также значение штрих-кода, чтобы использовалось одинаковое значение?"
+    },
+    {
+      "name": "no",
+      "value": "Нет"
+    },
+    {
+      "name": "yes",
+      "value": "Да"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Обновить значение штрих-кода?"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Изображение задней стороны"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Изображение лицевой стороны"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Сфотографировать"
+    },
+    {
+      "name": "removeImage",
+      "value": "Удалить изображение"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Задняя сторона"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Лицевая сторона"
+    },
+    {
+      "name": "photos",
+      "value": "Фото"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Введите пароль"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Невозможно создать URL для обмена"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Отключить вспышку"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Включить вспышку"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Удаление карты"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Удалить карту?"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Системный"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Язык"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Создано при поддержке: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Группа пуста"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Изображение штрих-кода %s"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Срок действия"
+    },
+    {
+      "name": "sort_by",
+      "value": "Сортировать по"
+    },
+    {
+      "name": "reverse",
+      "value": "…в обратном порядке"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Частота использования"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Название"
+    },
+    {
+      "name": "sort",
+      "value": "Сортировка"
+    },
+    {
+      "name": "credits",
+      "value": "Благодарности"
+    },
+    {
+      "name": "version_history",
+      "value": "История версий"
+    },
+    {
+      "name": "on_github",
+      "value": "на GitHub"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Оценить приложение"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "и использование данных"
+    },
+    {
+      "name": "report_error",
+      "value": "Отчёт об ошибке"
+    },
+    {
+      "name": "on_google_play",
+      "value": "в Google Play"
+    },
+    {
+      "name": "source_repository",
+      "value": "Исходный код"
+    },
+    {
+      "name": "license",
+      "value": "Лицензия"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Помощь в переводе приложения"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Защитить файл экспорта паролем (необязательно)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Введите пароль"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Название группы не может быть пустым"
+    },
+    {
+      "name": "group_updated",
+      "value": "Группа обновлена"
+    },
+    {
+      "name": "editGroup",
+      "value": "Редактирование группы: %s"
+    },
+    {
+      "name": "group_edit",
+      "value": "Изменить группу"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Такое название группы уже существует"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Создайте несколько карт, а затем распределите их по группам здесь"
+    },
+    {
+      "name": "setIcon",
+      "value": "Выбор миниатюры"
+    },
+    {
+      "name": "selectColor",
+      "value": "Выбрать цвет"
+    },
+    {
+      "name": "translate_platform",
+      "value": "на Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Выбор карты"
+    },
+    {
+      "name": "options",
+      "value": "Параметры"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Показать данные"
+    },
+    {
+      "name": "starred",
+      "value": "Избранное"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Чёрный фон для тёмной темы"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Если вы хотите запросить поддержку, укажите следующую информацию:"
+    },
+    {
+      "name": "archive",
+      "value": "Архивировать"
+    },
+    {
+      "name": "unarchive",
+      "value": "Разархивировать"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Дублировать"
+    },
+    {
+      "name": "archived",
+      "value": "Карта архивирована"
+    },
+    {
+      "name": "unarchived",
+      "value": "Карта разархивирована"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Не найдено приложение для выбора изображений"
+    },
+    {
+      "name": "nextCard",
+      "value": "Следующая"
+    },
+    {
+      "name": "previousCard",
+      "value": "Предыдущая"
+    },
+    {
+      "name": "welcome",
+      "value": "Добро пожаловать в Catima"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Сначала необходимо установить браузер"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Невозможно получить файл изображения"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Для сканирования штрих-кодов Catima требуется доступ к камере устройства. Нажмите здесь, чтобы изменить настройки разрешений."
+    },
+    {
+      "name": "updateBalance",
+      "value": "Обновить баланс"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Новый баланс: %s"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Текущий баланс: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Камера недоступна"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Введите сумму"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Сколько потрачено или получено?"
+    },
+    {
+      "name": "importCards",
+      "value": "Импорт карт"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Для этого действия необходимо разрешение на чтение хранилища…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Для этого действия необходимо разрешение на доступ к камере…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Действует с"
+    },
+    {
+      "name": "anyDate",
+      "value": "Любая дата"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Выбор даты действия"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Действует с: %s"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Указать высоту штрих-кода"
+    },
+    {
+      "name": "height",
+      "value": "Высота"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Переключить на штрих-код"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Переключить на лицевую сторону"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Переключить на заднюю сторону"
+    },
+    {
+      "name": "donate",
+      "value": "Пожертвовать"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Долгое нажатие для редактирования"
+    },
+    {
+      "name": "show_note",
+      "value": "Показывать примечание"
+    },
+    {
+      "name": "show_validity",
+      "value": "Показывать срок действия"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Показывать название под миниатюрой"
+    },
+    {
+      "name": "show_balance",
+      "value": "Показывать баланс"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "чтение ваших карт Catima и всех их данных, включая заметки и изображения"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Чтение карт Catima"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Разрешить приложению Gadgetbridge синхронизировать ваши карты с поддерживаемыми часами"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Синхронизация с Gadgetbridge"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Конфиденциальность"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Необходимо для работы некоторых сканеров"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Увеличить время до автоотключения экрана при отображении карты"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Отображение карт"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Общие"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Обход функции блокировки экрана при отображении карты"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Снижение расхода заряда батареи на OLED-экранах"
+    },
+    {
+      "name": "view_online",
+      "value": "Просмотр в сети"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Авторское право © Sylvia van Os и помощники"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Настройки отображения"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Показывать архивные карты"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Номер карты не может быть пустым"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Баланс неправильный"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Добавить карту другим способом"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Введите номер или текст с карты и нажмите штрих-код, который выглядит так же, как на карте."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Ещё"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Введите номер или текст с карты"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Добавить карту без штрих-кода"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Поле не может быть пустым"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Рекомендуется сканирование"
+    },
+    {
+      "name": "continue_",
+      "value": "Продолжить"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "В некоторых картах значение штрих-кода отличается от написанного на карте номера, из-за чего введение штрих-кода вручную не всегда работает. Вместо этого рекомендуется отсканировать штрих-код камерой. Продолжить?"
+    },
+    {
+      "name": "spend",
+      "value": "Потрачено"
+    },
+    {
+      "name": "receive",
+      "value": "Получено"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Недопустимая сумма"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Выбрать файл PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Невозможно прочитать файл"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Страница %d"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Не найден поддерживаемый файловый менеджер"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Какой из найденных штрих-кодов вы хотите использовать?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Похоже, ваше устройство не оснащено камерой. Если это не так, попробуйте перезагрузить устройство. В противном случае воспользуйтесь кнопкой \"Ещё\", чтобы добавить штри-хкод другим способом."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Импорт отменён"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Экспорт отменён"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Использовать лицевую сторону"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Использовать заднюю сторону"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Использовать кнопки регулировки громкости для смены отображаемой карты"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Переключать карты кнопками громкости"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Столбцы в портретном режиме"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Список карт"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Столбцы в альбомном режиме"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Автовыбор"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Данный файл не поддерживается"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Выбрать файл Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Произошла ошибка"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Начало действия"
+    },
+    {
+      "name": "width",
+      "value": "Ширина"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Указать ширину штрих-кода"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Список карт"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "После добавления карт лояльности в Catima, они появятся здесь. Если у вас есть карты, убедитесь, что они не архивированы."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Карта %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Карта %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Не поворачивайте устройство, так как это отменит действие"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "К сожалению, в %s произошёл сбой. Помогите исправить проблему, отправив нам отчёт об ошибке."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Если возможно, добавьте больше информации о том, что произошло:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Отчёт об ошибке в %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Запрашивать отправку отчётов об ошибках"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Если включено, то в случае сбоя вам будет предложено отправить отчёт о нём. Отчёты никогда не отправляются автоматически."
+    },
+    {
+      "name": "copy_value",
+      "value": "Скопировать значение"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Скопировано в буфер обмена"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Значение не найдено"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Кодировка штрих-кода"
+    },
+    {
+      "name": "back",
+      "value": "Назад"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Приостанавливать работу NFC для предотвращения срабатывание NFC-платежей при просмотре карты"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Отключать NFC"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC приостановлен"
+    },
+    {
+      "name": "change_settings",
+      "value": "Изменить настройки"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Приостановка NFC невозможна"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Порядок добавления"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Показывать номер карты"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Масштабирование лицевого изображения"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Масштабирование заднего изображения"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Открыть в галерее"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Синхронизация с Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Разрешить приложению-компаньону Wear OS читать ваши карты по Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Для синхронизации умными часами Wear OS Catima требуются разрешения, в которых ранее было отказано"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Доверенные устройства Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Управление устройствами, которым разрешена синхронизация по Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Нет доверенных устройств"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Заблокированные устройства Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Управление заблокированными устройствами Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Нет заблокированных устройств"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Удалить устройство?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Удалить %1$s из Catima? Он больше не сможет синхронизировать ваши карты."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Удалить устройство %1$s из списка заблокированных? Оно снова сможет запросить доступ."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Удалить"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Нажмите на устройство, чтобы удалить его."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Сопряжение устройства Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Устройство Wear OS запрашивает синхронизацию"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Разрешить устройству %1$s доступ к вашим картам?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Разрешить"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Заблокировать"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "Устройству %1$s разрешена синхронизация."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "Устройство %1$s заблокировано."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Новый запрос на авторизацию от %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Данное устройство ранее было авторизовано, но теперь предоставляет другой токен идентификации. Это происходит, когда приложение Wear OS переустанавливается или его данные очищаются. Также это может указывать на попытку подделать MAC-адрес Bluetooth.\n\nРазрешайте только в том случае, если вы недавно переустановили приложение Catima Wear OS на этих часах."
+    },
+    {
+      "name": "open_settings",
+      "value": "Открыть настройки"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Компаньон Wear OS"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Синхронизация Catima с Wear OS активна"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Поддержка умных часов"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Невозможно запустить службу синхронизации Wear OS"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Критическая ошибка синхронизации Wear OS"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android блокирует запуск службы Wear OS"
+    },
+    {
+      "name": "view_more",
+      "value": "Подробнее"
+    }
+  ]
+}

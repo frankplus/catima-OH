@@ -1,0 +1,82 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d தேர்ந்தெடுக்கப்பட்டது"
+        },
+        {
+          "quantity": "other",
+          "value": "%d தேர்ந்தெடுக்கப்பட்டன"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d கார்டை நீக்கவும்"
+        },
+        {
+          "quantity": "other",
+          "value": "%d கார்டுகளை நீக்கவும்"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "இந்த %d கார்டை நிரந்தரமாக நீக்கவா?"
+        },
+        {
+          "quantity": "other",
+          "value": "இந்த %d கார்டுகளை நிரந்தரமாக நீக்கவா?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d அட்டை"
+        },
+        {
+          "quantity": "other",
+          "value": "%d கார்டுகள்"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s புள்ளி"
+        },
+        {
+          "quantity": "other",
+          "value": "%s புள்ளிகள்"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d அட்டை (%2$d காப்பகப்படுத்தப்பட்டது)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d கார்டுகள் (%2$d காப்பகப்படுத்தப்பட்டது)"
+        }
+      ]
+    }
+  ]
+}

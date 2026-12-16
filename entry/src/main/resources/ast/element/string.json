@@ -1,0 +1,164 @@
+{
+  "string": [
+    {
+      "name": "storeName",
+      "value": "Nome"
+    },
+    {
+      "name": "note",
+      "value": "Nota"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Nun hai nengún resultáu. Prueba a camudar la busca."
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tipu de códigu de barres"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Ensin códigu de barres"
+    },
+    {
+      "name": "star",
+      "value": "Meter en Favoritos"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirmar"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "¿Quies desaniciar esta tarxeta permanentemente?"
+    },
+    {
+      "name": "importExport",
+      "value": "Importar/Esportar"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Num se pudo facer la esportación"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "La importación falló"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Los datos escríbense nel llugar qu'escueyas."
+    },
+    {
+      "name": "app_license",
+      "value": "Software llibre llicenciao cola GPLv3+"
+    },
+    {
+      "name": "action_search",
+      "value": "Buscar"
+    },
+    {
+      "name": "action_add",
+      "value": "Amestar"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Calca'l botón «+» p'amestar una tarxeta o impórtales dende'l menú «⋮»."
+    },
+    {
+      "name": "cardId",
+      "value": "ID"
+    },
+    {
+      "name": "save",
+      "value": "Guardar"
+    },
+    {
+      "name": "edit",
+      "value": "Editar"
+    },
+    {
+      "name": "delete",
+      "value": "Desaniciar"
+    },
+    {
+      "name": "unstar",
+      "value": "Quitar de Favoritos"
+    },
+    {
+      "name": "cancel",
+      "value": "Encaboxar"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nun se pudo facer la importación"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Nun se pudo atopar esa tarxeta"
+    },
+    {
+      "name": "all",
+      "value": "Too"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Unviar…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Editar la tarxeta"
+    },
+    {
+      "name": "ok",
+      "value": "D'acuerdu"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "La esportación falló"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Pa escaniar códigos de barres, Catima tien d'acceder a la cámara. Toca equí pa camudar la configuración de los permisos."
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versión: %s"
+    },
+    {
+      "name": "importing",
+      "value": "Importando…"
+    },
+    {
+      "name": "exporting",
+      "value": "Esportando…"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Esta aición precisa'l permisu pa lleer l'almacenamientu…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Esta aición precisa l'accesu a la cámara…"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Nun se pudo acceder a la cámara"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Básase en Loyalty Card Keychain\n\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatura"
+    },
+    {
+      "name": "settings",
+      "value": "Configuración"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Estilu"
+    }
+  ]
+}

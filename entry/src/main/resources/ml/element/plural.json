@@ -1,0 +1,43 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d കാർഡ് ഇല്ലാതാക്കുക"
+        },
+        {
+          "quantity": "other",
+          "value": "%d കാർഡുകൾ ഇല്ലാതാക്കുക"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "ഈ %d കാർഡ് ശാശ്വതമായി ഇല്ലാതാക്കണോ?"
+        },
+        {
+          "quantity": "other",
+          "value": "ഈ %d കാർഡുകൾ ശാശ്വതമായി ഇല്ലാതാക്കണോ?"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%dതിരഞ്ഞെടുത്ത"
+        },
+        {
+          "quantity": "other",
+          "value": "%dതിരഞ്ഞെടുത്തത്"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,996 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Pridėti"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Norėdami pridėti kortelę, spustelėkite mygtuką + arba importuokite iš ⋮ meniu"
+    },
+    {
+      "name": "storeName",
+      "value": "Pavadinimas"
+    },
+    {
+      "name": "note",
+      "value": "Užrašas"
+    },
+    {
+      "name": "cardId",
+      "value": "Kortelės ID"
+    },
+    {
+      "name": "cancel",
+      "value": "Atšaukti"
+    },
+    {
+      "name": "save",
+      "value": "Išsaugoti"
+    },
+    {
+      "name": "edit",
+      "value": "Redaguoti"
+    },
+    {
+      "name": "delete",
+      "value": "Ištrinti"
+    },
+    {
+      "name": "confirm",
+      "value": "Patvirtinti"
+    },
+    {
+      "name": "ok",
+      "value": "Gerai"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Redaguoti kortelę"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Pridėti kortelę"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Nuskaityti brūkšninį kodą"
+    },
+    {
+      "name": "importExport",
+      "value": "Importas/Exportas"
+    },
+    {
+      "name": "exportName",
+      "value": "Exportuoti"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nepavyko importuoti"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Nepavyko eksportuoti"
+    },
+    {
+      "name": "importing",
+      "value": "Importuoja…"
+    },
+    {
+      "name": "exporting",
+      "value": "Eksportuoja…"
+    },
+    {
+      "name": "about",
+      "value": "Apie"
+    },
+    {
+      "name": "app_license",
+      "value": "Copylefted laisvoji programinė įranga, licencijuota GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Apie %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versija: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Pasirinkite brūkšninį kodą"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Pirmiausia pridėkite kortelę"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Siųsti…"
+    },
+    {
+      "name": "unstar",
+      "value": "Pašalinti iš mėgstamiausių"
+    },
+    {
+      "name": "star",
+      "value": "Pridėti prie mėgstamiausių"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Nėra brūkšninio kodo"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Brūkšninio kodo tipas"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Rezultatų nėra. Pabandykite pakeisti paiešką."
+    },
+    {
+      "name": "action_search",
+      "value": "Ieškoti"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kortelės sparčioji nuoroda"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Pasirinkite savo vouchervault.json eksportą iš Voucher Vault, kurį norite importuoti.\n\nSukurkite jį pirmiausia paspausdami Eksportuoti Voucher Vault."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importuoti iš Voucher Vault"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Pasirinkite savo  LoyaltyCardKeychain.csv eksportą iš Loyalty Card Keychain, kurį norite importuoti.\n\nSukurkite jį iš Loyalty Card Keychain meniu Importavimas/Eksportavimas, pirmiausia paspausdami Eksportuoti."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importuoti iš Loyalty Card Keychain"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Lojalumo kortelės"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Perkelti brūkšninį kodą į ekrano viršų"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Šviesinti ekraną"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Nepavyko nuskaityti importo URI"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Išjunkti žibintuvėlį"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Įjunkti žibintuvėlį"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Nepavyko sugeneruoti bendrinamo URL"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Įveskite slaptažodį"
+    },
+    {
+      "name": "no",
+      "value": "Ne"
+    },
+    {
+      "name": "yes",
+      "value": "Taip"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Pakeitėte ID. Ar norite atnaujinti ir brūkšninį kodą, kad būtų naudojama ta pati reikšmė?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Atnaujinti brūkšninio kodo reikšmę?"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Nufotografuoti"
+    },
+    {
+      "name": "removeImage",
+      "value": "Pašalinti vaizdą"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Nustatyti galinį vaizdą"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Nustatyti priekinį vaizdą"
+    },
+    {
+      "name": "photos",
+      "value": "Nuotraukos"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Galinis vaizdas"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Priekinis vaizdas"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Noriu su jumis pasidalyti keliomis kortelėmis"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Vertė netinkama pasirinktam brūkšninio kodo tipui"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Šio brūkšninio kodo tipo dar negalima rodyti. Galbūt jis bus palaikomas vėlesnėje programėlės versijoje."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Nustatyti brūkšninio kodo reikšmę"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Tokia pat kaip ID"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Brūkšninio kodo reikšmė"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Importavimui pasirinkite eksportą iš FidMe ir po to brūkšninių kodų tipus pasirinkite rankiniu būdu. \nSukurkite jį iš savo FidMe profilio pasirinkę \"Duomenų apsauga\" ir po to paspausdami \"Išgauti mano duomenis\"."
+    },
+    {
+      "name": "importFidme",
+      "value": "Importuoti iš FidMe"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Norėdami importuoti, pasirinkite savo  catima.zip  eksportavimą iš Catima. \nSukurkite ją iš kitos Catima programos importavimo/eksportavimo meniu paspausdami \"Eksportuoti\"."
+    },
+    {
+      "name": "importCatima",
+      "value": "Importuoti iš Catima"
+    },
+    {
+      "name": "accept",
+      "value": "Priimti"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Privatumo politika"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importuoti duomenis iš"
+    },
+    {
+      "name": "points",
+      "value": "Taškai"
+    },
+    {
+      "name": "currency",
+      "value": "Valiuta"
+    },
+    {
+      "name": "balance",
+      "value": "Balansas"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Nepavyko nuskaityti paveikslėlio"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Nerastas joks brūkšninis kodas"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Pasirinkite galiojimo datą"
+    },
+    {
+      "name": "never",
+      "value": "Niekada"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Galiojimo data"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Redaguoti brūkšninį kodą"
+    },
+    {
+      "name": "card",
+      "value": "Kortelė"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Balansas: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Galiojimas baigėsi: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Nustoja galioti: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupės: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Pasirinkti vaizdą iš galerijos"
+    },
+    {
+      "name": "addManually",
+      "value": "Įvesti barcodą rankiniu būdu"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Išeiti neišsaugojus?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Išeiti"
+    },
+    {
+      "name": "moveDown",
+      "value": "Judėti žemyn"
+    },
+    {
+      "name": "moveUp",
+      "value": "Judėti aukštyn"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Nepavyko atidaryti failų tvarkyklės"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Ištrinti grupę?"
+    },
+    {
+      "name": "all",
+      "value": "Visos"
+    },
+    {
+      "name": "noGroups",
+      "value": "Spustelėkite mygtuką +, kad pridėtumėte grupes kategorizavimui"
+    },
+    {
+      "name": "groups",
+      "value": "Grupės"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Įvesti grupės pavadinimą"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Duomenys eksportuoti"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Duomenys importuoti"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Noriu pasidalyti su jumis kortele"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Neleisti užrakinti ekrano"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Laikyti ekraną įjungtą"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tamsi"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Šviesi"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistemos"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "settings",
+      "value": "Nustatymai"
+    },
+    {
+      "name": "starImage",
+      "value": "Mėgstamiausia žvaigždė"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatiūra"
+    },
+    {
+      "name": "app_resources",
+      "value": "Trečiųjų šalių ištekliai: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Trečiųjų šalių bibliotekos: %s"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Paremta Loyalty Card Keychain\n\nautorinės teisės © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Autorinės teisės © 2019–%d Sylvia van Os"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Iš failų sistemos"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Pasirinkite konkretų failą iš failų sistemos"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importuoti iš failų sistemos"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Duomenys bus įrašyti į jūsų pasirinktą vietą"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Eksportuoti nepavyko"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Eksportuota"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Importuoti nepavyko"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importuota"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Duomenų atsarginių kopijų darymas leidžia perkelti juos į kitą įrenginį"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Nepavyko rasti šios kortelės"
+    },
+    {
+      "name": "share",
+      "value": "Dalintis"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Panaikinti lojalumo kortelę"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Ištrinti šią kortelę?"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistemos"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Kalba"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Tapo įmanoma su pagalba: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Grupėje yra tuščia"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "%s brūkšninio kodo vaizdas"
+    },
+    {
+      "name": "sort_by",
+      "value": "Rikiuoti pagal"
+    },
+    {
+      "name": "reverse",
+      "value": "…atvirkštine tvarka"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Galiojimo pabaiga"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Vėliausiai naudota"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Pavadinimas"
+    },
+    {
+      "name": "sort",
+      "value": "Rikiuoti"
+    },
+    {
+      "name": "credits",
+      "value": "Padėkos"
+    },
+    {
+      "name": "source_repository",
+      "value": "Šaltinio repozitorija"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "ir duomenų naudojimas"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Įvertinkite šią programėlę"
+    },
+    {
+      "name": "version_history",
+      "value": "Versijų istorija"
+    },
+    {
+      "name": "license",
+      "value": "Licencija"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHub"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Play"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Padėkite išversti šią programėlę"
+    },
+    {
+      "name": "report_error",
+      "value": "Pranešti apie klaidą"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Įveskite slaptažodį"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Nustatykite slaptažodį, kad apsaugotumėte eksportavimą (neprivaloma)"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Toks grupės pavadinimas jau naudojamas"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Grupės pavadinimas negali būti tuščias"
+    },
+    {
+      "name": "editGroup",
+      "value": "Redaguojama grupė: %s"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grupė atnaujinta"
+    },
+    {
+      "name": "group_edit",
+      "value": "Redaguoti grupę"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Sukurkite keletą kortelių ir priskirkite jas grupei čia"
+    },
+    {
+      "name": "setIcon",
+      "value": "Nustatyti piktogramą"
+    },
+    {
+      "name": "selectColor",
+      "value": "Pasirinkti spalvą"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Nepavyko rasti palaikomos galerijos programėlės"
+    },
+    {
+      "name": "previousCard",
+      "value": "Ankstesnė"
+    },
+    {
+      "name": "nextCard",
+      "value": "Kita"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Atnaujinti balansą"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Nepavyko gauti vaizdo failo"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblate svetainėje"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Pasirinkti kortelę"
+    },
+    {
+      "name": "options",
+      "value": "Parinktys"
+    },
+    {
+      "name": "starred",
+      "value": "Pažymėta žvaigždute"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Jei norite prašyti pagalbos, įtraukite šią informaciją:"
+    },
+    {
+      "name": "archive",
+      "value": "Archyvuoti"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Dubliuoti"
+    },
+    {
+      "name": "unarchive",
+      "value": "Išarchyvuoti"
+    },
+    {
+      "name": "archived",
+      "value": "Kortelė archyvuota"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kortelė išarchyvuota"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Kiek išleidote arba gavote?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Įveskite sumą"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Dabartinis likutis: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Naujas balansas: %s"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Pirmiausia įdiekite žiniatinklio naršyklę"
+    },
+    {
+      "name": "welcome",
+      "value": "Sveiki užėję į Catima"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Rodyti informaciją"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Visiškai juodas fonas tamsiajai temai"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Nepavyko pasiekti kameros"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Skanuoti brūkšniniams kodams Catima reikės gauti leidimo naudotis jūsų kamera. Spustelkite čia norėdami pakeisti leidimų nustatymus."
+    },
+    {
+      "name": "importCards",
+      "value": "Importuoti korteles"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Šio veiksmo atlikimui reikalinga prieiga prie saugyklos…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Šio veiksmo atlikimui reikalinga prieiga prie kameros…"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Nustatyti brūkšninio kodo aukštį"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Galioja nuo"
+    },
+    {
+      "name": "anyDate",
+      "value": "Bet kuri data"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Pasirinkite datą, galiojančią nuo"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Galioja nuo: %s"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Perjungti į galinį vaizdą"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Perjungti į brūkšninį kodą"
+    },
+    {
+      "name": "height",
+      "value": "Aukštis"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Perjungti į priekinį vaizdą"
+    },
+    {
+      "name": "donate",
+      "value": "Aukoti"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Išjungti ekrano užmigdymą kol peržiūrite kortelę"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Įveskite ID numerį arba tekstą ant jūsų kortelės ir paspauskite brūkšninį kodą, kuris atrodo kaip ant jūsų kortelės."
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Pridėti kortelę be brūkšninio kodo"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Umažina baterijos naudojimą OLED ekranuose"
+    },
+    {
+      "name": "show_note",
+      "value": "Rodyti nota"
+    },
+    {
+      "name": "show_balance",
+      "value": "Parodyti balansą"
+    },
+    {
+      "name": "view_online",
+      "value": "Rodyti internete"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Daugiau galimybių"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Įveskite ID numerį arba tekstą ant jūsų kortelės"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Atrodo, kad jūsų įrenginys neturi kameros. Jei jis turi kamerą, pabandykite perkrauti įrenginį. Naudokite žemiau esantį „Daugiau galimybių“ mygtuką, kad pridėtumėte brūkšninį kodą kitu būdu."
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Būtina, kad veiktų kai kurie skeneriai"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Išjungia ekrano užraktą kol peržiūrite kortelę"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Leisti kitoms programoms išrinkti mano informaciją"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Programos vis tiek turės prašyti leidimo, kad gautu informaciją"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Rodyti pavadinimą po piktogramą"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Laikykite paspaudę miniatiūros redagavimui"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Rekomenduojama skenuoti"
+    },
+    {
+      "name": "continue_",
+      "value": "Tęsti"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Kai kuriuose parduotuvėse brūkšninio kodo vertė gali skirtis nuo kortelėje nurodyto numerio. Dėlto įvedus brūkšninį kodą rankiniu būdu gali nepavykti. Vietoj to, labai rekomenduojama nuskaityti brūkšninį kodą naudojant kamerą. Ar vis tiek norite tęsti?"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Skaityti Catima korteles"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kortelių peržiūra"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Bendri"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privatumąi"
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importas atšauktas"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Eksportas atšauktas"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "isrinkti PDF failą"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Nepavyko analizuoti failo"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Nepavyko rasti suderinamo failų tvarkytuve"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Kurį iš rastų brūkšninių kodų norite naudoti?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "%d Puslapis"
+    },
+    {
+      "name": "spend",
+      "value": "Išleisti"
+    },
+    {
+      "name": "receive",
+      "value": "Gauti"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Negaliojanti suma"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Negaliojantis balansas"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "skaityti savo Catima korteles ir visą informaciją apie jas, įskaitant pastabas ir paveikslėlius"
+    },
+    {
+      "name": "show_validity",
+      "value": "Parodyti galiojimą"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Rodymo parinktys"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Rodyti archyvuotus korteles"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Kortelės ID negali būti tuščia"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Pridėti kortelę kitu būdu"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Laukelis negali būti tuščias"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Autorių teisės © Sylvia van Os ir pagalbininkai"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Naudoti priekinį vaizdą"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Naudoti galinį vaizdą"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Teisinga forma"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Keisti korteles su garso mygtukais"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Naudokite garso mygtukus kortelių pakeitimui"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kortelių apžvalga"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Stulpeliai vertikaliame režime"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Stulpeliai horizontaliame režime"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatiškai"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC pauzė"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Pristabdo NFC, kad peržiūrint kortelę nebūtų suaktyvinti NFC mokėjimai"
+    }
+  ]
+}

@@ -1,0 +1,1244 @@
+{
+  "string": [
+    {
+      "name": "noGiftCards",
+      "value": "Koppintson a + plusz gombra egy kártya hozzáadásához, vagy importáljon a ⋮ menüből"
+    },
+    {
+      "name": "action_add",
+      "value": "Hozzáadás"
+    },
+    {
+      "name": "action_search",
+      "value": "Keresés"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Először adjon hozzá egy kártyát"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Hozzon létre kártyákat, és rendelje hozzá a megfelelő csoporthoz"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Nincs találat. Próbálja módosítani a keresést."
+    },
+    {
+      "name": "storeName",
+      "value": "Név"
+    },
+    {
+      "name": "note",
+      "value": "Feljegyzés"
+    },
+    {
+      "name": "cardId",
+      "value": "Kártyaazonosító"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Vonalkód típusa"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Nincs vonalkód"
+    },
+    {
+      "name": "star",
+      "value": "Hozzáadás a kedvencekhez"
+    },
+    {
+      "name": "unstar",
+      "value": "Eltávolítás a kedvencekből"
+    },
+    {
+      "name": "cancel",
+      "value": "Mégse"
+    },
+    {
+      "name": "save",
+      "value": "Mentés"
+    },
+    {
+      "name": "edit",
+      "value": "Szerkesztés"
+    },
+    {
+      "name": "delete",
+      "value": "Törlés"
+    },
+    {
+      "name": "confirm",
+      "value": "Jóváhagyás"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Véglegesen törli a kártyát?"
+    },
+    {
+      "name": "ok",
+      "value": "Rendben"
+    },
+    {
+      "name": "share",
+      "value": "Megosztás"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Küldés…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Kártya szerkesztése"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Kártya hozzáadása"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Vonalkód beolvasása"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Kártya indítóikon"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Az importálási URI nem értelmezhető"
+    },
+    {
+      "name": "importExport",
+      "value": "Importálás/exportálás"
+    },
+    {
+      "name": "exportName",
+      "value": "Exportálás"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Az adatok mentése lehetővé teszi, hogy egy másik eszközre helyezze át"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importálva"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Az importálás sikertelen"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nem sikerült az importálás végrehajtása"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportálva"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Az exportálás sikertelen"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Kártya törlése"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "A(z) %s vonalkód képe"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Ez a kártya nem található"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importálás a Voucher Vaultból"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Ez az érték nem felel meg a kiválasztott vonalkódtípushoz"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Hátlapi kép beállítása"
+    },
+    {
+      "name": "no",
+      "value": "Nem"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Adja meg a jelszót"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Kód beírása"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Nem lehetett megosztható webcímet előállítani"
+    },
+    {
+      "name": "sort",
+      "value": "Rendezés"
+    },
+    {
+      "name": "on_google_play",
+      "value": "a Google Playen"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "és adathasználat"
+    },
+    {
+      "name": "translate_platform",
+      "value": "a Weblate-en"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Név"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Legutóbb használt"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Lejárat"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Értékelje az alkalmazást"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Nem sikerült az exportálás végrehajtása"
+    },
+    {
+      "name": "importing",
+      "value": "Importálás…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportálás…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Az adatok a kiválasztott helyre kerülnek mentésre"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importálás fájlrendszerből"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "A fájlrendszerből"
+    },
+    {
+      "name": "app_license",
+      "value": "Copyleft licencű szabad szoftver, GPLv3+ alatt közzétéve"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "A %s névjegye"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Verzió: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Külső erőforrások: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Vonalkód kiválasztása"
+    },
+    {
+      "name": "starImage",
+      "value": "Kedvencek csillag"
+    },
+    {
+      "name": "settings",
+      "value": "Beállítások"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Téma"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Rendszer"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Világos"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Kijelző világosítása"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "A képernyő bekapcsolva tartása"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Képernyőzárolás megakadályozása"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Meg akarok veled osztani egy kártyát"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Adatok importálva"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Adatok exportálva"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Adja meg a csoport nevét"
+    },
+    {
+      "name": "groups",
+      "value": "Csoportok"
+    },
+    {
+      "name": "group_edit",
+      "value": "Csoport szerkesztése"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "A csoportnév nem lehet üres"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Nem sikerült a fájlkezelő megnyitása"
+    },
+    {
+      "name": "moveUp",
+      "value": "Mozgatás felfelé"
+    },
+    {
+      "name": "moveDown",
+      "value": "Mozgatás lefelé"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Kilépés"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Kilépés mentés nélkül?"
+    },
+    {
+      "name": "addManually",
+      "value": "A vonalkód kézi beírása"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Kép kiválasztása a galériából"
+    },
+    {
+      "name": "editGroup",
+      "value": "Csoport szerkesztése: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Lejárat: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Egyenleg: %s"
+    },
+    {
+      "name": "card",
+      "value": "Kártya"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Vonalkód szerkesztése"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Lejárati dátum"
+    },
+    {
+      "name": "never",
+      "value": "Soha"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Lejárati dátum kiválasztása"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Vonalkód feltolása a képernyő tetejére"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Nem található vonalkód"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "A kép nem olvasható"
+    },
+    {
+      "name": "balance",
+      "value": "Egyenleg"
+    },
+    {
+      "name": "currency",
+      "value": "Pénznem"
+    },
+    {
+      "name": "points",
+      "value": "Pontok"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Hűségkártya-kulcstartó"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Adatvédelmi irányelvek"
+    },
+    {
+      "name": "accept",
+      "value": "Elfogadás"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importálás a Catimából"
+    },
+    {
+      "name": "importFidme",
+      "value": "Importálás a FidMeből"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importálás a Loyalty Card Keychainből"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Jelölje ki az importálandó Loyalty Card Keychain exportot. \nA Loyalty Card Keychain Importálás/Exportálás menüjéből hozhatja létre, az Exportálásra koppintva."
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Jelölje ki az importálandó Voucher Vault exportot. \nA Voucher Vault-on belül az Exportálás gombra koppintva hozhatja létre."
+    },
+    {
+      "name": "barcodeId",
+      "value": "Vonalkód értéke"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Ugyanaz, mint az azonosító"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Vonalkód értékének beállítása"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Ez a vonalkódtípus még nem jeleníthető meg. Lehet, hogy támogatott lesz az alkalmazás egy későbbi verziójában."
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Meg akarok veled osztani pár kártyát"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Előlapi kép"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Hátlapi kép"
+    },
+    {
+      "name": "photos",
+      "value": "Fotók"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Előlapi kép beállítása"
+    },
+    {
+      "name": "removeImage",
+      "value": "Kép eltávolítása"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Fénykép készítése"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Vonalkódérték frissítése?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Megváltoztatta az azonosítót. Ennek megfelelően megváltoztatja a vonalkód értéket is?"
+    },
+    {
+      "name": "yes",
+      "value": "Igen"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Állítson be egy jelszót az export védelme érdekében (nem kötelező)"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Zseblámpa bekapcsolása"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Zseblámpa kikapcsolása"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Nyelv"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Rendszer"
+    },
+    {
+      "name": "selectColor",
+      "value": "Szín kiválasztása"
+    },
+    {
+      "name": "setIcon",
+      "value": "Miniatűr beállítása"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Lehetővé tették: %s"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Információk megjelenítése"
+    },
+    {
+      "name": "reverse",
+      "value": "…fordított sorrendben"
+    },
+    {
+      "name": "sort_by",
+      "value": "Rendezés:"
+    },
+    {
+      "name": "version_history",
+      "value": "Verziótörténet"
+    },
+    {
+      "name": "credits",
+      "value": "Köszönet"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Segítsen lefordítani az alkalmazást"
+    },
+    {
+      "name": "license",
+      "value": "Licenc"
+    },
+    {
+      "name": "source_repository",
+      "value": "Forráskódtároló"
+    },
+    {
+      "name": "on_github",
+      "value": "a GitHubon"
+    },
+    {
+      "name": "report_error",
+      "value": "Hiba jelentése"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Válasszon egy kártyát"
+    },
+    {
+      "name": "options",
+      "value": "Beállítások"
+    },
+    {
+      "name": "starred",
+      "value": "Csillagozva"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Adatok importálása innen"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Előkép"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Válassza ki a kívánt fájlt a fájlrendszerből"
+    },
+    {
+      "name": "about",
+      "value": "Névjegy"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Készült a Loyalty Card Keychain alapján\n\nCopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Külső programkönyvtárak: %s"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Sötét"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Csoport törlése?"
+    },
+    {
+      "name": "noGroups",
+      "value": "Koppintson a + gombra a csoportok kategorizálásához"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "A csoportnév már létezik"
+    },
+    {
+      "name": "all",
+      "value": "Összes"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Ez a csoport üres"
+    },
+    {
+      "name": "group_updated",
+      "value": "Csoport frissítve"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Lejárt: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Csoportok: %s"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Válassza ki a megfelelő exportált Catima elemet importálásra. \nAz Importálás/exportálás menüelemmel importálhat egy korábbi Catima exportot."
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Jelölje ki az importálandó FidMe exportot, ezt követően adja meg kézileg a vonalkód típusát. \nA FidMe profiljából tudja létrehozni, az Adatvédelem, majd a Saját adatok kinyerése lehetőséggel."
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Először telepítsen egy webböngészőt"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Nem található támogatott képválasztó"
+    },
+    {
+      "name": "previousCard",
+      "value": "Előző"
+    },
+    {
+      "name": "nextCard",
+      "value": "Következő"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Teljesen fekete háttér a sötét témánál"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Ha támogatás akar kérni, ossza meg az alábbi információkat:"
+    },
+    {
+      "name": "archive",
+      "value": "Archiválás"
+    },
+    {
+      "name": "unarchive",
+      "value": "Archiválás megszüntetése"
+    },
+    {
+      "name": "archived",
+      "value": "Kártya archiválva"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Klónozás"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Jelenlegi egyenleg: %s"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Adja meg az összeget"
+    },
+    {
+      "name": "importCards",
+      "value": "Kártyák importálása"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Mennyit költött és kapott?"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Új egyenleg: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Nem sikerült hozzáférni a kamerához"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Nem sikerült lekérni a képfájlt"
+    },
+    {
+      "name": "unarchived",
+      "value": "Kártya archiválása megszüntetve"
+    },
+    {
+      "name": "welcome",
+      "value": "Üdvözöljük a Catimában"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Egyenleg frissítése"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "A vonalkódok leolvasásához a Catimának hozzá kell férnie a kamerához. Koppintson ide az engedélybeállítások módosításához."
+    },
+    {
+      "name": "validFromDate",
+      "value": "Érvényesség kezdete"
+    },
+    {
+      "name": "anyDate",
+      "value": "Bármely dátum"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Válassza ki az érvényesség kezdetét"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Érvényesség kezdete: %s"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "A művelethez tárolóolvasási engedély szükséges…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "A művelethez a kamera-hozzáférési engedély szükséges…"
+    },
+    {
+      "name": "height",
+      "value": "Magasság"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Elölnézeti képre váltás"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Hátulnézeti képre váltás"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Vonalkódra váltás"
+    },
+    {
+      "name": "donate",
+      "value": "Adományozás"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Vonalkód magasságának megadása"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Hosszan nyomja meg a miniatűr szerkesztéséhez"
+    },
+    {
+      "name": "show_note",
+      "value": "Megjegyzés megjelenítése"
+    },
+    {
+      "name": "show_balance",
+      "value": "Egyenleg megjelenítése"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catima kártyák beolvasása"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "olvassa el a Catima-kártyáit, és annak minden részletét, beleértve a jegyzeteket és a képeket is"
+    },
+    {
+      "name": "show_validity",
+      "value": "Érvényesség megjelenítése"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Név megjelenítése a kép miniatűrje alatt"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Szükséges egyes szkennerek működéséhez"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Csökkenti az OLED kijelzők akkumulátor-használatát"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Adatvédelem"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Szinkronizálás Gadgetbridge-l"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Kártyanézet"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Általános"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Képernyő időtúllépés meghosszabbítása kártya megtekintése közben"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Letiltja a képernyő időtúllépését a kártya megjelenítése közben"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Engedi a Gadgetbridge alk.-nak, hogy szinkronizálja a kártyáidat a támogatott órákkal"
+    },
+    {
+      "name": "view_online",
+      "value": "Megtekintés online"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "A kártyaazonosító nem lehet üres"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Érvénytelen egyenleg"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Kártya hozzáadása más módon"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Adja meg a kártyán szereplő azonosító számát vagy szövegét, és válassza azt a vonalkódot, amely úgy néz ki, mint a kártyán szereplő."
+    },
+    {
+      "name": "action_more_options",
+      "value": "További beállítások"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Adja meg a kártyán szereplő azonosító számát vagy szövegét"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Megjelenítési beállítások"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Vonalkód nélküli kártya hozzáadása"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os és közreműködők"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "A mező nem lehet üres"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os és közreműködők"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Archivált kártyák megjelenítése"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Hibás érték"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Szkennelés ajánlott"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Az egyes kártyákon levő számsor különbözik a vonalkód számától. Emiatt a kézi számbeírás nem minden esetben fog működni. Ajánlott tehát a vonalkód kamerával történő beolvasása. Biztos, hogy folytatja?"
+    },
+    {
+      "name": "continue_",
+      "value": "Tovább"
+    },
+    {
+      "name": "spend",
+      "value": "Költött"
+    },
+    {
+      "name": "receive",
+      "value": "Megkapott"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "PDF fájl kiválasztása"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "A fájl nem olvasható"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "%d. oldal"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Nem található támogatott fájlkezelő"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "A talált vonalkódok közül melyiket szeretné használni?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Úgy tűnik, az eszközén nincs kamera. Ha van, próbálja meg újraindítani az eszközt. Másképp, használja a További beállítások gombot alul, hogy máshogy hozzáadjon egy vonalkódot."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importálás megszakítva"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Exportálás megszakítva"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Kártyák váltása a hangerőgombokkal"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "A hangerőgombok használata a megjelenített kártya átváltásához"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Elülső kép használata"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Hátsó kép használata"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Kártyák áttekintése"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Oszlopok fekvő módban"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatikus"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Oszlopok álló módban"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Válasszon egy Passbook fájlt (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Ez a fájl nem támogatott"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Hiba lépett fel"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Érvényesség kezdete"
+    },
+    {
+      "name": "width",
+      "value": "Szélesség"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Vonalkódszélesség beállítása"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC szüneteltetése"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Az NFC szüneteltetése a kártya megtekintése idejére, hogy ne indítsa be az NFC-s fizetést"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Kártyalista"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Miután hozzáadja a kártyákat a Catimához, itt fognak megjelenni. Ha vannak kártyái, győződjön meg arról, hogy nincsenek-e archiválva."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "%d kártya"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "%d (%s) kártya"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Ne forgassa el az eszközt, mert az megszakítja a műveletet"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Sajnos a %s összeomlott. Segítsen a hiba megoldásában azzal, hogy küld nekünk egy jelentést."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Ha lehetséges, adja meg, hogy éppen milyen műveletet végzett:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s összeomlási jelentés"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Rákérdezés az összeomlási jelentések elküldésére"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Ha be van kapcsolva, akkor mindig rákérdez az összeomlási jelentés elküldésére. A jelentések sosem kerülnek küldésre automatikusan."
+    },
+    {
+      "name": "copy_value",
+      "value": "Érték másolása"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Vágólapra másolva"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Nem található érték"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Vonalkód kódolása"
+    },
+    {
+      "name": "back",
+      "value": "Vissza"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC szüneteltetve"
+    },
+    {
+      "name": "change_settings",
+      "value": "Beállítások változtatása"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Nem sikerült szüneteltetni az NFC-t"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Legutóbb hozzáadott"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Kártya ID mutatása"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Wear OS szinkronizálás"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Engedély a Wear OS alkalmazásnak, hogy Bluetooth-on keresztül hozzáférjen a kártyáidhoz"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima-nak szüksége van engedélyekre amit letiltottál, hogy szinkronizálhasson a Wear OS okosórával"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Engedélyezett Wear OS eszközök"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Bluetooth-on szinkronizált eszközök kezelése"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Nincs engedélyezett eszköz"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Tiltott Wear OS eszközök"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Tiltott Wear OS eszközök kezelése"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Nincs tiltott eszköz"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Eszköz eltávolítása?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Eltávolítja a(z) %1$s-t a Catima-ból? Így nem szinkronizálja többet a kártyáidat."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Eltávolítja a(z) %1$s-t a tiltott listáról? Ezzel újra engedélyt kérhet."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Eltávolítás"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS eszköz párosítása"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS eszköz szeretne szinkronizálni"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Engedi a(z) %1$s-nak, hogy hozzáférjen a kártyáihoz?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Engedélyezés"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Tiltás"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s engedélyezve a szinkronizáláshoz."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s tiltva lett."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Új engedélyezés kérelem ettől: %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Ez az eszköz előzőleg engedélyezve volt, de most egy másik azonosító tokenje van. Ez akkor történhet, ha a Wear OS alk. újra lett telelpítve vagy az adatok ki lettek törölve. De lehetséges egy Bluetooth MAC hamisítási eset.\n\nCsakis akkor fogadd el, ha nemrég újra lett telepítve a Catima Wear OS alk. ezen az órán."
+    },
+    {
+      "name": "open_settings",
+      "value": "Beállítások megnyitása"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Megnyitás gallériában"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS szinkronizálás aktív"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Okosóra támogatás"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Nem sikerült elindítani a Wear OS szink. szolgáltatás"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS szinkronizálás közbeni kritikus hiba"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android blokkolta a Wear OS szolgáltatás indítását"
+    },
+    {
+      "name": "view_more",
+      "value": "Több megtekintése"
+    }
+  ]
+}

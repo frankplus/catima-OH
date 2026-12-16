@@ -1,0 +1,327 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "desc": "Collapse",
+    "click": true,
+    "b": [
+     0,
+     0.0575,
+     0.1361,
+     0.1188
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "action_search",
+    "b": [
+     0.1361,
+     0.0621,
+     0.6676,
+     0.1146
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "search_bar",
+    "b": [
+     0.1361,
+     0.0621,
+     0.6676,
+     0.1146
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "search_edit_frame",
+    "b": [
+     0.1556,
+     0.0621,
+     0.6481,
+     0.1146
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "search_plate",
+    "b": [
+     0.1556,
+     0.0621,
+     0.6481,
+     0.1146
+    ]
+   },
+   {
+    "type": "AutoCompleteTextView",
+    "id": "search_src_text",
+    "text": "   ",
+    "click": true,
+    "b": [
+     0.1556,
+     0.0679,
+     0.6481,
+     0.1075
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "action_display_options",
+    "desc": "Display options",
+    "click": true,
+    "b": [
+     0.6676,
+     0.0617,
+     0.7852,
+     0.1142
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "action_sort",
+    "desc": "Sort",
+    "click": true,
+    "b": [
+     0.7852,
+     0.0617,
+     0.9028,
+     0.1142
+    ]
+   },
+   {
+    "type": "ImageView",
+    "desc": "More options",
+    "click": true,
+    "b": [
+     0.9028,
+     0.0617,
+     1,
+     0.1142
+    ]
+   },
+   {
+    "type": "RelativeLayout",
+    "id": "include",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "RecyclerView",
+    "id": "list",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.9738
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "row",
+    "click": true,
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.3613
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "icon_layout",
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "thumbnail",
+    "desc": "Bakery",
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2638
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "thumbnail_text",
+    "text": "Bakery",
+    "b": [
+     0.012,
+     0.1288,
+     0.488,
+     0.2638
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "note",
+    "text": "Free coffee every 10th visit",
+    "b": [
+     0.0315,
+     0.2638,
+     0.4685,
+     0.285
+    ]
+   },
+   {
+    "type": "View",
+    "id": "info_divider",
+    "b": [
+     0.0222,
+     0.2896,
+     0.4778,
+     0.2908
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "balance",
+    "text": "€25.00",
+    "b": [
+     0.0315,
+     0.2996,
+     0.4685,
+     0.3258
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "expiry",
+    "text": "Jan 1, 2030",
+    "b": [
+     0.0315,
+     0.3304,
+     0.4685,
+     0.3567
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "row",
+    "click": true,
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.3613
+    ]
+   },
+   {
+    "type": "CardView",
+    "id": "icon_layout",
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2638
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "thumbnail",
+    "desc": "Gym",
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2638
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "thumbnail_text",
+    "text": "Gym",
+    "b": [
+     0.512,
+     0.1288,
+     0.988,
+     0.2638
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "note",
+    "text": "Locker 42",
+    "b": [
+     0.5315,
+     0.2638,
+     0.9685,
+     0.285
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fabAdd",
+    "desc": "Add",
+    "click": true,
+    "b": [
+     0.825,
+     0.895,
+     0.9611,
+     0.9563
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

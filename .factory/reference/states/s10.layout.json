@@ -1,0 +1,157 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.6592
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.6592
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.6592
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.4404
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.4229
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Import data from",
+    "b": [
+     0.1426,
+     0.3875,
+     0.5843,
+     0.4229
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0843,
+     0.4229,
+     0.9157,
+     0.4404
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0843,
+     0.4404,
+     0.9157,
+     0.6592
+    ]
+   },
+   {
+    "type": "ListView",
+    "id": "select_dialog_listview",
+    "b": [
+     0.0843,
+     0.4404,
+     0.9157,
+     0.6592
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Catima",
+    "b": [
+     0.0843,
+     0.4404,
+     0.9157,
+     0.4929
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Fidme (BETA)",
+    "b": [
+     0.0843,
+     0.4929,
+     0.9157,
+     0.5454
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Loyalty Card Keychain",
+    "b": [
+     0.0843,
+     0.5454,
+     0.9157,
+     0.5979
+    ],
+    "leaf": true
+   },
+   {
+    "type": "TextView",
+    "id": "text1",
+    "text": "Voucher Vault",
+    "b": [
+     0.0843,
+     0.5979,
+     0.9157,
+     0.6504
+    ],
+    "leaf": true
+   }
+  ]
+ }
+}

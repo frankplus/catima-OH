@@ -1,0 +1,106 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d odabran"
+        },
+        {
+          "quantity": "few",
+          "value": "%d odabranih"
+        },
+        {
+          "quantity": "other",
+          "value": "%d odabrano"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Obriši %d karticu"
+        },
+        {
+          "quantity": "few",
+          "value": "Obriši %d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "Obriši %d kartica"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Trajno izbrisati ovu %d karticu?"
+        },
+        {
+          "quantity": "few",
+          "value": "Trajno izbrisati ove %d kartice?"
+        },
+        {
+          "quantity": "other",
+          "value": "Trajno izbrisati ovih %d kartica?"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kartica"
+        },
+        {
+          "quantity": "few",
+          "value": "%d kartice"
+        },
+        {
+          "quantity": "other",
+          "value": "%d kartica"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s poen"
+        },
+        {
+          "quantity": "few",
+          "value": "%s poena"
+        },
+        {
+          "quantity": "other",
+          "value": "%s poena"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kartica (%2$d archived)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d kartice (%2$d archived)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d kartica (%2$d archived)"
+        }
+      ]
+    }
+  ]
+}

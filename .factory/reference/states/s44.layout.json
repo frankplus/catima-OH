@@ -1,0 +1,219 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.6587
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.6587
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.6587
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.4313
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0843,
+     0.3679,
+     0.9157,
+     0.4138
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Add a card in a different way",
+    "b": [
+     0.1426,
+     0.3875,
+     0.6972,
+     0.4138
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0843,
+     0.4138,
+     0.9157,
+     0.4313
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0843,
+     0.4313,
+     0.9157,
+     0.6587
+    ]
+   },
+   {
+    "type": "ListView",
+    "id": "select_dialog_listview",
+    "b": [
+     0.0843,
+     0.4313,
+     0.9157,
+     0.6587
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "imageView",
+    "b": [
+     0.1426,
+     0.44,
+     0.2009,
+     0.4663
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "textView",
+    "text": "Add a card with no barcode",
+    "b": [
+     0.2398,
+     0.4425,
+     0.9157,
+     0.4638
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "id": "imageView",
+    "b": [
+     0.1426,
+     0.4838,
+     0.2009,
+     0.51
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "textView",
+    "text": "Enter the barcode manually",
+    "b": [
+     0.2398,
+     0.4863,
+     0.9157,
+     0.5075
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "id": "imageView",
+    "b": [
+     0.1426,
+     0.5275,
+     0.2009,
+     0.5538
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "textView",
+    "text": "Select an image from gallery",
+    "b": [
+     0.2398,
+     0.53,
+     0.9157,
+     0.5513
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "id": "imageView",
+    "b": [
+     0.1426,
+     0.5713,
+     0.2009,
+     0.5975
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "textView",
+    "text": "Select a PDF file",
+    "b": [
+     0.2398,
+     0.5738,
+     0.9157,
+     0.595
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ImageView",
+    "id": "imageView",
+    "b": [
+     0.1426,
+     0.615,
+     0.2009,
+     0.6413
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "textView",
+    "text": "Select a Passbook file (.pkpass / .pkpasses)",
+    "b": [
+     0.2398,
+     0.6175,
+     0.9157,
+     0.6388
+    ],
+    "leaf": true
+   }
+  ]
+ }
+}

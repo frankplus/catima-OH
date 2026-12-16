@@ -1,0 +1,1116 @@
+{
+  "string": [
+    {
+      "name": "barcodeType",
+      "value": "Tip cod de bare"
+    },
+    {
+      "name": "cardId",
+      "value": "ID-ul cardului"
+    },
+    {
+      "name": "note",
+      "value": "Nota"
+    },
+    {
+      "name": "storeName",
+      "value": "Numele"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Nu au fost găsite rezultate. Încercați să schimbați termenii de căutare."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Faceți clic pe butonul + plus pentru a adăuga un card sau importă din ⋮ meniu"
+    },
+    {
+      "name": "action_add",
+      "value": "Adăugați"
+    },
+    {
+      "name": "action_search",
+      "value": "Căutare"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Trimiteți…"
+    },
+    {
+      "name": "share",
+      "value": "Partajați"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Să șterg definitiv acest card?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Ștergeți cardul"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirmați"
+    },
+    {
+      "name": "delete",
+      "value": "Ștergeți"
+    },
+    {
+      "name": "edit",
+      "value": "Editați"
+    },
+    {
+      "name": "save",
+      "value": "Salvați"
+    },
+    {
+      "name": "cancel",
+      "value": "Anulează"
+    },
+    {
+      "name": "unstar",
+      "value": "Eliminați din favorite"
+    },
+    {
+      "name": "star",
+      "value": "Adaugă la favorite"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Fără cod de bare"
+    },
+    {
+      "name": "moveDown",
+      "value": "Mutarea în jos"
+    },
+    {
+      "name": "card",
+      "value": "Cardul"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "all",
+      "value": "Toate"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Adăugați mai întâi un card"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "N-am găsit cardul respectiv"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Nu s-a putut analiza URI-ul de import"
+    },
+    {
+      "name": "importExport",
+      "value": "Importă/exportă"
+    },
+    {
+      "name": "exportName",
+      "value": "Exportați"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importat"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Importul a eșuat"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nu s-a putut efectua importarea"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Nu s-a putut efectua exportarea"
+    },
+    {
+      "name": "importing",
+      "value": "Importare…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportare…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Datele vor fi scrise într-o locație aleasă de dumneavoastră"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Import din sistemul de fișiere"
+    },
+    {
+      "name": "starImage",
+      "value": "Stea de preferintă"
+    },
+    {
+      "name": "settings",
+      "value": "Setări"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Vreau să împărtășesc o carte cu tine"
+    },
+    {
+      "name": "moveUp",
+      "value": "Mutarea în sus"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Editare card"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Adaugă card"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Din sistemul de fișiere"
+    },
+    {
+      "name": "about",
+      "value": "Despre"
+    },
+    {
+      "name": "app_license",
+      "value": "Software liber cu copyleft, licențiat GPLv3+"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistemul"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Luminos"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Întunecat"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Nu a fost găsit niciun cod de bare"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Iluminare ecran"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Păstrați ecranul pornit"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Preveniți blocarea ecranului"
+    },
+    {
+      "name": "balance",
+      "value": "Balanță"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Date importate"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Date exportate"
+    },
+    {
+      "name": "noGroups",
+      "value": "Faceți clic pe butonul + plus pentru a adăuga grupuri pentru clasificare"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Ștergeți grupul?"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Eșec în a deschide managerul de fișiere"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Ieșire"
+    },
+    {
+      "name": "addManually",
+      "value": "Introduceți codul de bare manual"
+    },
+    {
+      "name": "currency",
+      "value": "Monedă"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Editarea codului de bare"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Alegeți data de expirare"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Selectează codul de bare"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Acest grup este gol"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Selectați o imagine din galerie"
+    },
+    {
+      "name": "never",
+      "value": "Niciodată"
+    },
+    {
+      "name": "groups",
+      "value": "Grupuri"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Ieșiți fără să salvați?"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Data expirării"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Mutați codul de bare în partea de sus a ecranului"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Nu s-a putut citi imaginea"
+    },
+    {
+      "name": "points",
+      "value": "Puncte"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Comandă rapidă pentru card"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Scanați codul de bare"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Copia de rezervă a datelor vă permite să le mutați pe un alt dispozitiv"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportat"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Export eșuat"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Alegeți un anumit fișier din sistemul de fișiere"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatură"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Introduceți numele grupului"
+    },
+    {
+      "name": "yes",
+      "value": "Da"
+    },
+    {
+      "name": "no",
+      "value": "Nu"
+    },
+    {
+      "name": "archive",
+      "value": "Arhivare"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Introduceți parola"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Acest tip de cod de bare nu poate fi afișat. Este posibil ca acesta să se poată afișa într-o versiune mai nouă a aplicației."
+    },
+    {
+      "name": "photos",
+      "value": "Imagini"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Creați câteva carduri, iar apoi atribuiți-le grupului de aici"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importați din Catima"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Aș dori să partajez niște carduri cu tine"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Drepturi de autor © 2019–%d Sylvia van Os și contribuitorii"
+    },
+    {
+      "name": "translate_platform",
+      "value": "pe Weblate"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Identificatorul cardului nu poate fi gol"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplicare"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Sold invalid"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Introduceți o parolă"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Despre %s"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Imagine %s cod de bare"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Afișați numele sub imaginea miniaturii"
+    },
+    {
+      "name": "removeImage",
+      "value": "Ștergeți imaginea"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Ajutați la traducerea aplicației"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Expirare"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Adăugați un card într-o altă modalitate"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Faceți o poză"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Valid de la data de"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Camera n-a putut fi accesată"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Valoarea nu este validă pentru tipul de cod de bare selectat"
+    },
+    {
+      "name": "welcome",
+      "value": "Bine ați venit la Catima"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "și utilizarea datelor"
+    },
+    {
+      "name": "group_edit",
+      "value": "Editați Grup"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versiune: %s"
+    },
+    {
+      "name": "show_validity",
+      "value": "Afișați validitatea"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Imagine din spate"
+    },
+    {
+      "name": "view_online",
+      "value": "Vizualizați online"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Pentru a scana codurile de bare, Catima necesită acces la cameră. Apăsați aici pentru a schimba setările permisiunilor dvs."
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Porniți lanterna"
+    },
+    {
+      "name": "height",
+      "value": "Înălțime"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Expiră: %s"
+    },
+    {
+      "name": "setIcon",
+      "value": "Setați miniatura"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "General"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Introduceți numărul de identificare sau textul de pe cardul dumneavoastră iar apoi selectați codul de bare ce arată ca și cel de pe cardul dumneavoastră."
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Sold: %s"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Comutați la codul de bare"
+    },
+    {
+      "name": "importFidme",
+      "value": "Importați din FidMe"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Dezactivează blocarea ecranului când vizualizați un card"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Mai multe opțiuni"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Bazat pe Loyalty Card Keychain\n\ndrepturi de autor rezervate © 2016-2020 Branden Archer"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Selectați exportul dumneavoastră din Voucher Vault pentru import.\nCreați întâi fișierul prin apăsarea butonului Export în Voucher Vault."
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importați date din"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Imagine frontală"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Afișați informații"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Mai întâi instalați un browser web"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Setați imaginea din spate"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "citiți cardurile dumneavoastră Catima și toate detaliile lor, inclusiv notițele și imaginile"
+    },
+    {
+      "name": "anyDate",
+      "value": "Orice dată"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "N-a putut fi găsită o aplicație galerie suportată"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Expirat: %s"
+    },
+    {
+      "name": "source_repository",
+      "value": "Depozit sursă"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupuri: %s"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Introduceți numărul de identificare sau textul de pe cardul dumneavoastră"
+    },
+    {
+      "name": "unarchived",
+      "value": "Card dezarhivat"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Alegeți data de început"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Opțiuni afișare"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Necesar pentru ca unele scanere să funcționeze"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Reduce utilizarea bateriei pe ecrane OLED"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Numele grupului nu poate fi gol"
+    },
+    {
+      "name": "importCards",
+      "value": "Importați carduri"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Apăsați lung pentru a edita miniatura"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Afișare carduri"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Setați valoarea codului de bare"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "unarchive",
+      "value": "Dezarhivare"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Adăugați un card fără cod de bare"
+    },
+    {
+      "name": "sort_by",
+      "value": "Sortați după"
+    },
+    {
+      "name": "on_google_play",
+      "value": "pe Google Play"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Opriți lanterna"
+    },
+    {
+      "name": "show_note",
+      "value": "Afișați notița"
+    },
+    {
+      "name": "report_error",
+      "value": "Raportați o eroare"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Comutați către imaginea din spate"
+    },
+    {
+      "name": "reverse",
+      "value": "...în ordine inversă"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Făcut posibil de: %s"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Drepturi de autor © Sylvia van Os și contribuitorii"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Fundal pur negru pentru tema întunecată"
+    },
+    {
+      "name": "starred",
+      "value": "Favorite"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Câmpul nu poate fi gol"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Comutați către imaginea frontală"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Valid de la data de: %s"
+    },
+    {
+      "name": "previousCard",
+      "value": "Precedent"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Aplicațiile vor trebui totuși să solicite permisiunea pentru a primi acces"
+    },
+    {
+      "name": "license",
+      "value": "Licență"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Balanța nouă: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "Grup de editare: %s"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Același cu identificatorul"
+    },
+    {
+      "name": "options",
+      "value": "Opțiuni"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Nu s-a putut genera o adresă URL care poate fi partajată."
+    },
+    {
+      "name": "selectColor",
+      "value": "Selectați o culoare"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Setați înălțimea codului de bare"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Politica de confidențialitate"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistem"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Actualizați balanța"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Cele mai recent utilizate"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importați din Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Valoarea codului de bare"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Limbă"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nume"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Setați imaginea din față"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Permisiunea de acces la cameră este necesară pentru această acțiune…"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Permiteți altor aplicații să acceseze datele mele"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Ați schimbat identificatorul. Doriți să actualizați și codul de bare pentru a utiliza aceeași valoare?"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Selectați exportul dumneavoastră din Loyalty Card Keychain pentru import.\nCreați întâi fișierul din meniul Import/Export în Loyalty Card Keychain prin apăsarea butonului Export."
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Balanța curentă: %s"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importați din Loyalty Card Keychain"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grup actualizat"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Introduceți suma"
+    },
+    {
+      "name": "on_github",
+      "value": "pe GitHub"
+    },
+    {
+      "name": "sort",
+      "value": "Sortați"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Citiți cardurile Catima"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Permisiunea de citire a spațiului de stocare este necesară pentru această acțiune…"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Setați o parolă pentru a vă proteja exportul (opțional)"
+    },
+    {
+      "name": "archived",
+      "value": "Card arhivat"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Nu s-a putut recupera fișierul imaginii"
+    },
+    {
+      "name": "donate",
+      "value": "Donați"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Acest nume de grup este deja utilizat"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Dacă doriți să cereți ajutor, includeți informațiile următoare:"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Afișați cardurile arhivate"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Biblioteci terțe: %s"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Cât de mult ați cheltuit sau primit?"
+    },
+    {
+      "name": "app_resources",
+      "value": "Resurse terțe: %s"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Selectați un card"
+    },
+    {
+      "name": "accept",
+      "value": "Acceptă"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Confidențialitate"
+    },
+    {
+      "name": "show_balance",
+      "value": "Afișați balanța"
+    },
+    {
+      "name": "nextCard",
+      "value": "Următor"
+    },
+    {
+      "name": "version_history",
+      "value": "Istoricul versiunilor"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Selectați exportul dumneavoastră din Catima pentru import.\nCreați întâi fișierul din meniul Import/Export al unei alte aplicații Catima apăsând butonul de Export."
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Selectați exportul dumneavoastră din FidMe pentru import si selectați manual tipurile de coduri de bare dupa.\nCreați întâi fișierul din profilul dvs. FidMe prin alegerea Protecție Date și apoi apăsând Extrageți datele mele."
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Actualizați valoarea codului de bare?"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Dezactivează temporizatorul de ecran când vizualizați un card"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Acordați o recenzie acestei aplicații"
+    },
+    {
+      "name": "credits",
+      "value": "Contribuitori"
+    },
+    {
+      "name": "continue_",
+      "value": "Continua"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Se recomandă scanarea"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Pentru unele carduri, valoarea codului de bare diferă de numărul scris pe card. Din acest motiv, este posibil ca introducerea manuală a unui cod de bare să nu funcționeze întotdeauna. În schimb, este recomandat să scanați codul de bare cu camera dvs. Mai vrei să continui?"
+    },
+    {
+      "name": "spend",
+      "value": "Cheltuie"
+    },
+    {
+      "name": "receive",
+      "value": "Primește"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Sumă invalidă"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Selectați un fișier PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "N-am putut citi fișierul"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Nu s-a găsit un manager de fișiere suportat"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Care dintre codurile de bare găsite dorești să-l folosești?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Pagina %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Dispozitivul dvs. nu pare să aibă o cameră foto/video. Daca are, încercați să vă reporniți dispozitivul. Alternativ, folosiți butonul cu opțiunea 'Mai multe' de mai jos pentru a adăuga un cod de bare prin altă metodă."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Importare anulată"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Exportare anulată"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Utilizează imaginea din spate"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Utilizează imaginea frontală"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Schimbă cardurile folosind butoanele de volum"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Folosiți butoanele de volum pentru a schimba ce card este afișat"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automat"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Coloane in mod orizontal"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Vedere de ansamblu al cardlui"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Valabil de la"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Coloane in mod portret"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Selectează un fișier de tip Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Acest fișier nu este suportat"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "A apărut o eroare"
+    },
+    {
+      "name": "width",
+      "value": "Lățime"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Setează lățimea codului de bare"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Listă de carduri"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Pauză NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Pauză NFC pentru a preveni declanșarea plăților NFC în timpul vizualizării unui card"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "După ce adăugați carduri de fidelitate în Catima, ele vor apărea aici. Dacă aveți carduri, fi-ți sigur că ele nu sunt arhivate."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Card %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Card %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Vă rog să nu rotiți dispozitivul, deoarece acest lucru va anula acțiunea"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Ne cerem scuze, dar %s s-a oprit. Vă rog să ne ajutați să rezolvăm problema, trimițându-ne un raport de eroare."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Dacă este posibil, vă rog să adăugați mai multe detalii despre ce ați făcut aici:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s raport de crash"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Cere să trimiți rapoarte de crash"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Când este activat, veți fi întrebat să raportați crash-ul când se întâmpla. Raporturile de crash nu sunt niciodata trimise automat."
+    },
+    {
+      "name": "copy_value",
+      "value": "Copiază valoarea"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Copiat în clipboard"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Nicio valoare găsită"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Codarea codului de bare"
+    },
+    {
+      "name": "back",
+      "value": "Înapoi"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC este pus pe pauza"
+    },
+    {
+      "name": "change_settings",
+      "value": "Schimbă setările"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Nu s-a putut întrerupe NFC-ul"
+    }
+  ]
+}

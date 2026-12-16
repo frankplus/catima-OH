@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Προσθήκη"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Κάντε κλικ στο + κουμπί για να προσθέσετε μία κάρτα ή προσθέστε από το ⋮ μενού"
+    },
+    {
+      "name": "storeName",
+      "value": "Όνομα"
+    },
+    {
+      "name": "note",
+      "value": "Σημείωση"
+    },
+    {
+      "name": "cardId",
+      "value": "Κωδικός κάρτας"
+    },
+    {
+      "name": "cancel",
+      "value": "Άκυρο"
+    },
+    {
+      "name": "save",
+      "value": "Αποθήκευση"
+    },
+    {
+      "name": "edit",
+      "value": "Επεξεργασία"
+    },
+    {
+      "name": "delete",
+      "value": "Διαγραφή"
+    },
+    {
+      "name": "confirm",
+      "value": "Επιβεβαίωση"
+    },
+    {
+      "name": "ok",
+      "value": "Εντάξει"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Αποστολή…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Επεξεργασία κάρτας"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Προσθήκη κάρτας"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Σάρωση γραμμωτού κώδικα"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Συντόμευση κάρτας"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Προσθέστε μία κάρτα πρώτα"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Δεν ήταν δυνατό να εντοπιστεί η κάρτα"
+    },
+    {
+      "name": "importExport",
+      "value": "Εισαγωγή/Εξαγωγή"
+    },
+    {
+      "name": "exportName",
+      "value": "Εξαγωγή"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Τα αντίγραφα ασφαλείας σας επιτρέπουν να τα εισάγετε σε άλλη συσκευή"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Εισήχθησαν"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Εισαγωγή ανεπιτυχής"
+    },
+    {
+      "name": "importFailed",
+      "value": "Δεν ήταν δυνατή η εισαγωγή"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Εξαγωγή επιτυχής"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Εξαγωγή ανεπιτυχής"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Δεν ήταν δυνατή η εξαγωγή"
+    },
+    {
+      "name": "importing",
+      "value": "Γίνεται εισαγωγή του…"
+    },
+    {
+      "name": "exporting",
+      "value": "Γίνεται εξαγωγή του…"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Εισαγωγή από το σύστημα αρχείων"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Επιλέξτε ένα συγκεκριμένο αρχείο από το σύστημα αρχείων"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Από το σύστημα αρχείων"
+    },
+    {
+      "name": "about",
+      "value": "Σχετικά"
+    },
+    {
+      "name": "app_license",
+      "value": "Άδεια χρήσης υπό GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Σχετικά με %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Έκδοση: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Επιλέξτε γραμμωτό κώδικα"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Μικρογραφία"
+    },
+    {
+      "name": "settings",
+      "value": "Ρυθμίσεις"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Σκοτεινό"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Φωτεινό"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Σύστημα"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Διαγραφή Κάρτας"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Μόνιμη διαγραφή της κάρτας;"
+    },
+    {
+      "name": "action_search",
+      "value": "Αναζήτηση"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Κανένα αποτέλεσμα. Δοκίμασε με διαφορετικές λέξεις."
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Δημιούργησε κάρτες και βάλτες σε αυτή την ομάδα"
+    },
+    {
+      "name": "addManually",
+      "value": "Εισαγωγή γραμμωτού κώδικα με μη αυτόματο τρόπο"
+    },
+    {
+      "name": "never",
+      "value": "Ποτέ"
+    },
+    {
+      "name": "share",
+      "value": "Κοινοποίηση"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Τα δεδομένα θα μεταφερθούν σε τοποθεσία της επιλογής σας"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Θέμα"
+    },
+    {
+      "name": "groupsList",
+      "value": "Ομάδες: %s"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Τιμή γραμμωτού κώδικα"
+    },
+    {
+      "name": "sort",
+      "value": "Ταξινόμηση"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Διαγραφή ομάδας;"
+    },
+    {
+      "name": "moveDown",
+      "value": "Προχώρα κάτω"
+    },
+    {
+      "name": "accept",
+      "value": "Αποδοχή"
+    },
+    {
+      "name": "yes",
+      "value": "Ναι"
+    },
+    {
+      "name": "no",
+      "value": "Όχι"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Επιλογή εικόνας από τη συλλογή"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Λήγει: %s"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Ημερομηνία λήξης"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Διατήρηση ενεργής οθόνης"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Έξοδος"
+    },
+    {
+      "name": "reverse",
+      "value": "...σε αντίστροφη σειρά"
+    },
+    {
+      "name": "version_history",
+      "value": "Ιστορικό έκδοσης"
+    },
+    {
+      "name": "sort_by",
+      "value": "Ταξινόμηση κατά"
+    },
+    {
+      "name": "credits",
+      "value": "Πιστώσεις"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Βοηθήστε να μεταφραστεί η εφαρμογή"
+    },
+    {
+      "name": "source_repository",
+      "value": "Αποθήκη κώδικα"
+    },
+    {
+      "name": "on_github",
+      "value": "στο GitHub"
+    },
+    {
+      "name": "on_google_play",
+      "value": "στο Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Αναφορά σφάλματος"
+    },
+    {
+      "name": "starred",
+      "value": "Αγαπημένα"
+    },
+    {
+      "name": "translate_platform",
+      "value": "στο Weblate"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Εισαγωγή από Loyalty Card Keychain"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Επιλέξτε την εξαγωγή σας από το Loyalty Card Keychain για εισαγωγή. \nΔημιουργήστε το από το μενού Εισαγωγής/Εξαγωγής στο Loyalty Card Keychain επιλέγοντας Εξαγωγή."
+    },
+    {
+      "name": "importFidme",
+      "value": "Εισαγωγή από FidMe"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Επιλέξτε την εξαγωγή σας από το FidMe για εισαγωγή και επιλέξτε χειροκίνητα τους τύπους γραμμωτού κώδικα.\nΔημιουργήστε το από το FidMe προφίλ επιλέγοντας Προστασία Δεδομένων και πατώντας Εξαγωγή δεδομένων."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Επιλέξτε τιμή γραμμωτού κώδικα"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Η τιμή δεν είναι έγκυρη για τον επιλεγμένο γραμμωτό κώδικα"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Επιλογή οπίσθιας εικόνας"
+    },
+    {
+      "name": "removeImage",
+      "value": "Αφαίρεση εικόνας"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Τραβήξτε μια φωτογραφία"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Αλλάξατε τον κωδικό. Θέλετε να ενημερώσετε και τον γραμμωτό κώδικα στην ίδια τιμή;"
+    },
+    {
+      "name": "options",
+      "value": "Επιλογές"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Αυτή η ομάδα είναι άδεια"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Επιπλέον φωτισμός οθόνης"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Το όνομα της ομάδας δεν πρέπει να είναι κενό"
+    },
+    {
+      "name": "group_edit",
+      "value": "Επεξεργασία ομάδας"
+    },
+    {
+      "name": "star",
+      "value": "Προσθήκη στα αγαπημένα"
+    },
+    {
+      "name": "unstar",
+      "value": "Αφαίρεση από τα αγαπημένα"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Δεν ήταν δυνατή η ανάγνωση της εικόνας"
+    },
+    {
+      "name": "currency",
+      "value": "Νόμισμα"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Πολιτική απορρήτου"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Εισαγωγή δεδομένων από"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Lοyalty Card Keychain"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Επιλέξτε την εξαγωγή σας από το Catima για εισαγωγή.\nΔημιουργήστε την από το μενού Εισαγωγή/Εξαγωγή μιας άλλης εφαρμογής Catima πατώντας Εξαγωγή."
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Θέλω να μοιραστώ μερικές κάρτες μαζί σου"
+    },
+    {
+      "name": "editGroup",
+      "value": "Επεξεργασία ομάδας: %s"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Επιλογή εμπρόσθιας εικόνας"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Επιλέξτε την εξαγωγή σας από το Voucher Vault για εισαγωγή. \nΔημιουργήστε το επιλέγοντας Εξαγωγή στο Voucher Vault."
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Ο τύπος γραμμωτού κώδικα δεν μπορεί να εμφανιστεί ακόμα. Μπορεί να υποστηρίζεται σε μια μελλοντική έκδοση της εφαρμογής."
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Εμπρόσθια"
+    },
+    {
+      "name": "photos",
+      "value": "Φωτογραφίες"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Οπίσθια"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Ενημέρωση τιμής γραμμωτού κώδικα;"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Εισάγετε τον κωδικό"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Πρόσφατα χρησιμοποιημένα"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Επιλέξτε μία κάρτα"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Εικόνα %s γραμμωτού κώδικα"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Βιβλιοθήκες τρίτων: %s"
+    },
+    {
+      "name": "license",
+      "value": "Άδεια"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Αν θέλετε να ζητήσετε υποστήριξη, συμπεριλάβετε τις ακόλουθες πληροφορίες:"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Δεδομένα εισήχθησαν"
+    },
+    {
+      "name": "moveUp",
+      "value": "Προχώρα πάνω"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Τύπος γραμμωτού κώδικα"
+    },
+    {
+      "name": "app_resources",
+      "value": "Πηγές τρίτων: %s"
+    },
+    {
+      "name": "selectColor",
+      "value": "Επιλογή χρώματος"
+    },
+    {
+      "name": "setIcon",
+      "value": "Ορισμός εικονιδίου"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Λήξη"
+    },
+    {
+      "name": "points",
+      "value": "Πόντοι"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Δεδομένα εξήχθησαν"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Εμφάνιση πάνω από την οθόνη κλειδώματος"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Δεν βρέθηκε υποστηριζόμενος επιλογέας εικόνων"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Χωρίς γραμμωτό κώδικα"
+    },
+    {
+      "name": "starImage",
+      "value": "Αγαπημένο αστέρι"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Υπόλοιπο: %s"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Δεν ήταν δυνατή η ανάλυση του εισαγόμενου URL"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Βασισμένο στο Loyalty Card Keychain\n\nπνευματικά δικαιώματα © 2016-2020 Branden Archer"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Πνευματικά δικαιώματα © 2019-%d Sylvia van Os"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Θέλω να μοιραστώ μία κάρτα μαζί σου"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Εισάγετε όνομα ομάδας"
+    },
+    {
+      "name": "groups",
+      "value": "Ομάδες"
+    },
+    {
+      "name": "noGroups",
+      "value": "Κάντε κλικ στο + κουμπί ώστε να προσθέσετε ομάδες για κατηγοριοποίηση"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Αυτό το όνομα υπάρχει ήδη"
+    },
+    {
+      "name": "group_updated",
+      "value": "Η ομάδα ενημερώθηκε"
+    },
+    {
+      "name": "all",
+      "value": "Όλες"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Αποτυχία εκκίνησης διαχειριστή αρχείων"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Έξοδος χωρίς αποθήκευση;"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Έληξε: %s"
+    },
+    {
+      "name": "card",
+      "value": "Κάρτα"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Επεξεργασία γραμμωτού κώδικα"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Επιλέξτε ημερομηνία λήξης"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Μετακίνηση του γραμμωτού κώδικα στο πάνω μέρος της οθόνης"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Δεν βρέθηκε γραμμωτός κώδικα"
+    },
+    {
+      "name": "balance",
+      "value": "Υπόλοιπο"
+    },
+    {
+      "name": "importCatima",
+      "value": "Εισαγωγή από Catima"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Εισαγωγή από Voucher Vault"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Όπως ο κωδικός"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Προσθέστε έναν κωδικό για προστασία της εξαγωγής (προαιρετικά)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Εισαγωγή κωδικού"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Δεν ήταν δυνατή η δημιουργία κοινοποιούμενου URL"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Ενεργοποίηση φακού"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Απενεργοποίηση φακού"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Γλώσσα"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Απόλυτο μαύρο φόντο για το μαύρο θέμα"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Σύστημα"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Δημιουργήθηκε από: %s"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Εμφάνιση πληροφοριών"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Όνομα"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "και δεδομένα χρήσης"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Βαθμολογήστε την εφαρμογή"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Αντίγραφο"
+    },
+    {
+      "name": "archive",
+      "value": "Αρχειοθέτηση"
+    },
+    {
+      "name": "archived",
+      "value": "Η κάρτα αρχειοθετήθηκε"
+    },
+    {
+      "name": "unarchived",
+      "value": "Η κάρτα αφαιρέθηκε από το αρχείο"
+    },
+    {
+      "name": "unarchive",
+      "value": "Αφαίρεση από το αρχείο"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Πόσα ξοδέψατε ή λάβατε;"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Αδύνατη η πρόσβαση στην κάμερα"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Αποτυχία ανάκτησης αρχείου εικόνας"
+    },
+    {
+      "name": "previousCard",
+      "value": "Προηγούμενη"
+    },
+    {
+      "name": "nextCard",
+      "value": "Επόμενη"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Ενημέρωση υπολοίπου"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Για να σκανάρετε γραμμωτούς κώδικες, θα χρειαστεί πρόσβαση στην κάμερα από το Catima. Πατήστε εδώ για να δώσετε πρόσβαση."
+    },
+    {
+      "name": "importCards",
+      "value": "Εισαγωγή καρτών"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Εισάγετε ποσό"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Τωρινό υπόλοιπο %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Νέο υπόλοιπο: %s"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Εγκαταστήστε έναν περιηγητή πρώτα"
+    },
+    {
+      "name": "welcome",
+      "value": "Καλώς ήρθατε στο Catima"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Παρακάμπτει το κλείδωμα οθόνης κατά την προβολή μιας κάρτας"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Απαραίτητο για να δουλέψει σε κάποιους σαρωτές"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Δικαίωμα πρόσβασης στην κάμερα απαραίτητο γι' αυτή την ενέργεια…"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Συγχρονισμός με Gadgetbridge"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Πνευματικά δικαιώματα © Sylvia van Os και συνεργάτες"
+    },
+    {
+      "name": "height",
+      "value": "Ύψος"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Μετάβαση στην εμπρόσθια εικόνα"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Μετάβαση στην οπίσθια εικόνα"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Μετάβαση σε γραμμωτό κώδικα"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Ισχύει από: %s"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Διαβάστε τις κάρτες Catima"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Διάβασε τις Κάρτες σου Catima και όλες τους τις λεπτομέρειες, συμπεριλαμβανομένων των σημειώσεων και των εικόνων"
+    },
+    {
+      "name": "donate",
+      "value": "Δωρεά"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Πατήστε παρατεταμένα για επεξεργασία του εικονιδίου"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Δικαίωμα ανάγνωσης του χώρου αποθήκευσης απαραίτητο για αυτήν την ενέργεια…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Ισχύει από"
+    },
+    {
+      "name": "anyDate",
+      "value": "Οποιαδήποτε ημερομηνία"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Επιλέξτε έγκυρη ημερομηνία από"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Ρυθμίστε το ύψος του γραμμωτού κώδικα"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Εμφάνιση ονόματος κάτω από το εικονίδιο"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Μη έγκυρο υπόλοιπο"
+    },
+    {
+      "name": "continue_",
+      "value": "Συνέχεια"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Απόρρητο"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Επιλογή αρχείου PDF"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Για ορισμένες κάρτες, ο γραμμωτός κώδικας διαφέρει από τον αριθμό που αναγράφεται πάνω στην κάρτα. Εξαιτίας αυτού, η εισαγωγή γραμμωτού κώδικα χειροκίνητα ενδέχεται να μην λειτουργεί πάντα. Προτείνεται να σαρώσετε τον γραμμωτό κώδικα με χρήση της κάμερας. Επιθυμείτε να συνεχίσετε;"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Μη έγκυρο ποσό"
+    },
+    {
+      "name": "show_balance",
+      "value": "Προβολή υπολοίπου"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Επιλογές εμφάνισης"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Εμφάνιση καρτών"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Γενικά"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Προβολή αρχειοθετημένων καρτών"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Προσθήκη κάρτας χωρίς γραμμωτό κώδικα"
+    },
+    {
+      "name": "view_online",
+      "value": "Προβολή διαδικτυακά"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Δεν ήταν δυνατή η ανάγνωση του αρχείου"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Δεν ήταν δυνατή η εύρεση υποστηριζόμενου διαχειριστή αρχείων"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Ποιους από τους γραμμωτούς κώδικες που βρέθηκαν θέλετε να χρησιμοποιήσετε;"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Σελίδα %d"
+    },
+    {
+      "name": "spend",
+      "value": "Δαπάνησε"
+    },
+    {
+      "name": "receive",
+      "value": "Λήψη"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Απενεργοποιεί το χρονικό όριο της οθόνης κατά την προβολή μιας κάρτας"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Μειώνει τη χρήση της μπαταρίας στις οθόνες OLED"
+    },
+    {
+      "name": "show_note",
+      "value": "Εμφάνιση σημείωσης"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Περισσότερες επιλογές"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Εισάγετε τον κωδικό αριθμό ή το κείμενο στην κάρτα σας"
+    },
+    {
+      "name": "show_validity",
+      "value": "Εμφάνιση εγκυρότητας"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Προσθέστε μια κάρτα με διαφορετικό τρόπο"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Ο κωδικός αριθμός της κάρτας δεν πρέπει να είναι κενός"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Επιτρέπει στην εφαρμογή Gadgetbridge να συγχρονίζει τις κάρτες σας με τα υποστηριζόμενα ρολόγια"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Το πεδίο δεν πρέπει να είναι κενό"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Εισάγετε τον κωδικό αριθμό ή το κείμενο στην κάρτα σας και πατήστε τον γραμμωτό κώδικα που μοιάζει με αυτόν της κάρτας σας."
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Συνιστάται η σάρωση"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Η συσκευή σας δεν φαίνεται να διαθέτει κάμερα. Αν έχει, δοκιμάστε να κάνετε επανεκκίνηση της συσκευής. Διαφορετικά, χρησιμοποιήστε το κουμπί Περισσότερες επιλογές παρακάτω για να προσθέσετε έναν γραμμωτό κώδικα με άλλο τρόπο."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Η εισαγωγή ακυρώθηκε"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Η εξαγωγή ακυρώθηκε"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Χρήση εμπρόσθιας εικόνας"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Χρήση οπίσθιας εικόνας"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Εναλλαγή καρτών με τα κουμπιά έντασης"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Χρησιμοποιήστε τα κουμπιά έντασης ήχου για να αλλάξετε την κάρτα που εμφανίζεται"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Στήλες σε οριζόντια λειτουργία"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Επισκόπηση καρτών"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Στήλες σε κατακόρυφη λειτουργία"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Αυτόματα"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Συνέβη ένα σφάλμα"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Το αρχείο δεν υποστηρίζεται"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Επιλέξτε αρχείο Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Έγκυρα από"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Ορισμός πλάτους γραμμωτού κώδικα"
+    },
+    {
+      "name": "width",
+      "value": "Πλάτος"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Αφού προσθέσετε μερικές κάρτες επιβράβευσης στο Catima, θα εμφανιστούν εδώ. Εάν έχετε κάρτες, βεβαιωθείτε ότι δεν είναι όλες αρχειοθετημένες."
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Λίστα καρτών"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Κάρτα %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Κάρτα %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Μην περιστρέφετε τη συσκευή, καθώς αυτό θα ακυρώσει την ενέργεια"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Λυπούμαστε, αλλά το %s παρουσίασε σφάλμα. Βοηθήστε μας να διορθώσουμε αυτό το πρόβλημα, στέλνοντάς μας μια αναφορά σφάλματος."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Αν είναι δυνατόν, προσθέστε περισσότερες λεπτομέρειες σχετικά με το τι κάνατε εδώ:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Αναφορά σφάλματος %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Ερώτηση για αποστολή αναφορών σφαλμάτων"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Όταν είναι ενεργοποιημένη, θα σας ζητηθεί να αναφέρετε ένα σφάλμα όταν συμβεί. Οι αναφορές σφάλματος δεν αποστέλλονται ποτέ αυτόματα."
+    },
+    {
+      "name": "copy_value",
+      "value": "Αντιγραφή τιμής"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Αντιγράφηκε στο πρόχειρο"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Δεν βρέθηκε τιμή"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Κωδικοποίηση γραμμωτού κώδικα"
+    },
+    {
+      "name": "back",
+      "value": "Πίσω"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Παύση NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Παύση του NFC για την αποτροπή ενεργοποίησης πληρωμών NFC κατά την προβολή μιας κάρτας"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "Το NFC είναι σε παύση"
+    },
+    {
+      "name": "change_settings",
+      "value": "Αλλαγή ρυθμίσεων"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Αποτυχία παύσης NFC"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Πρόσφατα προστεθέντα"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Μεγέθυνση μπροστινής εικόνας"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Μεγέθυνση πίσω εικόνας"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Εμφάνιση ταυτότητας κάρτας"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Άνοιγμα στη συλλογή εικόνων"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Συγχρονισμός με Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Επιτρέπει στην συνοδευτική εφαρμογή Wear OS να διαβάζει τις κάρτες σας μέσω Bluetooth"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Η Catima χρειάζεται τα δικαιώματα που απορρίψατε για να συγχρονιστεί με το Wear OS smartwatch σας"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "Επιτρεπόμενες συσκευές Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Διαχείριση συσκευών που επιτρέπεται να συγχρονίζονται μέσω Bluetooth"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "Δεν επιτρέπονται συσκευές"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Αποκλεισμένες συσκευές Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Διαχείριση αποκλεισμένων συσκευών Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Δεν υπάρχουν αποκλεισμένες συσκευές"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Αφαίρεση συσκευής;"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Να καταργηθεί η %1$s από το Catima; Δεν θα είναι πλέον δυνατός ο συγχρονισμός των καρτών σας."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Να καταργηθεί η %1$s από τη λίστα αποκλεισμένων; Θα μπορεί να ζητήσει ξανά πρόσβαση."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Αφαίρεση"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Αγγίξτε μια συσκευή για να την καταργήσετε."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Σύζευξη συσκευών Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Η συσκευή Wear OS θέλει συγχρονισμό"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Να επιτραπεί στη %1$s η πρόσβαση στις κάρτες σας;"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Να επιτραπεί"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Φραγή"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "Η %1$s έχει πλέον δικαίωμα συγχρονισμού."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "Η %1$s έχει αποκλειστεί."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Νέο αίτημα εξουσιοδότησης από %1$s"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "Αυτή η συσκευή είχε προηγουμένως εξουσιοδοτηθεί, αλλά τώρα παρουσιάζει διαφορετικό διακριτικό ταυτότητας. Αυτό συμβαίνει όταν η εφαρμογή Wear OS επανεγκαθίσταται ή τα δεδομένα της διαγράφονται. Μπορεί επίσης να υποδεικνύει μια προσπάθεια πλαστογράφησης MAC Bluetooth.\n\nΑποδεχθείτε μόνο εάν επανεγκαταστήσατε πρόσφατα την εφαρμογή Catima Wear OS σε αυτό το ρολόι."
+    },
+    {
+      "name": "open_settings",
+      "value": "Άνοιγμα ρυθμίσεων"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Συνοδευτική εφαρμογή Wear OS"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Ο συγχρονισμός Wear OS του Catima είναι ενεργός"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Συγχρονισμός smartwatch"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Αποτυχία εκκίνησης της υπηρεσίας συγχρονισμού Wear OS"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Σοβαρό σφάλμα συγχρονισμού Wear OS"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Το Android απέκλεισε την εκκίνηση της υπηρεσίας Wear OS"
+    },
+    {
+      "name": "view_more",
+      "value": "Εμφάνιση περισσότερων"
+    }
+  ]
+}

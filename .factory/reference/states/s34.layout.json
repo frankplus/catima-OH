@@ -1,0 +1,389 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "type": "ViewGroup",
+    "id": "toolbar",
+    "b": [
+     0,
+     0.0533,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "desc": "Navigate up",
+    "click": true,
+    "b": [
+     0,
+     0.0575,
+     0.1361,
+     0.1188
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Edit card",
+    "b": [
+     0.1454,
+     0.0721,
+     0.3556,
+     0.1046
+    ],
+    "leaf": true
+   },
+   {
+    "type": "HorizontalScrollView",
+    "id": "tabs",
+    "b": [
+     0,
+     0.1233,
+     1,
+     0.1758
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "desc": "Card",
+    "b": [
+     0,
+     0.1233,
+     0.3333,
+     0.1758
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Card",
+    "b": [
+     0.1296,
+     0.1388,
+     0.2028,
+     0.16
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "desc": "Options",
+    "click": true,
+    "b": [
+     0.3333,
+     0.1233,
+     0.6667,
+     0.1758
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Options",
+    "b": [
+     0.4398,
+     0.1388,
+     0.5602,
+     0.16
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "desc": "Photos",
+    "click": true,
+    "b": [
+     0.6667,
+     0.1233,
+     1,
+     0.1758
+    ]
+   },
+   {
+    "type": "TextView",
+    "text": "Photos",
+    "b": [
+     0.7778,
+     0.1388,
+     0.8889,
+     0.16
+    ]
+   },
+   {
+    "type": "TableLayout",
+    "id": "cardPart",
+    "b": [
+     0,
+     0.1758,
+     1,
+     0.8733
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "thumbnail",
+    "desc": "Thumbnail",
+    "click": true,
+    "b": [
+     0.0241,
+     0.195,
+     0.1361,
+     0.2454
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "thumbnailEditIcon",
+    "b": [
+     0.075,
+     0.2179,
+     0.1259,
+     0.2408
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "storeNameField",
+    "b": [
+     0.175,
+     0.1867,
+     0.9759,
+     0.2537
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "storeNameEdit",
+    "text": "Bakery",
+    "click": true,
+    "b": [
+     0.175,
+     0.1925,
+     0.9759,
+     0.2537
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "cardIdField",
+    "b": [
+     0.0241,
+     0.2646,
+     0.9759,
+     0.3317
+    ]
+   },
+   {
+    "type": "EditText",
+    "id": "cardIdView",
+    "text": "998877",
+    "click": true,
+    "b": [
+     0.0241,
+     0.2704,
+     0.9759,
+     0.3317
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "barcodeIdView",
+    "b": [
+     0.0241,
+     0.3425,
+     0.9759,
+     0.4096
+    ]
+   },
+   {
+    "type": "Spinner",
+    "id": "barcodeIdField",
+    "text": "Same as ID",
+    "click": true,
+    "b": [
+     0.0241,
+     0.3483,
+     0.9759,
+     0.4096
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_end_icon",
+    "desc": "Show dropdown menu",
+    "checked": false,
+    "b": [
+     0.8593,
+     0.3525,
+     0.9759,
+     0.405
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "barcodeTypeView",
+    "b": [
+     0.0241,
+     0.4204,
+     0.9759,
+     0.4875
+    ]
+   },
+   {
+    "type": "Spinner",
+    "id": "barcodeTypeField",
+    "text": "Code 128",
+    "click": true,
+    "b": [
+     0.0241,
+     0.4263,
+     0.9759,
+     0.4875
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_end_icon",
+    "desc": "Show dropdown menu",
+    "checked": false,
+    "b": [
+     0.8593,
+     0.4304,
+     0.9759,
+     0.4829
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "barcodeEncodingView",
+    "b": [
+     0.0241,
+     0.4983,
+     0.9759,
+     0.5654
+    ]
+   },
+   {
+    "type": "Spinner",
+    "id": "barcodeEncodingField",
+    "text": "ISO-8859-1",
+    "click": true,
+    "b": [
+     0.0241,
+     0.5042,
+     0.9759,
+     0.5654
+    ]
+   },
+   {
+    "type": "ImageButton",
+    "id": "text_input_end_icon",
+    "desc": "Show dropdown menu",
+    "checked": false,
+    "b": [
+     0.8593,
+     0.5083,
+     0.9759,
+     0.5608
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "barcodeLayout",
+    "b": [
+     0.0241,
+     0.5763,
+     0.9759,
+     0.795
+    ]
+   },
+   {
+    "type": "ImageView",
+    "id": "barcode",
+    "desc": "Image Code 128 barcode",
+    "click": true,
+    "b": [
+     0.0241,
+     0.5763,
+     0.9759,
+     0.795
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "barcodeCaptureLayout",
+    "b": [
+     0,
+     0.795,
+     1,
+     0.8733
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "enterButton",
+    "text": "Edit barcode",
+    "click": true,
+    "b": [
+     0.0287,
+     0.8079,
+     0.9713,
+     0.8604
+    ]
+   },
+   {
+    "type": "FloatingActionButton",
+    "id": "fabSave",
+    "desc": "Save",
+    "click": true,
+    "b": [
+     0.825,
+     0.895,
+     0.9611,
+     0.9563
+    ]
+   },
+   {
+    "type": "View",
+    "id": "navigationBarBackground",
+    "b": [
+     0,
+     0.9738,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

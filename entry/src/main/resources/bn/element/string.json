@@ -1,0 +1,248 @@
+{
+  "string": [
+    {
+      "name": "settings_locale",
+      "value": "ভাষা"
+    },
+    {
+      "name": "action_search",
+      "value": "খুঁজুন"
+    },
+    {
+      "name": "save",
+      "value": "সংরক্ষণ"
+    },
+    {
+      "name": "cardId",
+      "value": "কার্ড আইডি"
+    },
+    {
+      "name": "barcodeType",
+      "value": "বারকোডের ধরন"
+    },
+    {
+      "name": "about",
+      "value": "সম্পর্কিত"
+    },
+    {
+      "name": "card",
+      "value": "কার্ড"
+    },
+    {
+      "name": "yes",
+      "value": "হ্যাঁ"
+    },
+    {
+      "name": "ok",
+      "value": "ঠিক আছে"
+    },
+    {
+      "name": "sendLabel",
+      "value": "পাঠান…"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "নাম"
+    },
+    {
+      "name": "previousCard",
+      "value": "পূর্ববর্তী"
+    },
+    {
+      "name": "all",
+      "value": "সকল"
+    },
+    {
+      "name": "never",
+      "value": "কখনো না"
+    },
+    {
+      "name": "currency",
+      "value": "মুদ্রা"
+    },
+    {
+      "name": "no",
+      "value": "না"
+    },
+    {
+      "name": "nextCard",
+      "value": "পরবর্তী"
+    },
+    {
+      "name": "action_add",
+      "value": "যুক্ত করুন"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "কিছু কার্ড তৈরি করুন এবং তারপর সেগুলিকে এখানে গ্রুপে বরাদ্দ করুন।"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "কোন ফলাফল নেই. আপনার অনুসন্ধান পরিবর্তন করার চেষ্টা করুন."
+    },
+    {
+      "name": "storeName",
+      "value": "নাম"
+    },
+    {
+      "name": "note",
+      "value": "বিঃদ্রঃ"
+    },
+    {
+      "name": "star",
+      "value": "ফেভারিটে যোগ করুন"
+    },
+    {
+      "name": "noBarcode",
+      "value": "বারকোড নেই"
+    },
+    {
+      "name": "unstar",
+      "value": "পছন্দের তালিকা থেকে অপসারণ"
+    },
+    {
+      "name": "cancel",
+      "value": "বাতিল করুন"
+    },
+    {
+      "name": "edit",
+      "value": "সম্পাদনা করুন"
+    },
+    {
+      "name": "delete",
+      "value": "মুছে ফেলা"
+    },
+    {
+      "name": "confirm",
+      "value": "নিশ্চিত করুন"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "এই কার্ডটি স্থায়ীভাবে মুছবেন?"
+    },
+    {
+      "name": "share",
+      "value": "শেয়ার করুন"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "কার্ড সম্পাদনা করুন"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "কার্ড যোগ করুন"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "বারকোড স্ক্যান করুন"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "কার্ড মুছুন"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "একটি কার্ড যোগ করতে + প্লাস বোতামে ক্লিক করুন বা ⋮ মেনু থেকে আমদানি করুন।"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "কার্ড শর্টকাট"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "প্রথমে একটি কার্ড যোগ করুন"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "কার্ডটি খুঁজে পাওয়া যায়নি"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "ছবি %s বারকোড"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "ক্যামেরাটি ব্যবহার করা যাচ্ছে না"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "দেওয়া URL-টি প্রক্রিয়া করা যাচ্ছে না"
+    },
+    {
+      "name": "exporting",
+      "value": "রপ্তানি করা হচ্ছে…"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "বারকোড স্ক্যান করার জন্য, ক্যাটিমা কে ক্যামেরাটি ব্যবহার করার অনুমতি দিতে হবে। এইখানে টাচ করে আপনার অনুমতি সেটিংস পালটে নিন।"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "অন্ধকার"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "ডেটাটি আপনার পছন্দের জায়গায় রাখা হবে।"
+    },
+    {
+      "name": "importFailed",
+      "value": "আমদানি করা গেল না"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "সমস্ত ক্যাটিমা কার্ডস এবং তার তথ্য পড়ুন, নোট্স আর ছবি সহ"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "আমদানি ব্যর্থ"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "নিজের ডেটা সংরক্ষণ করে রাখলে পরে সেটা অন্য ডিভাইসে সরিয়ে নিতে পারবেন।"
+    },
+    {
+      "name": "importExport",
+      "value": "আমদানি/রপ্তানি"
+    },
+    {
+      "name": "importing",
+      "value": "আমদানি করা হচ্ছে…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "রপ্তানি করা যাচ্ছে না"
+    },
+    {
+      "name": "exportName",
+      "value": "আমদানি/রপ্তানি"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "এই কাজটির জন্য ক্যামেরা ব্যবহার করার অনুমতি লাগবে…"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "আমদানি শেষ"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "রপ্তানি শেষ"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "কাটিমা কার্ডস পড়ুন"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "এই কাজটির জন্য ফোনের স্টোরেজ দেখার অনুমতি লাগবে…"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "রপ্তানি ব্যর্থ"
+    },
+    {
+      "name": "app_name",
+      "value": "ক্যাটিমা"
+    }
+  ]
+}

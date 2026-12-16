@@ -1,0 +1,1192 @@
+{
+  "string": [
+    {
+      "name": "noGiftCards",
+      "value": "Натисніть кнопку + плюс, щоб додати картку, або імпортуйте її з меню ⋮"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Збільшити яскравість екрана"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Виберіть штрих-код"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Скануйте штрих-код"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Без штрих-коду"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Тип штрих-коду"
+    },
+    {
+      "name": "no",
+      "value": "НІ"
+    },
+    {
+      "name": "yes",
+      "value": "Так"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Ви змінили ID. Чи ви бажаєте оновити штрих-код для використання цього ж значення?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Оновити значення штрих-коду?"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Значення недійсне для вибраного типу штрих-коду"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Цей тип штрих-коду поки що не відображається. Підтримку може бути додано в подальших версіях застосунку."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Встановіть значення штрих-коду"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Таке ж як ID"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Значення штрих-коду"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Виберіть експорт зі Сховища ваучерів для імпорту.\nСтворіть його, натиснувши «Експорт» у Сховищі ваучерів."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Імпорт з Voucher Vault"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Виберіть експорт із брелока картки лояльності для імпорту.\nСтворіть його з меню «Імпорт/Експорт» у брелоку картки лояльності, натиснувши «Експорт»."
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Виберіть експорт із Catima для імпорту.\nСтворіть його з меню Імпорт/експорт іншого застосунку Catima, натиснувши «Експорт»."
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Імпорт з Loyalty Card Keychain"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Виберіть експорт із FidMe для імпорту та після цього вручну виберіть типи штрих-кодів.\nСтворіть його зі свого профілю FidMe, вибравши «Захист даних» та натиснувши «Витягти мої дані»."
+    },
+    {
+      "name": "importFidme",
+      "value": "Імпорт з FidMe"
+    },
+    {
+      "name": "importCatima",
+      "value": "Імпорт з Catima"
+    },
+    {
+      "name": "accept",
+      "value": "Прийняти"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Політика конфіденційності"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Брелок для картки лояльності"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Імпортувати дані з"
+    },
+    {
+      "name": "points",
+      "value": "Бали"
+    },
+    {
+      "name": "currency",
+      "value": "Валюта"
+    },
+    {
+      "name": "balance",
+      "value": "Баланс"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Не вдалося прочитати зображення"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Жодного штрих-коду не знайдено"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Посунути штрих-код наверх екрану"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Оберіть дату"
+    },
+    {
+      "name": "never",
+      "value": "Ніколи"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Дата закінчення терміну дії"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Редагувати штрих-код"
+    },
+    {
+      "name": "card",
+      "value": "Картка"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Баланс: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Термін дії закінчився: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Термін дії закінчується: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Групи: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Оберіть зображення з галереї"
+    },
+    {
+      "name": "addManually",
+      "value": "Ввести штрих-код вручну"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Вийти без збереження?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Вихід"
+    },
+    {
+      "name": "moveDown",
+      "value": "Посунути донизу"
+    },
+    {
+      "name": "moveUp",
+      "value": "Посунути вгору"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Не вдалося відкрити файловий менеджер"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Видалити групу?"
+    },
+    {
+      "name": "all",
+      "value": "Усі"
+    },
+    {
+      "name": "noGroups",
+      "value": "Натисніть кнопку «+» з плюсом, щоб додати групи для категоризації"
+    },
+    {
+      "name": "groups",
+      "value": "Групи"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Введіть ім'я групи"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Дані експортовано"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Дані імпортовано"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Я хочу поділитися з тобою карткою"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Показувати над екраном блокування"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Не вимикати екран"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Темна"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Світла"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Системна"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Тема"
+    },
+    {
+      "name": "settings",
+      "value": "Налаштування"
+    },
+    {
+      "name": "starImage",
+      "value": "Улюблена зірка"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Ескіз"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Я хочу поділитися з тобою деякими картками"
+    },
+    {
+      "name": "app_resources",
+      "value": "Сторонні ресурси: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Бібліотеки сторонніх розробників: %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Версія: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Про %s"
+    },
+    {
+      "name": "app_license",
+      "value": "Вільне копілефт програмне забезпечення, ліцензоване GPLv3+"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Створено на основі Loyalty Card Keychain\n\nавторські права © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Авторські права © 2019–%d Sylvia van Os та співавтори"
+    },
+    {
+      "name": "about",
+      "value": "Про застосунок"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Обрати файл"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Оберіть потрібний файл у провіднику"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Імпорт з файлу"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Дані будуть записані у вибране вами місце"
+    },
+    {
+      "name": "exporting",
+      "value": "Експорт…"
+    },
+    {
+      "name": "importing",
+      "value": "Імпорт…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Не вдалося здійснити експорт"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Помилка експорту"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Експортовано"
+    },
+    {
+      "name": "importFailed",
+      "value": "Не вдалося здійснити імпорт"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Помилка імпорту"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Імпортовано"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Резервне копіювання даних дозволяє перенести їх на інший пристрій"
+    },
+    {
+      "name": "exportName",
+      "value": "Експорт"
+    },
+    {
+      "name": "importExport",
+      "value": "Імпорт/експорт"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Не вдалося проаналізувати URI імпорту"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Не вдалося знайти цю картку"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Спочатку додайте картку"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Скорочення картки"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Додати картку"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Редагувати картку"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Відправити…"
+    },
+    {
+      "name": "share",
+      "value": "Поділитися"
+    },
+    {
+      "name": "ok",
+      "value": "Добре"
+    },
+    {
+      "name": "confirm",
+      "value": "Підтвердити"
+    },
+    {
+      "name": "delete",
+      "value": "Видалити"
+    },
+    {
+      "name": "edit",
+      "value": "Редагувати"
+    },
+    {
+      "name": "save",
+      "value": "Зберегти"
+    },
+    {
+      "name": "cancel",
+      "value": "Скасувати"
+    },
+    {
+      "name": "unstar",
+      "value": "Видалити з улюблених"
+    },
+    {
+      "name": "star",
+      "value": "Додати до улюблених"
+    },
+    {
+      "name": "cardId",
+      "value": "ID картки"
+    },
+    {
+      "name": "note",
+      "value": "Примітка"
+    },
+    {
+      "name": "storeName",
+      "value": "Назва"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Збігів не знайдено. Спробуйте змінити параметри пошуку."
+    },
+    {
+      "name": "action_add",
+      "value": "Додати"
+    },
+    {
+      "name": "action_search",
+      "value": "Пошук"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Вимкнути спалах"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Увімкнути спалах"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Не вдалося створити URL-адресу для спільного використання"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Введіть пароль"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Зробити світлину"
+    },
+    {
+      "name": "removeImage",
+      "value": "Видалити зображення"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Встановити зображення тильної сторони"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Встановити зображення лицьової сторони"
+    },
+    {
+      "name": "photos",
+      "value": "Світлини"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Тильна сторона"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Лицьова сторона"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Видалити картку"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Видалити цю картку назавжди?"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Системна"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Мова"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Стало можливим завдяки: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Пуста група"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Зображення штрих-коду %s"
+    },
+    {
+      "name": "sort_by",
+      "value": "Сортувати за"
+    },
+    {
+      "name": "reverse",
+      "value": "… у зворотному порядку"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Термін дії"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Останній використаний"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Назва"
+    },
+    {
+      "name": "sort",
+      "value": "Сортувати"
+    },
+    {
+      "name": "version_history",
+      "value": "Історія версій"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Допомогти з перекладом застосунку"
+    },
+    {
+      "name": "license",
+      "value": "Ліцензія"
+    },
+    {
+      "name": "source_repository",
+      "value": "Репозиторій вихідного коду"
+    },
+    {
+      "name": "on_github",
+      "value": "на GitHub"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "та використання даних"
+    },
+    {
+      "name": "credits",
+      "value": "Подяки"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Оцінити застосунок"
+    },
+    {
+      "name": "on_google_play",
+      "value": "у Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Повідомити про помилку"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Встановіть пароль для захисту експорту (необов'язково)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Введіть пароль"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Назва групи не повинна бути порожньою"
+    },
+    {
+      "name": "group_updated",
+      "value": "Групу оновлено"
+    },
+    {
+      "name": "editGroup",
+      "value": "Група редагування: %s"
+    },
+    {
+      "name": "group_edit",
+      "value": "Змінити групу"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Група з такою назвою вже існує"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Створіть кілька карток, а потім розподіліть їх між групами тут"
+    },
+    {
+      "name": "selectColor",
+      "value": "Вибір кольору"
+    },
+    {
+      "name": "setIcon",
+      "value": "Вибір мініатюри"
+    },
+    {
+      "name": "translate_platform",
+      "value": "на Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Оберіть картку"
+    },
+    {
+      "name": "options",
+      "value": "Параметри"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Відобразити дані"
+    },
+    {
+      "name": "starred",
+      "value": "Обране"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Повністю чорний фон для темної теми"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Якщо ви хочете отримати техпідтримку, додайте цю інформацію:"
+    },
+    {
+      "name": "unarchive",
+      "value": "Розархівувати"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Дублювати"
+    },
+    {
+      "name": "archive",
+      "value": "Архівувати"
+    },
+    {
+      "name": "archived",
+      "value": "Картка архівована"
+    },
+    {
+      "name": "unarchived",
+      "value": "Картка розархівована"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Не вдалося знайти підтримуваний засіб вибору зображень"
+    },
+    {
+      "name": "previousCard",
+      "value": "Попередня"
+    },
+    {
+      "name": "nextCard",
+      "value": "Наступна"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Спочатку встановіть браузер"
+    },
+    {
+      "name": "welcome",
+      "value": "Ласкаво просимо до Catima"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Збій доступу до файлу зображення"
+    },
+    {
+      "name": "importCards",
+      "value": "Імпорт карток"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Скільки ви витратили або отримали?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Введіть суму"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Поточний баланс: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Новий баланс: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Не вдалося отримати доступ до камери"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Для сканування штрих-кодів, Catima потрібен доступ до вашої камери. Натисніть тут, щоб змінити дозволи."
+    },
+    {
+      "name": "updateBalance",
+      "value": "Оновити баланс"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Дозвіл на читання сховища, необхідний для цієї дії…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Дозвіл на доступ до камери, необхідний для цієї дії…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Дійсний від"
+    },
+    {
+      "name": "anyDate",
+      "value": "Будь-яка дата"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Виберіть термін дії з дати"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Дійсний від: %s"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Перемкнутися на лицьову сторону"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Перемкнутися на зворотню сторону"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Перемкнутися на штрих-код"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Встановити висоту штрих-коду"
+    },
+    {
+      "name": "height",
+      "value": "Висота"
+    },
+    {
+      "name": "donate",
+      "value": "Пожертвувати"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Тривале натискання для редагування мініатюри"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Показати назву під мініатюрою зображення"
+    },
+    {
+      "name": "show_note",
+      "value": "Показати примітку"
+    },
+    {
+      "name": "show_validity",
+      "value": "Показати термін дії"
+    },
+    {
+      "name": "show_balance",
+      "value": "Показати баланс"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Читайте картки Catima"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Дозволити Gadgetbridge синхронізувати ваші картки з підтримуваними смарт-годинниками"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "читайте ваші картки Catima та всю інформацію на них, включно з примітками та зображеннями"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Необхідно для роботи деяких сканерів"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Продовжити тайм-аут екрана під час перегляду картки"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Ігнорування блокування екрана під час перегляду картки"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Синхронізація з Gadgetbridge"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Зменшує використання батареї на OLED екранах"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Перегляд картки"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Загальні"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Конфіденційність"
+    },
+    {
+      "name": "view_online",
+      "value": "Переглянути онлайн"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Параметри відображення"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Авторські права © Sylvia van Os та співавтори"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Показати архівовані картки"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID картки не повинен бути порожнім"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Неправильний баланс"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Додати картку іншим способом"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Введіть ID або текст на вашій картці та натисніть на штрих-код, який виглядає як той, що на вашій картці."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Більше опцій"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Введіть ID або текст на вашій картці"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Додати картку без штрих-коду"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Поле вводу не повинно бути порожнім"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Для деяких карток значення штрих-коду відрізняється від номера, вказаного на картці. Через це введення штрих-коду вручну не завжди може працювати. Рекомендується замість цього відсканувати штрих-код за допомогою камери. Ви все одно хочете продовжити?"
+    },
+    {
+      "name": "continue_",
+      "value": "Продовжити"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Рекомендується відсканувати"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Не вдалося знайти підтримуваний файловий менеджер"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Який зі знайдених штрих-кодів ви хочете використати?"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Виберіть PDF файл"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Не вдалося прочитати файл"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Сторінка %d"
+    },
+    {
+      "name": "spend",
+      "value": "Витратити"
+    },
+    {
+      "name": "receive",
+      "value": "Отримайте"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Неправильна сума"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Ваш пристрій може не мати камери. перезавантажте пристрій, якщо це не так. В іншому випадку додайте штрих-код за допомогою кнопки \"Більше опцій\"."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Імпортування скасовано"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Експортування скасовано"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Використати фронтальне зображення"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Використати зворотне зображення"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Перемикайте карти за допомогою кнопок гучності"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Використовуйте кнопки гучності, щоб змінити картку, яка відображається"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Автоматичний"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Огляд карток"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Стовпці в портретному режимі"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Стовпці в ландшафтному режимі"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Цей файл не підтримується"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Сталася помилка"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Виберіть файл Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Дійсний з"
+    },
+    {
+      "name": "width",
+      "value": "Ширина"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Встановити ширину штрих-коду"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Список карток"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Після того, як ви додасте кілька карток лояльності в Catima, вони з’являться тут. Якщо у вас є картки, переконайтеся, що вони не всі заархівовані."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Картка %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Картка %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Будь ласка, не повертайте пристрій, оскільки це скасує дію"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Вибачте, але %s аварійно завершив роботу. Будь ласка, допоможіть нам вирішити цю проблему, надіславши нам звіт про помилку."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Якщо можливо, додайте, будь ласка, більше деталей про те, що ви тут робили:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Звіт про збій %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Запит на надсилання звітів про збої"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Якщо цю функцію ввімкнено, вам буде запропоновано повідомити про збій, коли він станеться. Звіти про збої ніколи не надсилаються автоматично."
+    },
+    {
+      "name": "copy_value",
+      "value": "Копіювати значення"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Скопійовано в буфер обміну"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Значення не знайдено"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Кодування штрих-кодів"
+    },
+    {
+      "name": "back",
+      "value": "Назад"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Зупинити NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Зупиняє NFC щоб уникнути NFC платежів під час перегляду карти"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC зупинений"
+    },
+    {
+      "name": "change_settings",
+      "value": "Змінити налаштування"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Не вдалось зупинити NFC"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Масштабування переднього зображення"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Масштабування зворотного зображення"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "Заблоковані пристрої Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "Керування заблокованими пристроями Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "Немає заблокованих пристроїв"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "Видалити пристрій?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Видалити %1$s з Catima? Синхронізацію карток буде вимкнено."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Видалити %1$s зі списку заблокованих? Запит на з'єднання буде знову доступний."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Видалити"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Натисніть на пристрій для видалення."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Парування пристроїв Wear OS"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Пристрій Wear OS хоче синхронізуватися"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Дозволити %1$s доступ до ваших карток?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Дозволити"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Заблокувати"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s тепер дозволено синхронізацію."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s було заблоковано."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Новий запит на авторизацію від %1$s"
+    }
+  ]
+}

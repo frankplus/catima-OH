@@ -1,0 +1,944 @@
+{
+  "string": [
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "storeName",
+      "value": "Nombre"
+    },
+    {
+      "name": "cancel",
+      "value": "Cancelar"
+    },
+    {
+      "name": "action_search",
+      "value": "Buscar"
+    },
+    {
+      "name": "action_add",
+      "value": "Agregar"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Error al importar"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "¿Desea eliminar la tarjeta permanentemente?"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Exportado"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Error en la exportación"
+    },
+    {
+      "name": "exportFailed",
+      "value": "No se pudo exportar"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Sin código de barra"
+    },
+    {
+      "name": "edit",
+      "value": "Editar"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Pulsá el botón + para agregar una tarjeta de regalo, o importá una desde el menú"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Crea tarjetas de regalo, y asignales un grupo"
+    },
+    {
+      "name": "note",
+      "value": "Nota"
+    },
+    {
+      "name": "unstar",
+      "value": "Borrar de favoritos"
+    },
+    {
+      "name": "importExport",
+      "value": "Importar/Exportar"
+    },
+    {
+      "name": "exportName",
+      "value": "Exportar"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Crear una copia de seguridad de sus datos, permite moverlos hacia otro dispositivo"
+    },
+    {
+      "name": "importing",
+      "value": "Importando…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportando…"
+    },
+    {
+      "name": "save",
+      "value": "Guardar"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "No se pudo procesar la URI importada"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Tipo de código de barra"
+    },
+    {
+      "name": "confirm",
+      "value": "Confirmar"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Enviando…"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Agregar tarjeta al principio"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Sin resultados. Intente cambiando su búsqueda."
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "No se ha podido encontrar la tarjeta"
+    },
+    {
+      "name": "cardId",
+      "value": "ID Tarjeta"
+    },
+    {
+      "name": "star",
+      "value": "Agregar a favoritos"
+    },
+    {
+      "name": "delete",
+      "value": "Eliminar"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Eliminar tarjeta"
+    },
+    {
+      "name": "share",
+      "value": "Compartir"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Agregar tarjeta"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Escanear código de barra"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Acceso rápido de tarjeta"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Editar tarjeta"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Importado"
+    },
+    {
+      "name": "importFailed",
+      "value": "No se pudo importar"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Imagen de %s un código de barras"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "No se pudo abrir el explorador de archivos"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Quiero compartirte algunas tarjetas"
+    },
+    {
+      "name": "points",
+      "value": "Puntos"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Balance inválido"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Acerca de %s"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Editar código de barras"
+    },
+    {
+      "name": "removeImage",
+      "value": "Remover imágen"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Tomar una foto"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "No se pudo acceder a la cámara"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "El valor no es válido para el tipo de código de barras seleccionado"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Fecha de vencimiento"
+    },
+    {
+      "name": "currency",
+      "value": "Moneda"
+    },
+    {
+      "name": "group_edit",
+      "value": "Editar grupo"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Versión: %s"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Imágen dorsal"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Para escanear códigos de barra, Catima necesitará acceso a la cámara. Presione aquí para cambiar la configuración de sus permisos."
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Cartera para Tarjetas de Fidelización"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Importar desde su sistema de archivos"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Salir"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Expira: %s"
+    },
+    {
+      "name": "all",
+      "value": "Todo"
+    },
+    {
+      "name": "moveUp",
+      "value": "Mover hacia arriba"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "No se ha encontrado un código de barras"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Balance: %s"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Oscuro"
+    },
+    {
+      "name": "importFidme",
+      "value": "Importar desde FidMe"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Deshabilita el bloqueo de pantalla mientras se ve una tarjeta"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Los datos serán escritos a una ubicación de tu elección"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Basado en Loyalty Card Keychain\n\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Seleccione su exportado desde Voucher Vault para importarlo.\nCréelo presionando la opción Exportar en Voucher Vault."
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importar datos desde"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Imágen frontal"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Sistema"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Establecer imágen dorsal"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Iluminar la pantalla de visualización del código de barras"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Elija la fecha de vencimiento"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Lea sus tarjetas Catima y todo sus detalles, incluyendo notas e imágenes"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Este tipo de código de barras aún no puede ser visualizado. Es posible que sea soportado en una versión futura de la aplicación."
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Expirado: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Grupos: %s"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Necesario para que algunos escáneres funcionen correctamente"
+    },
+    {
+      "name": "starImage",
+      "value": "Estrella favorita"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Mover el código de barras al tope de la pantalla"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "El nombre del grupo no debe estar vacío"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Mantener la pantalla encendida"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Establecer valor del código de barras"
+    },
+    {
+      "name": "importCatima",
+      "value": "Importar desde Catima"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Quiero compartirte una tarjeta"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Seleccione una imágen desde la galería"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os y colaboradores"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Elija un archivo desde su sistema de archivos"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Datos exportados"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Las aplicaciones aún tendrán que pedir permiso para obtener acceso"
+    },
+    {
+      "name": "editGroup",
+      "value": "Edición de grupo: %s"
+    },
+    {
+      "name": "noGroups",
+      "value": "Presione el botón + para agregar grupos de categorización"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Evitar el bloqueo de pantalla"
+    },
+    {
+      "name": "about",
+      "value": "Acerca de"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Igual que el código"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Desde el sistema de archivos"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Política de Privacidad"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Ingrese el nombre del grupo"
+    },
+    {
+      "name": "addManually",
+      "value": "Ingresar el código de barras manualmente"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os y colaboradores"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Importar desde Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Valor del código de barras"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "No se ha podido leer la imágen"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Establecer imágen frontal"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Tema"
+    },
+    {
+      "name": "balance",
+      "value": "Balance"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Se necesita permiso para acceder a la cámara para realizar esta acción…"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Permitir que otras aplicaciones accedan a mis datos"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Seleccione su exportado desde Loyalty Card Keychain para importarlo.\nCréelo desde el menu Importar/Exportar de Loyalty Card Keychain al presionar la opción Exportar."
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Claro"
+    },
+    {
+      "name": "moveDown",
+      "value": "Mover hacia abajo"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Importar desde Loyalty Card Keychain"
+    },
+    {
+      "name": "group_updated",
+      "value": "Grupo actualizado"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Leer Tarjetas Catima"
+    },
+    {
+      "name": "groups",
+      "value": "Grupos"
+    },
+    {
+      "name": "photos",
+      "value": "Fotos"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Se necesita permiso para leer el almacenamiento para realizar esta acción…"
+    },
+    {
+      "name": "app_license",
+      "value": "Software copyleft y libre, licenciado bajo GPLv3+"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Este grupo está vacío"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "El nombre del grupo ya está en uso"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "¿Salir sin guardar?"
+    },
+    {
+      "name": "card",
+      "value": "Tarjeta"
+    },
+    {
+      "name": "never",
+      "value": "Nunca"
+    },
+    {
+      "name": "settings",
+      "value": "Configuración"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Seleccione el código de barras"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Datos importados"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Librerías externas: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Recursos externos: %s"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "accept",
+      "value": "Aceptar"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Seleccione su exportado desde Catima para importarlo.\nCréelo desde el menu para Importar/Exportar de otra aplicación de Catima presionando la opción Exportar."
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Seleccione su exportado de FidMe para importarlo, y a continuación seleccione manualmente los tipos de código de barras.\nCréelo desde su perfil de FidMe al elegir la opción Protección de Datos y presionando Extraer mis datos."
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "¿Actualizar el valor del código de barras?"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Deshabilita el tiempo de espera de la pantalla mientras se ve una tarjeta"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatura"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "¿Eliminar grupo?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Has cambiado el ID. ¿Quieres actualizar también el código de barras para usar el mismo valor?"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Idioma"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Sistema"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Configura una contraseña para proteger tu exportación (opcional)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Ingresar contraseña"
+    },
+    {
+      "name": "setIcon",
+      "value": "Establecer miniatura"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Mostrar información"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Encender linterna"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Apagar linterna"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Actualizar balance"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Error al obtener archivo de imagen"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Reduce uso de batería en pantallas OLED"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Fondo negro puro para tema oscuro"
+    },
+    {
+      "name": "selectColor",
+      "value": "Seleccionar color"
+    },
+    {
+      "name": "sort",
+      "value": "Ordenar"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Hecho posible por: %s"
+    },
+    {
+      "name": "yes",
+      "value": "Si"
+    },
+    {
+      "name": "no",
+      "value": "No"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Ingresa la contraseña"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "No se pudo generar URL compartible"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Nombre"
+    },
+    {
+      "name": "sort_by",
+      "value": "Ordenar por"
+    },
+    {
+      "name": "reverse",
+      "value": "en orden inverso"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Más recientemente usado"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Cambiar tarjetas usando los botones de volumen"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Válido desde"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Vencimiento"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Usá los botones de volumen para cambiar la tarjeta que se muestra"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Tarjeta %d (%s)"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Tarjeta %d"
+    },
+    {
+      "name": "version_history",
+      "value": "Historial de versiones"
+    },
+    {
+      "name": "credits",
+      "value": "Créditos"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Ayúdanos a traducir esta app"
+    },
+    {
+      "name": "license",
+      "value": "Licencia"
+    },
+    {
+      "name": "on_github",
+      "value": "en GitHub"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Califica esta app"
+    },
+    {
+      "name": "on_google_play",
+      "value": "en Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Reportar error"
+    },
+    {
+      "name": "translate_platform",
+      "value": "en Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Selecciona una tarjeta"
+    },
+    {
+      "name": "options",
+      "value": "Opciones"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplicar"
+    },
+    {
+      "name": "archive",
+      "value": "Archivo"
+    },
+    {
+      "name": "archived",
+      "value": "Tarjeta archivada"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "No se pudo encontrar un selector de imagen soportado"
+    },
+    {
+      "name": "previousCard",
+      "value": "Anterior"
+    },
+    {
+      "name": "nextCard",
+      "value": "Siguiente"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Primero instala un navegador web"
+    },
+    {
+      "name": "welcome",
+      "value": "Bienvenido/a a Catima"
+    },
+    {
+      "name": "importCards",
+      "value": "Importar tarjetas"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Ingrese monto"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Valido desde"
+    },
+    {
+      "name": "height",
+      "value": "Altura"
+    },
+    {
+      "name": "donate",
+      "value": "Donar"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Manten presionado para editar la miniatura"
+    },
+    {
+      "name": "show_note",
+      "value": "Mostrar nota"
+    },
+    {
+      "name": "back",
+      "value": "Atrás"
+    },
+    {
+      "name": "source_repository",
+      "value": "Fuente de repositorio"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "y uso de datos"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Si queres solicitar soporte, incluya la siguiente información:"
+    },
+    {
+      "name": "starred",
+      "value": "Favoritos"
+    },
+    {
+      "name": "unarchive",
+      "value": "Desarchivar"
+    },
+    {
+      "name": "unarchived",
+      "value": "Carta desarchivada"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "¿Cuánto gastó o ganó?"
+    },
+    {
+      "name": "anyDate",
+      "value": "Cualquier fecha"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Elija fecha válida desde"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Cambiar a imagen frontal"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Cambiar a imagen trasera"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Cambiar a código de barras"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Definir altura de código de barras"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Mostrar nombre de la imagen bajo su miniatura"
+    },
+    {
+      "name": "show_balance",
+      "value": "Mostrar saldo"
+    },
+    {
+      "name": "show_validity",
+      "value": "Mostrar validez"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Ver tarjeta"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Ver todas las tarjetas"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Columna en modo retrato"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Columna en modo horizontal"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automático"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Balance actual: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Nuevo balance: %s"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Válido desde %s"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "General"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Privacidad"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Mostrar Opciones"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Mostrar tarjetas archivadas"
+    },
+    {
+      "name": "view_online",
+      "value": "Ver Online"
+    },
+    {
+      "name": "action_more_options",
+      "value": "Más Opciones"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Pause NFC"
+    }
+  ]
+}

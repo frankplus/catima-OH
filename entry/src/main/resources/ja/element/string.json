@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "選択したバーコード形式ではこの番号は使用できません"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "このバーコード形式は表示できません。将来のアップデートにより対応するかもしれません。"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "バーコード番号を設定"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Loyalty Card Keychainからエクスポートしたデータを選択してインポートしてください。\nデータはLoyalty Card Keychainのインポート/エクスポートメニューからエクスポートを押して作成してください。"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Loyalty Card Keychainからインポート"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "FidMeからエクスポートしたデータを選択してインポートしたうえで、手動でバーコードの種類を選択してください。\nFidMeプロフィールから作成するには データ保護 を選択して データを抽出 を押してください。"
+    },
+    {
+      "name": "importFidme",
+      "value": "FidMeからインポート"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "インポートするにはCatimaからエクスポートしたファイルを選択してください。\nファイルは別なCatimaアプリのインポート／エクスポートメニューからエクスポートを押して作成できます。"
+    },
+    {
+      "name": "importCatima",
+      "value": "Catimaからインポート"
+    },
+    {
+      "name": "accept",
+      "value": "承認"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "プライバシーポリシー"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "インポート元を選択"
+    },
+    {
+      "name": "points",
+      "value": "ポイント"
+    },
+    {
+      "name": "currency",
+      "value": "通貨"
+    },
+    {
+      "name": "balance",
+      "value": "残高"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "画像が読み込めませんでした"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "バーコードが見つかりませんでした"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "バーコードを画面の上部に移動"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "有効期限を選択"
+    },
+    {
+      "name": "never",
+      "value": "なし"
+    },
+    {
+      "name": "expiryDate",
+      "value": "有効期限"
+    },
+    {
+      "name": "editBarcode",
+      "value": "バーコードの編集"
+    },
+    {
+      "name": "card",
+      "value": "カード"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "残高: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "期限切れ: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "期限: %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "グループ: %s"
+    },
+    {
+      "name": "addFromImage",
+      "value": "ギャラリーから画像を選択"
+    },
+    {
+      "name": "addManually",
+      "value": "カード番号を手動で入力"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "保存せずに終了しますか？"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "終了する"
+    },
+    {
+      "name": "moveDown",
+      "value": "下に移動"
+    },
+    {
+      "name": "moveUp",
+      "value": "上に移動"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "ファイルマネージャーを開けません"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "グループを削除しますか？"
+    },
+    {
+      "name": "all",
+      "value": "すべて"
+    },
+    {
+      "name": "noGroups",
+      "value": "+ ボタンを押してグループを追加してください"
+    },
+    {
+      "name": "groups",
+      "value": "グループ"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "グループ名を入力"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "データがエクスポートされました"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "データがインポートされました"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "カードを共有しましょう"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "ロック画面上へ表示"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "バーコード表示中に画面を点けたままにする"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "画面を明るくする"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "ダーク"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "ライト"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "システムに従う"
+    },
+    {
+      "name": "settings_theme",
+      "value": "テーマ"
+    },
+    {
+      "name": "settings",
+      "value": "設定"
+    },
+    {
+      "name": "starImage",
+      "value": "お気に入りのスター"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "サムネイル"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "バーコードを選択"
+    },
+    {
+      "name": "app_libraries",
+      "value": "サードパーティーのライブラリ: %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "バージョン: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "%s について"
+    },
+    {
+      "name": "app_license",
+      "value": "GPLv3+ライセンスによる、コピーレフトされた自由ソフトウェア"
+    },
+    {
+      "name": "app_resources",
+      "value": "サードパーティーのリソース: %s"
+    },
+    {
+      "name": "about",
+      "value": "このアプリについて"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "ファイルを選択"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "ストレージからファイルを選択してください"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "ストレージからインポート"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "選択した場所にデータを出力します"
+    },
+    {
+      "name": "exporting",
+      "value": "エクスポート中…"
+    },
+    {
+      "name": "importing",
+      "value": "インポート中…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "カードをエクスポートできませんでした"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "エクスポートに失敗しました"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "エクスポートしました"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "カード番号に合わせる"
+    },
+    {
+      "name": "barcodeId",
+      "value": "バーコード番号"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Voucher Vaultでエクスポートしてからインポートしてください。\nエクスポートはVoucher Vaultでエクスポートを押して作成してください。"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Voucher Vaultからインポート"
+    },
+    {
+      "name": "importFailed",
+      "value": "カードをインポートできません"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "インポートに失敗しました"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "インポートしました"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "データをバックアップする事で他のデバイスにカードを移行できます"
+    },
+    {
+      "name": "exportName",
+      "value": "エクスポート"
+    },
+    {
+      "name": "importExport",
+      "value": "インポート/エクスポート"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "インポートURIを解析できません"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "カードが見つかりません"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "カードを追加"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "カードのショートカット"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "バーコードをスキャン"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "カードを追加"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "カードを編集"
+    },
+    {
+      "name": "sendLabel",
+      "value": "送信先を選択…"
+    },
+    {
+      "name": "share",
+      "value": "共有"
+    },
+    {
+      "name": "ok",
+      "value": "確定"
+    },
+    {
+      "name": "confirm",
+      "value": "確認"
+    },
+    {
+      "name": "delete",
+      "value": "削除"
+    },
+    {
+      "name": "edit",
+      "value": "編集"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "unstar",
+      "value": "お気に入りから削除"
+    },
+    {
+      "name": "star",
+      "value": "お気に入りに追加"
+    },
+    {
+      "name": "noBarcode",
+      "value": "バーコードなし"
+    },
+    {
+      "name": "barcodeType",
+      "value": "バーコード形式"
+    },
+    {
+      "name": "cardId",
+      "value": "カード番号"
+    },
+    {
+      "name": "note",
+      "value": "メモ"
+    },
+    {
+      "name": "storeName",
+      "value": "名前"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "該当するものがありませんでした。検索条件を変更してみてください。"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "+ ボタンからカードを新規追加、⋮ メニューからカードをインポート出来ます"
+    },
+    {
+      "name": "action_add",
+      "value": "追加"
+    },
+    {
+      "name": "action_search",
+      "value": "検索"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "カードを共有しましょう"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "ライトを消灯する"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "ライトを点灯する"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "共有可能なURLを作成できませんでした"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "パスワードを入力"
+    },
+    {
+      "name": "no",
+      "value": "いいえ"
+    },
+    {
+      "name": "yes",
+      "value": "はい"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "カード番号を変更しました。バーコード番号も同じ値に変更しますか？"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "バーコードの番号を変更しますか？"
+    },
+    {
+      "name": "takePhoto",
+      "value": "写真を撮影する"
+    },
+    {
+      "name": "removeImage",
+      "value": "画像を削除"
+    },
+    {
+      "name": "setBackImage",
+      "value": "背面の画像を設定"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "前面の画像を設定"
+    },
+    {
+      "name": "photos",
+      "value": "画像"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "背面"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "前面"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "このカードを削除しますか？"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "カードの削除"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "バーコード形式の画像 %s"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Made possible by: %s"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "システムに従う"
+    },
+    {
+      "name": "settings_locale",
+      "value": "言語"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "このグループにはカードがありません"
+    },
+    {
+      "name": "sort_by",
+      "value": "並び替え"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "期限"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "最近使ったカード"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "名前"
+    },
+    {
+      "name": "sort",
+      "value": "並び替え"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "このアプリを評価する"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHub"
+    },
+    {
+      "name": "source_repository",
+      "value": "ソースリポジトリ"
+    },
+    {
+      "name": "exportPassword",
+      "value": "パスワードを設定する(不要なら空欄)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "パスワードを入力してください"
+    },
+    {
+      "name": "version_history",
+      "value": "更新履歴"
+    },
+    {
+      "name": "credits",
+      "value": "貢献者"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "翻訳を手伝う"
+    },
+    {
+      "name": "license",
+      "value": "ライセンス"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "問題を報告"
+    },
+    {
+      "name": "reverse",
+      "value": "逆順"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "データの扱いなど"
+    },
+    {
+      "name": "group_updated",
+      "value": "グループを更新しました"
+    },
+    {
+      "name": "editGroup",
+      "value": "グループ編集: %s"
+    },
+    {
+      "name": "selectColor",
+      "value": "色を選択"
+    },
+    {
+      "name": "setIcon",
+      "value": "サムネイルを設定"
+    },
+    {
+      "name": "group_edit",
+      "value": "グループ編集"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "このグループ名は既に使用されています"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "空欄にすることはできません"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "カードを選択してください"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblate"
+    },
+    {
+      "name": "options",
+      "value": "オプション"
+    },
+    {
+      "name": "show_note",
+      "value": "メモを表示"
+    },
+    {
+      "name": "validFromDate",
+      "value": "有効期限"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "有効期限を選択"
+    },
+    {
+      "name": "anyDate",
+      "value": "無期限"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "一部のスキャナを動かすのに必要です"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "このアクションのためにストレージの読み取り権限を許可…"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "カメラへアクセスできません"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "このアクションのためにカメラへのアクセス権限の許可…"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "幾つかカードを作り、それらをこのグループに紐づけます"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "バーコードをスキャンするためには、Catimaはカメラへのアクセスを必要とします。ここをタップして権限設定の変更をお願いします。"
+    },
+    {
+      "name": "importCards",
+      "value": "カードをインポート"
+    },
+    {
+      "name": "show_balance",
+      "value": "残高を表示"
+    },
+    {
+      "name": "show_validity",
+      "value": "有効期限を表示"
+    },
+    {
+      "name": "donate",
+      "value": "寄付する"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "複製"
+    },
+    {
+      "name": "unarchived",
+      "value": "アーカイブを解除しました"
+    },
+    {
+      "name": "welcome",
+      "value": "Catimaへようこそ"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "画像サムネイルの下に名前を表示"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "カード表示中は画面タイムアウトの時間を延長"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "カードビュー"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "一般"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "カード表示中は画面ロック機能を無効化"
+    },
+    {
+      "name": "action_display_options",
+      "value": "表示の設定"
+    },
+    {
+      "name": "unarchive",
+      "value": "アーカイブ解除"
+    },
+    {
+      "name": "archive",
+      "value": "アーカイブ"
+    },
+    {
+      "name": "archived",
+      "value": "アーカイブしました"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "アーカイブしたカードを表示"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "PDFファイルを選択"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "バーコードを登録せずにカードを追加"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "ブラウザーをインストールしてください"
+    },
+    {
+      "name": "previousCard",
+      "value": "前へ"
+    },
+    {
+      "name": "nextCard",
+      "value": "次へ"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "ダークテーマで黒い背景を使用する"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "有機ELディスプレイでの電池の使用量を削減します"
+    },
+    {
+      "name": "action_more_options",
+      "value": "オプション"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "別の方法でカードを追加"
+    },
+    {
+      "name": "continue_",
+      "value": "続"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catimaのカードを読む"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "importCancelled",
+      "value": "輸入がキャンセルされた"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "プライバシー"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "輸出がキャンセルされた"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Gadgetbridgeと同期"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "Catimaカードと、ノートや画像を含むすべての詳細を読み取る"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "ボリュームボタンを使ってどのカードを表示するかを変更する"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "このファイルはサポートされていません"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "著作権 © 2019–%d Sylvia van Os と貢献者一同"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "著作権 © Sylvia van Os と貢献者一同"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Loyalty Card Keychain が基になりました\n著作権 © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Gadgetbridge アプリによる対応スマートウォッチとカードの同期を許可する"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "音量ボタンでカードを切り替え"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "残高が無効です"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "情報を確認"
+    },
+    {
+      "name": "updateBalance",
+      "value": "残高を更新"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "画像ファイルを取得できませんでした"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "有効期限"
+    },
+    {
+      "name": "starred",
+      "value": "スター付き"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "サポートを依頼する場合、以下の情報を含めて下さい:"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "サポートされている画像ピッカーが見つかりませんでした"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "どれくらい収入・支出がありましたか？"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "金額を入力"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "現在の残高: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "新規残高: %s"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "有効期限: %s"
+    },
+    {
+      "name": "height",
+      "value": "高さ"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "前面画像へ切り替え"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "背面画像へ切り替え"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "バーコードへ切り替え"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "バーコードの高さを設定"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "サムネイルを長押しして編集"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "カードの概要"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "縦向きモードの列"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "横向きモードの列"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "自動"
+    },
+    {
+      "name": "view_online",
+      "value": "オンラインで閲覧"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "カード記載のID番号かテキストを入力してください"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "カードIDは空っぽに出来ません"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "この欄は入力必須です"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "カードに記載のID番号かテキストを入力してからカード上のバーコードかそれに類似のものを押してください。"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "スキャンするのをお勧めします"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "一部のカードでは、バーコードの値がカード券面記載の番号と異なります。そのために、バーコードを手動入力しても正しく機能しない場合があります。代わりにカメラでバーコードをスキャンすることをお勧めしています。それでも続けますか？"
+    },
+    {
+      "name": "spend",
+      "value": "支出"
+    },
+    {
+      "name": "receive",
+      "value": "収入"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "無効な金額です"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "ファイルを読み取れませんでした"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "サポートされているファイルマネージャーが見つかりませんでした"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "発見できたバーコードのどれを使いますか？"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "%d ページ"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "お使いのデバイスにカメラが搭載されていないようです。搭載されている場合には、デバイスを再起動してみてください。搭載されていなければ、下にあるその他のオプションボタンから別の方法でバーコードを追加してください。"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "前面画像を利用"
+    },
+    {
+      "name": "useBackImage",
+      "value": "背面画像を利用"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Passbook 形式のファイルを選択 (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "エラーが発生しました"
+    },
+    {
+      "name": "width",
+      "value": "幅"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "カード一覧"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "バーコードの幅を設定"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Catimaで幾つかポイントカードを追加すると、ここに表示されます。カードをお持ちの場合、全てアーカイブがされていないことをご確認ください。"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "カード %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "カード %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "動作がキャンセルされるため、デバイスを回転させないようにしてください"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "申し訳ありません、%s がクラッシュしました。エラーレポートを送信し問題解決にご協力ください。"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "できれば、何をしようとしてそうなったのか、より詳細な情報を追加ねがいます:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s クラッシュレポート"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "クラッシュレポートを送信する"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "有効にすると、クラッシュ発生時に報告するかを確認されます。クラッシュレポートが自動送信されることはありません。"
+    },
+    {
+      "name": "copy_value",
+      "value": "値をコピー"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "クリップボードへコピー"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "値が見つかりません"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "バーコードの符号化"
+    },
+    {
+      "name": "back",
+      "value": "戻る"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFCを一時停止"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "カードの表示中にNFC決済が誤って実行されないようにNFCを一時停止します"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFCは停止中です"
+    },
+    {
+      "name": "change_settings",
+      "value": "設定を変更する"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "NFCの一時停止に失敗"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "最近追加されたもの"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "券面を拡大"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "背面を拡大"
+    },
+    {
+      "name": "show_card_id",
+      "value": "カードIDを表示"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "ギャラリーを開く"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Wear OS と同期"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Wear OS コンパニオンアプリによる Bluetooth 経由のカード読取を許可する"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima が Wear OS スマートウォッチと同期するには拒否された権限の許可が必要です"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "許可された Wear OS デバイス"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "Bluetooth 経由での同期が許可されたデバイスの管理"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "デバイスが許可されていません"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "ブロックされた Wear OS デバイス"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "ブロックされた Wear OS デバイスの管理"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "ブロックされているデバイスはありません"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "デバイスを削除しますか？"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Catima から %1$s を削除しますか？ 削除するとカードの同期は出来なくなります。"
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "ブロックの一覧から %1$s を削除しますか？ 削除すればアクセスを再要求できるようになります。"
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "削除"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s （%2$s）"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "タップしてデバイスを削除します。"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS デバイスのペア設定"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS デバイスとの同期を要求"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "%1$s にカードへのアクセスを許可しますか？"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "許可"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "ブロック"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s への同期が許可されました。"
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s はブロックされました。"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "%1$sからの新たな認証要求"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "当該デバイスは以前に認証済みでしたが異なる識別トークンを現段階で提示しています。これは Wear OS アプリを再インストールした場合もしくはそのデータが消去された場合に発生します。Bluetooth MACアドレスのなりすまし攻撃の試行の可能性もあります。\n\n当該スマートウォッチで最近 Catima Wear OS アプリを再インストールした場合のみ承認して下さい。"
+    },
+    {
+      "name": "open_settings",
+      "value": "設定を開く"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS コンパニオン"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima は Wear OS と同期中です"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "スマートウォッチ対応"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Wear OSとの同期サービスの開始が失敗しました"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS 同期の深刻なエラー"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "AndroidがWear OSサービスの開始を妨げています"
+    },
+    {
+      "name": "view_more",
+      "value": "さらに表示"
+    }
+  ]
+}

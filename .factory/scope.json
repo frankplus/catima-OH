@@ -1,0 +1,919 @@
+{
+  "version": 1,
+  "app": "Catima",
+  "original": {
+    "repo": "/home/francesco/Desktop/oniro/oniro_apps/catima-android",
+    "commit": "91b590922d1e44111a38ec8bf3de1902f1358149",
+    "package": "me.hackerchick.catima"
+  },
+  "seeds": [
+    {
+      "ref": "activity:protect.card_locker.MainActivity",
+      "kind": "activity",
+      "label": "MainActivity (the launcher), handles VIEW, SEND",
+      "file": "app/src/main/java/protect/card_locker/MainActivity.kt"
+    },
+    {
+      "ref": "activity:AboutActivity",
+      "kind": "activity",
+      "label": "AboutActivity",
+      "file": "app/src/main/java/protect/card_locker/AboutActivity.kt"
+    },
+    {
+      "ref": "activity:ManageGroupsActivity",
+      "kind": "activity",
+      "label": "ManageGroupsActivity",
+      "file": "app/src/main/java/protect/card_locker/ManageGroupsActivity.kt"
+    },
+    {
+      "ref": "activity:ManageGroupActivity",
+      "kind": "activity",
+      "label": "ManageGroupActivity",
+      "file": "app/src/main/java/protect/card_locker/ManageGroupActivity.kt"
+    },
+    {
+      "ref": "activity:LoyaltyCardViewActivity",
+      "kind": "activity",
+      "label": "LoyaltyCardViewActivity",
+      "file": "app/src/main/java/protect/card_locker/cardview/LoyaltyCardViewActivity.java"
+    },
+    {
+      "ref": "activity:LoyaltyCardImageViewActivity",
+      "kind": "activity",
+      "label": "LoyaltyCardImageViewActivity",
+      "file": "app/src/main/java/protect/card_locker/cardimageview/LoyaltyCardImageViewActivity.kt"
+    },
+    {
+      "ref": "activity:LoyaltyCardEditActivity",
+      "kind": "activity",
+      "label": "LoyaltyCardEditActivity, handles VIEW, VIEW",
+      "file": "app/src/main/java/protect/card_locker/LoyaltyCardEditActivity.java"
+    },
+    {
+      "ref": "activity:ScanActivity",
+      "kind": "activity",
+      "label": "ScanActivity",
+      "file": "app/src/main/java/protect/card_locker/ScanActivity.kt"
+    },
+    {
+      "ref": "activity:BarcodeSelectorActivity",
+      "kind": "activity",
+      "label": "BarcodeSelectorActivity",
+      "file": "app/src/main/java/protect/card_locker/BarcodeSelectorActivity.kt"
+    },
+    {
+      "ref": "activity:SettingsActivity",
+      "kind": "activity",
+      "label": "SettingsActivity",
+      "file": "app/src/main/java/protect/card_locker/preferences/SettingsActivity.kt"
+    },
+    {
+      "ref": "activity:ImportExportActivity",
+      "kind": "activity",
+      "label": "ImportExportActivity, handles VIEW, VIEW, VIEW",
+      "file": "app/src/main/java/protect/card_locker/ImportExportActivity.kt"
+    },
+    {
+      "ref": "activity:CardShortcutConfigure",
+      "kind": "activity",
+      "label": "CardShortcutConfigure, handles CREATE_SHORTCUT",
+      "file": "app/src/main/java/protect/card_locker/CardShortcutConfigure.kt"
+    },
+    {
+      "ref": "activity:UCropWrapper",
+      "kind": "activity",
+      "label": "UCropWrapper",
+      "file": "app/src/main/java/protect/card_locker/UCropWrapper.kt"
+    },
+    {
+      "ref": "activity:BluetoothPairingActivity",
+      "kind": "activity",
+      "label": "BluetoothPairingActivity",
+      "file": "app/src/main/java/protect/card_locker/wearos/BluetoothPairingActivity.kt"
+    },
+    {
+      "ref": "activity:me.hackerchick.catima.wear.MainActivity",
+      "kind": "activity",
+      "label": "MainActivity (the launcher)",
+      "file": "app/src/main/java/protect/card_locker/MainActivity.kt"
+    },
+    {
+      "ref": "destination:card_list",
+      "kind": "destination",
+      "label": "card_list (a route of the navigation graph)",
+      "file": "wear/src/main/java/me/hackerchick/catima/wear/MainActivity.kt"
+    },
+    {
+      "ref": "destination:card_view/{cardId}",
+      "kind": "destination",
+      "label": "card_view/{cardId} (a route of the navigation graph)",
+      "file": "wear/src/main/java/me/hackerchick/catima/wear/MainActivity.kt"
+    },
+    {
+      "ref": "screen:BarcodePage",
+      "kind": "screen",
+      "label": "BarcodePage (a Compose screen)",
+      "file": "wear/src/main/java/me/hackerchick/catima/wear/ui/CardViewScreen.kt"
+    },
+    {
+      "ref": "screen:CardListScreen",
+      "kind": "screen",
+      "label": "CardListScreen (a Compose screen)",
+      "file": "wear/src/main/java/me/hackerchick/catima/wear/ui/CardListScreen.kt"
+    },
+    {
+      "ref": "screen:CardViewScreen",
+      "kind": "screen",
+      "label": "CardViewScreen (a Compose screen)",
+      "file": "wear/src/main/java/me/hackerchick/catima/wear/ui/CardViewScreen.kt"
+    },
+    {
+      "ref": "screen:LoyaltyCardImageViewScreen",
+      "kind": "screen",
+      "label": "LoyaltyCardImageViewScreen (a Compose screen)",
+      "file": "app/src/main/java/protect/card_locker/cardimageview/LoyaltyCardImageViewActivity.kt"
+    },
+    {
+      "ref": "menu:card_details_menu/action_display_options",
+      "kind": "menu",
+      "label": "Display options (menu card_details_menu)",
+      "file": "res/menu/card_details_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_edit",
+      "kind": "menu",
+      "label": "Edit card (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_share",
+      "kind": "menu",
+      "label": "Share (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_star",
+      "kind": "menu",
+      "label": "Add to favorites (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_unstar",
+      "kind": "menu",
+      "label": "Remove from favorites (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_archive",
+      "kind": "menu",
+      "label": "Archive (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_unarchive",
+      "kind": "menu",
+      "label": "Unarchive (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_duplicate",
+      "kind": "menu",
+      "label": "Duplicate (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_longclick_menu/action_delete",
+      "kind": "menu",
+      "label": "Delete (menu card_longclick_menu)",
+      "file": "res/menu/card_longclick_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_share",
+      "kind": "menu",
+      "label": "Share (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_star_unstar",
+      "kind": "menu",
+      "label": "Add to favorites (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_overflow",
+      "kind": "menu",
+      "label": "Overflow menu (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_archive",
+      "kind": "menu",
+      "label": "Archive (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_unarchive",
+      "kind": "menu",
+      "label": "Unarchive (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_duplicate",
+      "kind": "menu",
+      "label": "Duplicate (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:card_view_menu/action_delete",
+      "kind": "menu",
+      "label": "Delete (menu card_view_menu)",
+      "file": "res/menu/card_view_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_search",
+      "kind": "menu",
+      "label": "Search (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_display_options",
+      "kind": "menu",
+      "label": "Display options (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_sort",
+      "kind": "menu",
+      "label": "Sort (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_manage_groups",
+      "kind": "menu",
+      "label": "Groups (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_import_export",
+      "kind": "menu",
+      "label": "Import/export (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_settings",
+      "kind": "menu",
+      "label": "Settings (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:main_menu/action_about",
+      "kind": "menu",
+      "label": "About (menu main_menu)",
+      "file": "res/menu/main_menu.xml"
+    },
+    {
+      "ref": "menu:scan_menu/action_toggle_flashlight",
+      "kind": "menu",
+      "label": "Turn flashlight on (menu scan_menu)",
+      "file": "res/menu/scan_menu.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_theme",
+      "kind": "setting",
+      "label": "Theme (list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_oled_dark",
+      "kind": "setting",
+      "label": "Pure black background for dark theme (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_locale",
+      "kind": "setting",
+      "label": "Language (list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:acra.enable",
+      "kind": "setting",
+      "label": "Ask to send crash reports (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/setting_key_column_count_portrait",
+      "kind": "setting",
+      "label": "Columns in portrait mode (list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/setting_key_column_count_landscape",
+      "kind": "setting",
+      "label": "Columns in landscape mode (list)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_use_volume_keys_navigation",
+      "kind": "setting",
+      "label": "Switch cards using volume buttons (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_display_barcode_max_brightness",
+      "kind": "setting",
+      "label": "Brighten screen (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_keep_screen_on",
+      "kind": "setting",
+      "label": "Keep screen on (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_disable_lockscreen_while_viewing_card",
+      "kind": "setting",
+      "label": "Display above lock screen (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_disable_nfc_while_viewing_card",
+      "kind": "setting",
+      "label": "Pause NFC (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_allow_content_provider_read",
+      "kind": "setting",
+      "label": "Sync with Gadgetbridge (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_wear_sync",
+      "kind": "setting",
+      "label": "Sync with Wear OS (switch)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_wear_sync_devices",
+      "kind": "setting",
+      "label": "Allowed Wear OS devices (setting)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "setting:@string/settings_key_wear_sync_blocked_devices",
+      "kind": "setting",
+      "label": "Blocked Wear OS devices (setting)",
+      "file": "res/xml/preferences.xml"
+    },
+    {
+      "ref": "service:CardsOnPowerScreenService",
+      "kind": "service",
+      "label": "CardsOnPowerScreenService (a service: work without a screen)"
+    },
+    {
+      "ref": "service:BluetoothServerService",
+      "kind": "service",
+      "label": "BluetoothServerService (a service: work without a screen)"
+    },
+    {
+      "ref": "permission:camera",
+      "kind": "permission",
+      "label": "uses the camera (CAMERA)"
+    },
+    {
+      "ref": "permission:nfc",
+      "kind": "permission",
+      "label": "uses NFC (NFC)"
+    },
+    {
+      "ref": "permission:bluetooth",
+      "kind": "permission",
+      "label": "uses Bluetooth (BLUETOOTH)"
+    },
+    {
+      "ref": "permission:notifications",
+      "kind": "permission",
+      "label": "posts notifications (POST_NOTIFICATIONS)"
+    },
+    {
+      "ref": "permission:background",
+      "kind": "permission",
+      "label": "keeps working while it is not on screen (FOREGROUND_SERVICE)"
+    },
+    {
+      "ref": "permission:files",
+      "kind": "permission",
+      "label": "reads or writes the user's files and media (READ_EXTERNAL_STORAGE)"
+    },
+    {
+      "ref": "capability:PreferenceFragment",
+      "kind": "capability",
+      "label": "PreferenceFragment: the platform has only a partial equivalent (a Settings page built from List rows with Toggle / Select / Slider). No preference XML renderer; hand-build the rows."
+    },
+    {
+      "ref": "capability:App widget",
+      "kind": "capability",
+      "label": "App widget: the platform has only a partial equivalent (Form Kit (ArkTS widgets, FormExtensionAbility)). Widgets are a separate ability; usually out of a v1 port."
+    },
+    {
+      "ref": "capability:Share intent",
+      "kind": "capability",
+      "label": "Share intent: the platform has only a partial equivalent (@ohos.app.ability.Want / systemShare). Receiving ACTION_SEND maps to a Want skill; sharing out via systemShare on newer APIs."
+    },
+    {
+      "ref": "capability:Camera",
+      "kind": "capability",
+      "label": "Camera: the platform has only a partial equivalent (@ohos.multimedia.camera / cameraPicker). Prefer cameraPicker for a single capture."
+    },
+    {
+      "ref": "capability:Dynamic colours (Material You)",
+      "kind": "capability",
+      "label": "Dynamic colours (Material You): the platform has only a partial equivalent (system resource colours ($r('sys.color.…')), dark mode via ConfigurationConstant). No wallpaper-derived palette."
+    }
+  ],
+  "dismissed": [],
+  "rows": [
+    {
+      "id": "edit-card",
+      "title": "Add and edit a card: name, note, card ID, barcode type, validity, expiry, balance, colour",
+      "refs": [
+        "activity:LoyaltyCardEditActivity",
+        "menu:card_longclick_menu/action_edit"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Creating cards is the core of the app.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1,
+      "look": true
+    },
+    {
+      "id": "barcode-select",
+      "title": "Enter a card ID by hand and pick the barcode type from rendered previews",
+      "refs": [
+        "activity:BarcodeSelectorActivity"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The manual way to add a card; needed before scanning.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "favorite",
+      "title": "Add and remove favourites (starred cards first)",
+      "refs": [
+        "menu:card_longclick_menu/action_star",
+        "menu:card_longclick_menu/action_unstar",
+        "menu:card_view_menu/action_star_unstar"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Single-tap action on card view and list.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "archive",
+      "title": "Archive and unarchive cards",
+      "refs": [
+        "menu:card_longclick_menu/action_archive",
+        "menu:card_longclick_menu/action_unarchive",
+        "menu:card_view_menu/action_archive",
+        "menu:card_view_menu/action_unarchive"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Card management action of the view and the list.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "duplicate-delete",
+      "title": "Duplicate and delete cards (with confirmation)",
+      "refs": [
+        "menu:card_longclick_menu/action_duplicate",
+        "menu:card_longclick_menu/action_delete",
+        "menu:card_view_menu/action_duplicate",
+        "menu:card_view_menu/action_delete"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Card management action of the view and the list.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "multi-select",
+      "title": "Long-press to select cards and act on the selection",
+      "refs": [],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "How the original exposes list actions.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "search",
+      "title": "Search cards by name and note",
+      "refs": [
+        "menu:main_menu/action_search"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Main menu action used with many cards.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "share-card",
+      "title": "Share a card as a link and import a shared card link",
+      "refs": [
+        "menu:card_longclick_menu/action_share",
+        "menu:card_view_menu/action_share",
+        "capability:Share intent"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Share out via systemShare/want; incoming links via a Want skill.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "scan",
+      "title": "Scan a barcode with the camera (flashlight, from an image file)",
+      "refs": [
+        "activity:ScanActivity",
+        "menu:scan_menu/action_toggle_flashlight",
+        "permission:camera",
+        "capability:Camera"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The + button opens the scanner first; it is the entry to adding a card.",
+        "by": "agent",
+        "at": "2026-12-10T16:59:16.099Z"
+      },
+      "slice": 1
+    },
+    {
+      "id": "groups",
+      "title": "Groups: tabs on the list, manage groups (add, rename, delete, reorder), pick group members",
+      "refs": [
+        "activity:ManageGroupsActivity",
+        "activity:ManageGroupActivity",
+        "menu:main_menu/action_manage_groups"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Organising cards; group tabs are on the main screen.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "sort",
+      "title": "Sort cards (name, last used, expiry, balance; reverse)",
+      "refs": [
+        "menu:main_menu/action_sort"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Main menu option.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "display-options",
+      "title": "Display options: which details the list and the card view show",
+      "refs": [
+        "menu:main_menu/action_display_options",
+        "menu:card_details_menu/action_display_options"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Main menu and card view menu option.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "card-images",
+      "title": "Card photos: front, back and icon images, cropped, shown full screen",
+      "refs": [
+        "activity:LoyaltyCardImageViewActivity",
+        "screen:LoyaltyCardImageViewScreen",
+        "activity:UCropWrapper",
+        "permission:files"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Photo picker + image crop replace uCrop.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "import-export",
+      "title": "Import and export: Catima zip (optional password), Fidme, Voucher Vault",
+      "refs": [
+        "activity:ImportExportActivity",
+        "menu:main_menu/action_import_export"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Backups and migration; document picker.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "settings",
+      "title": "Settings: theme, pure black, language, columns, brightness, keep screen on, volume keys",
+      "refs": [
+        "activity:SettingsActivity",
+        "menu:main_menu/action_settings",
+        "setting:@string/settings_key_theme",
+        "setting:@string/settings_key_oled_dark",
+        "setting:@string/settings_key_locale",
+        "setting:@string/setting_key_column_count_portrait",
+        "setting:@string/setting_key_column_count_landscape",
+        "setting:@string/settings_key_use_volume_keys_navigation",
+        "setting:@string/settings_key_display_barcode_max_brightness",
+        "setting:@string/settings_key_keep_screen_on",
+        "capability:PreferenceFragment"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Preferences that change the app's behaviour.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "about",
+      "title": "About: version, credits, licence and links",
+      "refs": [
+        "activity:AboutActivity",
+        "menu:main_menu/action_about"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Standard screen of the original.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "widget",
+      "title": "Home-screen widget listing cards and launcher shortcut to a card",
+      "refs": [
+        "capability:App widget",
+        "activity:CardShortcutConfigure"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "later",
+        "reason": "A separate FormExtensionAbility; secondary to the app itself.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.831Z"
+      }
+    },
+    {
+      "id": "lockscreen",
+      "title": "Show the card above the lock screen",
+      "refs": [
+        "setting:@string/settings_key_disable_lockscreen_while_viewing_card"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "Window show-on-lock-screen is a system API.",
+        "lacks": "a public API for a third-party window to show over the lock screen",
+        "alternatives": [
+          "window.setShowOnLockScreen (system apps only)"
+        ],
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "pause-nfc",
+      "title": "Pause NFC while a card is shown",
+      "refs": [
+        "setting:@string/settings_key_disable_nfc_while_viewing_card",
+        "permission:nfc"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "No public API disables NFC card emulation for a third-party app.",
+        "lacks": "an API that pauses NFC/HCE reader mode for the foreground app",
+        "alternatives": [
+          "@ohos.nfc.cardEmulation (only for HCE apps)"
+        ],
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "power-menu",
+      "title": "Cards in the power-button menu (Quick Access Wallet)",
+      "refs": [
+        "service:CardsOnPowerScreenService"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "Android 11 power menu controls have no counterpart.",
+        "lacks": "a power-menu / quick access wallet extension point",
+        "alternatives": [
+          "a home-screen widget (row widget)"
+        ],
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "wear-os",
+      "title": "Wear OS companion and sync over Bluetooth",
+      "refs": [
+        "activity:me.hackerchick.catima.wear.MainActivity",
+        "activity:BluetoothPairingActivity",
+        "service:BluetoothServerService",
+        "setting:@string/settings_key_wear_sync",
+        "setting:@string/settings_key_wear_sync_devices",
+        "setting:@string/settings_key_wear_sync_blocked_devices",
+        "permission:bluetooth",
+        "permission:notifications",
+        "permission:background",
+        "destination:card_list",
+        "destination:card_view/{cardId}",
+        "screen:BarcodePage",
+        "screen:CardListScreen",
+        "screen:CardViewScreen"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "The Wear OS app and its Bluetooth pairing are a separate Android product.",
+        "lacks": "Wear OS and its Data Layer API",
+        "alternatives": [
+          "OpenHarmony distributed data to a wearable (a different product)"
+        ],
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "gadgetbridge",
+      "title": "Let Gadgetbridge read the cards (content provider)",
+      "refs": [
+        "setting:@string/settings_key_allow_content_provider_read"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "Gadgetbridge does not run on OpenHarmony; no reader exists for a DataShare provider.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "crash-reports",
+      "title": "Ask to send crash reports (ACRA)",
+      "refs": [
+        "setting:acra.enable"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "ACRA is an Android library; the platform's FaultLogger collects crashes.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "dynamic-colour",
+      "title": "Material You dynamic colours",
+      "refs": [
+        "capability:Dynamic colours (Material You)"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "No wallpaper-derived palette on the platform.",
+        "lacks": "a wallpaper-derived colour palette",
+        "alternatives": [
+          "the fixed Catima palette, light and dark"
+        ],
+        "by": "agent",
+        "at": "2026-12-10T16:58:05.832Z"
+      }
+    },
+    {
+      "id": "card-list",
+      "title": "Card list: all cards in a grid, empty state, tap opens a card",
+      "refs": [
+        "activity:protect.card_locker.MainActivity"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "The app's main screen and purpose.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:19.938Z"
+      },
+      "slice": 1,
+      "look": true
+    },
+    {
+      "id": "view-card",
+      "title": "View a card: barcode, card ID, note, balance, dates, header colour, swipe between cards",
+      "refs": [
+        "activity:LoyaltyCardViewActivity",
+        "menu:card_view_menu/action_overflow"
+      ],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Showing the barcode at the till is the app's purpose.",
+        "by": "agent",
+        "at": "2026-12-10T16:58:19.939Z"
+      },
+      "slice": 1,
+      "look": true
+    },
+    {
+      "id": "pkpass",
+      "title": "Add a card from an Apple Wallet .pkpass file",
+      "refs": [],
+      "files": [],
+      "proposed": {
+        "status": "in",
+        "reason": "Option of the original's 'add a card in a different way'; zip + JSON parse with @ohos.zlib.",
+        "by": "agent",
+        "at": "2026-12-10T16:59:10.762Z"
+      },
+      "slice": 2
+    },
+    {
+      "id": "from-pdf",
+      "title": "Add a card by reading a barcode from a PDF file",
+      "refs": [],
+      "files": [],
+      "proposed": {
+        "status": "never",
+        "reason": "No public PDF page renderer in the OpenHarmony SDK (PDF Kit is HarmonyOS-only).",
+        "lacks": "a public API to render a PDF page to a bitmap",
+        "alternatives": [
+          "a bundled PDF renderer (pdfium as a native module)"
+        ],
+        "by": "agent",
+        "at": "2026-12-10T16:59:11.744Z"
+      }
+    }
+  ]
+}

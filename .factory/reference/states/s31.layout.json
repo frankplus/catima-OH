@@ -1,0 +1,83 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5231,
+     0.0708,
+     1,
+     0.1233
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Archive",
+    "b": [
+     0.562,
+     0.085,
+     0.9611,
+     0.1088
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5231,
+     0.1233,
+     1,
+     0.1758
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Duplicate",
+    "b": [
+     0.562,
+     0.1375,
+     0.9611,
+     0.1613
+    ],
+    "leaf": true
+   },
+   {
+    "type": "LinearLayout",
+    "id": "content",
+    "b": [
+     0.5231,
+     0.1758,
+     1,
+     0.2283
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "title",
+    "text": "Delete",
+    "b": [
+     0.562,
+     0.19,
+     0.9611,
+     0.2138
+    ],
+    "leaf": true
+   }
+  ]
+ }
+}

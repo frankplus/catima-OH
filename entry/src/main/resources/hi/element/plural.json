@@ -1,0 +1,82 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "इस %d कार्ड को स्थायी रूप से हटाएं?"
+        },
+        {
+          "quantity": "other",
+          "value": "ये %d कार्ड स्थायी रूप से हटाएं?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "कार्ड %d हटाएं"
+        },
+        {
+          "quantity": "other",
+          "value": "%d इन कार्डों को हटाएं"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s पॉइंट"
+        },
+        {
+          "quantity": "other",
+          "value": "%s पॉइंट्स"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d चयनितहुए"
+        },
+        {
+          "quantity": "other",
+          "value": "%d चयनित किए गए"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d कार्ड"
+        },
+        {
+          "quantity": "other",
+          "value": "%d कार्डो"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d कार्ड (%2$d संग्रहीत)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d कार्ड (%2$d संग्रहीत/Archived)"
+        }
+      ]
+    }
+  ]
+}

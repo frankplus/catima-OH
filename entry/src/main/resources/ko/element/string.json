@@ -1,0 +1,1264 @@
+{
+  "string": [
+    {
+      "name": "addManually",
+      "value": "바코들를 직접 입력"
+    },
+    {
+      "name": "groupsList",
+      "value": "그룹: %s"
+    },
+    {
+      "name": "all",
+      "value": "모두"
+    },
+    {
+      "name": "groups",
+      "value": "그룹"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "그룹 이름 입력"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "어두움"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "밝음"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "버전: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "%s 정보"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "시스템"
+    },
+    {
+      "name": "settings_theme",
+      "value": "테마"
+    },
+    {
+      "name": "settings",
+      "value": "설정"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "바코드 선택"
+    },
+    {
+      "name": "about",
+      "value": "정보"
+    },
+    {
+      "name": "exporting",
+      "value": "내보내는 중…"
+    },
+    {
+      "name": "importing",
+      "value": "가져오는 중…"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "데이터를 백업하면 다른 장치로 이동할 수 있습니다"
+    },
+    {
+      "name": "exportName",
+      "value": "내보내기"
+    },
+    {
+      "name": "importExport",
+      "value": "가져오기/내보내기"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "카드 바로 가기"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "바코드 스캔"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "카드 추가"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "카드 편집"
+    },
+    {
+      "name": "sendLabel",
+      "value": "보내기…"
+    },
+    {
+      "name": "share",
+      "value": "공유"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "confirm",
+      "value": "확인"
+    },
+    {
+      "name": "delete",
+      "value": "삭제"
+    },
+    {
+      "name": "edit",
+      "value": "편집"
+    },
+    {
+      "name": "save",
+      "value": "저장"
+    },
+    {
+      "name": "cancel",
+      "value": "취소"
+    },
+    {
+      "name": "unstar",
+      "value": "즐겨찾기에서 제거"
+    },
+    {
+      "name": "star",
+      "value": "즐겨찾기에 추가"
+    },
+    {
+      "name": "noBarcode",
+      "value": "바코드 없음"
+    },
+    {
+      "name": "barcodeType",
+      "value": "바코드 형식"
+    },
+    {
+      "name": "cardId",
+      "value": "카드 ID"
+    },
+    {
+      "name": "note",
+      "value": "노트"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "아무것도 찾지 못했습니다. 검색어를 바꿔 보세요."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "+ 더하기 버튼을 클릭하여 카드를 추가하거나 ⋮ 메뉴에서 가져옵니다."
+    },
+    {
+      "name": "action_add",
+      "value": "추가"
+    },
+    {
+      "name": "action_search",
+      "value": "검색"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "파일 시스템에서 파일을 선택합니다"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "파일 시스템에서 가져오기"
+    },
+    {
+      "name": "exportFailed",
+      "value": "내보내기를 수행할 수 없습니다"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "내보내기 실패"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "내보내기 완료"
+    },
+    {
+      "name": "importFailed",
+      "value": "가져오기를 수행할 수 없습니다"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "가져오기 실패"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "가져오기 완료"
+    },
+    {
+      "name": "storeName",
+      "value": "이름"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "썸네일"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "가져올 URI를 분석할 수 없습니다"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "해당 카드를 찾을 수 없습니다"
+    },
+    {
+      "name": "moveUp",
+      "value": "위로 이동"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "종료"
+    },
+    {
+      "name": "moveDown",
+      "value": "아래로 이동"
+    },
+    {
+      "name": "starImage",
+      "value": "즐겨찾기 별"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "화면 밝게하기"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "정말 이 카드를 삭제하시겠습니까?"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "카드 삭제"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "카드를 몇 장 만든 다음 이곳에서 그룹에 할당합니다"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "먼저 카드 추가"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "저장하지 않고 나가시겠습니까?"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "카드를 공유하고 싶습니다"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "그룹 이름 이미 사용 중"
+    },
+    {
+      "name": "addFromImage",
+      "value": "갤러리에서 하나의 이미지 선택"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "만료: %s"
+    },
+    {
+      "name": "card",
+      "value": "카드"
+    },
+    {
+      "name": "editBarcode",
+      "value": "바코드 편집"
+    },
+    {
+      "name": "expiryDate",
+      "value": "만료일"
+    },
+    {
+      "name": "never",
+      "value": "절대"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "당신과 카드를 공유하고 싶습니다"
+    },
+    {
+      "name": "removeImage",
+      "value": "이미지 삭제"
+    },
+    {
+      "name": "takePhoto",
+      "value": "사진 찍기"
+    },
+    {
+      "name": "yes",
+      "value": "예"
+    },
+    {
+      "name": "no",
+      "value": "아니오"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "공유 가능한 URL을 생성할 수 없습니다"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "손전등 끄기"
+    },
+    {
+      "name": "settings_locale",
+      "value": "언어"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "시스템"
+    },
+    {
+      "name": "selectColor",
+      "value": "색상 선택"
+    },
+    {
+      "name": "app_contributors",
+      "value": "제작 지원: %s"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "정보 보기"
+    },
+    {
+      "name": "updateBalance",
+      "value": "잔액 업데이트"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "이미지 파일을 검색하지 못했습니다"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "이름"
+    },
+    {
+      "name": "reverse",
+      "value": "... 역순으로"
+    },
+    {
+      "name": "sort_by",
+      "value": "정렬 기준"
+    },
+    {
+      "name": "version_history",
+      "value": "버전 기록"
+    },
+    {
+      "name": "credits",
+      "value": "학점"
+    },
+    {
+      "name": "license",
+      "value": "특허"
+    },
+    {
+      "name": "source_repository",
+      "value": "소스 저장소"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "및 데이터 사용량"
+    },
+    {
+      "name": "on_google_play",
+      "value": "Google Play에서"
+    },
+    {
+      "name": "options",
+      "value": "옵션"
+    },
+    {
+      "name": "starred",
+      "value": "별표"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "지원을 요청하려면 다음 정보를 포함하십시오:"
+    },
+    {
+      "name": "archive",
+      "value": "보관소"
+    },
+    {
+      "name": "unarchive",
+      "value": "보관 취소"
+    },
+    {
+      "name": "archived",
+      "value": "보관된 카드"
+    },
+    {
+      "name": "unarchived",
+      "value": "보관되지 않은 카드"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "지원되는 갤러리 앱을 찾을 수 없습니다"
+    },
+    {
+      "name": "welcome",
+      "value": "Catima 오신 것을 환영합니다"
+    },
+    {
+      "name": "validFromDate",
+      "value": "유효"
+    },
+    {
+      "name": "anyDate",
+      "value": "모든 날짜"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "유효한 날짜를 선택하십시오"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "유효한 위치: %s"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "전면 이미지로 전환"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "뒤로 이미지로 전환"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "바코드로 전환"
+    },
+    {
+      "name": "donate",
+      "value": "기부하다"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "이미지 축소판 아래에 이름 표시"
+    },
+    {
+      "name": "sort",
+      "value": "정렬"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "가장 최근에 사용됨"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "화면 계속 켜기"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "이 바코드 유형은 아직 표시할 수 없습니다. 이후 버전의 앱에서 지원될 수 있습니다."
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "만료"
+    },
+    {
+      "name": "on_github",
+      "value": "GitHub에서"
+    },
+    {
+      "name": "report_error",
+      "value": "오류 신고"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "이 앱을 평가 해주세요"
+    },
+    {
+      "name": "translate_platform",
+      "value": "Weblate에서"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "카드 선택"
+    },
+    {
+      "name": "group_edit",
+      "value": "그룹 편집"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "데이터 가져오기"
+    },
+    {
+      "name": "barcodeId",
+      "value": "바코드 값"
+    },
+    {
+      "name": "setBackImage",
+      "value": "이미지 설정"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "데이터 내보냄"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "잠금 화면 위에 표시"
+    },
+    {
+      "name": "group_updated",
+      "value": "그룹 업데이트됨"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "바코드를 화면 상단으로 이동"
+    },
+    {
+      "name": "height",
+      "value": "키"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "바코드 높이 설정"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "전면 이미지 설정"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "저작권 © 2019–%d Sylvia van Os 및 기여자"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "바코드를 스캔하려면 Catima가 카메라에 접근해야 합니다. 권한 설정을 변경하려면 여기를 탭하세요."
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "데이터는 선택한 위치에 기록됩니다"
+    },
+    {
+      "name": "app_license",
+      "value": "GPL v3+로 라이선스된 카피레프트 자유 소프트웨어"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "파일 관리자를 열 수 없습니다"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "데이터 들여옴"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "그룹 이름은 필수임"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "만료일 선택"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "어두운 테마를 위한 검정색 배경"
+    },
+    {
+      "name": "noGroups",
+      "value": "+ 더하기 버튼을 눌러 카테고리 그룹 추가"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "그룹을 삭제하시겠습니까?"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "이미지를 읽을 수 없습니다"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "만료: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "잔액: %s"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "바코드를 찾을 수 없습니다"
+    },
+    {
+      "name": "points",
+      "value": "포인트"
+    },
+    {
+      "name": "balance",
+      "value": "잔액"
+    },
+    {
+      "name": "currency",
+      "value": "통화"
+    },
+    {
+      "name": "accept",
+      "value": "확인"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "로열티 카드 키체인에서 가져오기"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "선택한 바코드 유형에 대해 값이 유효하지 않습니다"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "아이디를 변경하셨습니다. 바코드도 동일한 값을 사용하도록 업데이트하시겠습니까?"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "암호 입력"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "바코드 값을 업데이트하시겠습니까?"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "손전등 켜기"
+    },
+    {
+      "name": "exportPassword",
+      "value": "내보내기를 보호하기 위한 암호 설정(선택 사항)"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "비밀번호를 입력해주세요"
+    },
+    {
+      "name": "setIcon",
+      "value": "썸네일 설정"
+    },
+    {
+      "name": "show_balance",
+      "value": "잔액 표시"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "이 앱을 번역하도록 도와주세요"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "복제하다"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "금액을 입력하세요"
+    },
+    {
+      "name": "show_note",
+      "value": "메모 표시"
+    },
+    {
+      "name": "show_validity",
+      "value": "유효성 표시"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "미리보기 이미지를 수정하려면 길게 누르세요"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "이미지 %s 바코드"
+    },
+    {
+      "name": "photos",
+      "value": "사진"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "이 작업에 필요한 저장소를 읽을 수 있는 권한…"
+    },
+    {
+      "name": "app_libraries",
+      "value": "서드파티 라이브러리: %s"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "이 작업에 필요한 카메라 액세스 권한…"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "카메라 접근 실패"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "파일 시스템에서"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Loyalty Card Keychain 기반\n\n저작권 © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "app_resources",
+      "value": "자유 타사 리소스: %s"
+    },
+    {
+      "name": "editGroup",
+      "value": "그룹 편집: %s"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "전면 사진"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "후면 사진"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "현재 잔액: %s"
+    },
+    {
+      "name": "importCards",
+      "value": "카드 가져오기"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "지출하거나 수령한 금액은 얼마입니까?"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "새 잔액: %s"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "이 그룹은 비어 있습니다"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "로열티 카드 키체인"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "개인 정보 정책"
+    },
+    {
+      "name": "importCatima",
+      "value": "Catima에서 가져오기"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "가져올 Catima에서 catima.zip 내보내기를 선택합니다. \n먼저 내보내기를 눌러 다른 Catima 앱의 가져오기/내보내기 메뉴에서 생성합니다."
+    },
+    {
+      "name": "importFidme",
+      "value": "FidMe에서 가져오기"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "가져올 FidMe에서 fidme-export-request-xxxxxx.zip 내보내기를 선택하고 나중에 바코드 유형을 수동으로 선택합니다. \n데이터 보호를 선택한 다음 먼저 내 데이터 추출을 눌러 FidMe 프로필에서 생성합니다."
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "가져올 포인트 카드 키체인에서 LoyaltyCardKeychain.csv 내보내기를 선택합니다. \n먼저 내보내기를 눌러 로열티 카드 키체인의 가져오기/내보내기 메뉴에서 만드십시오."
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "바코드 값 설정"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Voucher Vault에서 가져오기"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "가져올 Voucher Vault에서 vouchervault.json 내보내기를 선택합니다. \n먼저 바우처 금고에서 내보내기를 눌러 생성하세요."
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "아이디와 동일"
+    },
+    {
+      "name": "previousCard",
+      "value": "이전의"
+    },
+    {
+      "name": "nextCard",
+      "value": "다음"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "먼저 웹 브라우저를 설치하십시오"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "카드가 보일 때 화면 잠금 우회"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "당신의 Catima 카드와 그에 대한 모든 세부 정보, 메모 및 이미지를 읽으세요"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "OLED 화면에서의 배터리 사용량 줄임"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "저작권 © Sylvia van Os 및 기여자"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Gadgetbridge 앱이 카드를 지원하는 시계와 동기화하도록 허용"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Gadgetbridge와 동기화"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Catima 카드 읽기"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "카드가 보일 때 화면 꺼짐 시간 연장"
+    },
+    {
+      "name": "view_online",
+      "value": "온라인에서 보기"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "일반"
+    },
+    {
+      "name": "action_display_options",
+      "value": "디스플레이 옵션"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "스캐너가 작동하는 데 필요합니다"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "카드 보기"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "보관된 카드 표시"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "프라이버시"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "카드 ID는 비어 있으면 안됩니다"
+    },
+    {
+      "name": "action_more_options",
+      "value": "추가 옵션"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "필드는 비어있으면 안됩니다"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "유효하지 않은 밸런스"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "다른 방식으로 카드를 추가하시오"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "카드에 있는 ID 번호나 텍스트를 입력 후 카드에 있는 것과 비슷한 바코드를 누르세요."
+    },
+    {
+      "name": "enter_card_id",
+      "value": "카드에 있는 ID 숫자 또는 텍스트 입력"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "바코드가 없는 카드 추가"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "스캔을 권장합니다"
+    },
+    {
+      "name": "continue_",
+      "value": "계속"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "PDF 파일 선택"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "파일을 읽을 수 없습니다"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "지원되는 파일 관리자를 찾을 수 없습니다"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "검색된 바코드 중 어떤 바코드를 사용하시겠습니까?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "페이지 %d"
+    },
+    {
+      "name": "spend",
+      "value": "보내기"
+    },
+    {
+      "name": "receive",
+      "value": "받기"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "잘못된 금액"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "일부 매장의 경우 바코드 값이 카드에 적힌 숫자와 다릅니다. 이 때문에 수동으로 바코드를 입력하는 것이 항상 작동하지 않을 수 있습니다. 대신 카메라로 바코드를 스캔하는 것이 좋습니다. 계속하시겠습니까?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "디바이스에서 카메라를 찾을 수 없습니다. 카메라가 있는 경우 디바이스를 재시작하거나 추가 옵션 버튼을 눌러 다른 방법으로 바코드를 추가하십시오."
+    },
+    {
+      "name": "importCancelled",
+      "value": "가져오기 취소됨"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "내보내기 취소됨"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "전면 이미지 사용"
+    },
+    {
+      "name": "useBackImage",
+      "value": "후면 이미지 사용"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Passbook 파일 선택하기 (.pkpass)"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "오류가 발생했습니다"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "볼륨 버튼을 사용하여 카드 전환하기"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "이 파일은 지원되지 않습니다"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "볼륨 버튼을 사용하여 표시되는 카드를 변경합니다"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "카드 개요"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "세로 모드의 열"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "가로 모드의 열"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "자동"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "유효 기간"
+    },
+    {
+      "name": "width",
+      "value": "너비"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "바코드 너비를 설정하세요"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "카드 목록"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "NFC 일시 중지"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Catima에 멤버십 카드를 추가하면 여기에 표시됩니다. 카드가 있는데도 보이지 않는다면 모두 보관 처리되어 있지 않은지 확인해 보세요."
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "기기를 회전하지 마세요. 진행 중인 작업이 취소될 수 있습니다"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "죄송합니다. %s 앱이 종료되었습니다. 문제 해결을 위해 오류 리포트를 보내주세요."
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "%s 크래시 리포트"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "오류 리포트 전송 요청"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "이 기능을 켜면 오류가 발생했을 때 보고서 전송 여부를 확인합니다. 오류 리포트는 절대 자동으로 전송되지 않습니다."
+    },
+    {
+      "name": "copy_value",
+      "value": "값 복사"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "클립보드에 복사됨"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "데이터를 찾을 수 없습니다"
+    },
+    {
+      "name": "back",
+      "value": "돌아가기"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC 일시 중지됨"
+    },
+    {
+      "name": "change_settings",
+      "value": "설정 변경"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "NFC 일시 중지에 실패"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "카드를 보는 동안 NFC 결제가 실행되는 것을 방지하기 위해 NFC 기능을 일시 중지합니다"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "%d번 카드"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "%d 번 카드 (%s)"
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "가능하다면, 오류가 발생했을 때 어떤 작업을 하고 계셨는지 자세히 적어주세요:"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "바코드 인코딩"
+    },
+    {
+      "name": "settings_wear_sync_devices",
+      "value": "허용한 Wear OS 기기"
+    },
+    {
+      "name": "settings_wear_sync_devices_summary",
+      "value": "블루투스 동기화를 허용한 기기 관리"
+    },
+    {
+      "name": "settings_wear_sync_no_devices",
+      "value": "허용한 기기 없음"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "차단한 Wear OS 기기"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "차단한 Wear OS 기기 관리"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "차단한 기기 없음"
+    },
+    {
+      "name": "settings_wear_sync_unpair_title",
+      "value": "기기를 제거하시겠습니까?"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Catima에서 %1$s 기기를 제거하시겠습니까? 더 이상 카드를 동기화하지 못하게 됩니다."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "차단한 목록에서 %1$s 기기를 제거하시겠습니까? 접근 요청을 다시 할 수 있게 됩니다."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "제거"
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "기기를 눌러 제거하십시오."
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Wear OS 기기 페어링"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Wear OS 기기가 동기화하려 함"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "%1$s 기기가 카드에 접근하도록 허용합니까?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "허용"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "차단"
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "%1$s의 동기화를 허용했습니다."
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "%1$s 기기를 차단했습니다."
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "%1$s의 새 인증 요청"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_message",
+      "value": "이 기기는 이전에 인증되었지만 지금은 다른 식별 토큰을 제시하고 있습니다. Wear OS 앱을 재설치하거나 데이터를 지웠을 때 이런 현상이 발생할 수 있습니다. 또한 블루투스 MAC 스푸핑 시도일 수도 있습니다.\n\n최근 이 시계에 Catima Wear OS 앱을 재설치한 경우에만 수락하십시오."
+    },
+    {
+      "name": "open_settings",
+      "value": "설정 열기"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "사진 갤러리에서 열기"
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "스마트워치 지원"
+    },
+    {
+      "name": "wear_bt_failed_foreground_notification_title",
+      "value": "Wear OS 동기화 서비스 시작 실패"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Wear OS 동기화 치명적 오류"
+    },
+    {
+      "name": "wear_bt_channel_name",
+      "value": "Wear OS 컴패니언"
+    },
+    {
+      "name": "wear_bt_notification_title",
+      "value": "Catima Wear OS 동기화 활성화됨"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "가장 최근에 추가함"
+    },
+    {
+      "name": "show_card_id",
+      "value": "카드 ID 표시"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Wear OS와 동기화"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Wear OS 연동 앱이 블루투스로 카드를 읽을 수 있도록 허용"
+    },
+    {
+      "name": "wear_sync_permission_required",
+      "value": "Catima에서 Wear OS 스마트워치와 동기화하려면 거절하셨던 권한이 필요합니다"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "전면 사진 확대"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "후면 사진 확대"
+    },
+    {
+      "name": "android_blocked_startup",
+      "value": "Android에서 Wear OS 서비스 시작을 차단함"
+    },
+    {
+      "name": "view_more",
+      "value": "자세히 보기"
+    }
+  ]
+}

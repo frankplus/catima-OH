@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d kortti"
+        },
+        {
+          "quantity": "other",
+          "value": "%d korttia"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Poistetaanko tämä %d kortti pysyvästi?"
+        },
+        {
+          "quantity": "other",
+          "value": "Poistetaanko nämä %d korttia pysyvästi?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Poista %d kortti"
+        },
+        {
+          "quantity": "other",
+          "value": "Poista %d korttia"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d valittu"
+        },
+        {
+          "quantity": "other",
+          "value": "%d valitut"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s piste"
+        },
+        {
+          "quantity": "other",
+          "value": "%s pistettä"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d kortti (%2$d arkistoitu)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d korttia (%2$d arkistoitu)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d laite sallittu"
+        },
+        {
+          "quantity": "other",
+          "value": "%d laittetta sallittu"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d laite estetty"
+        },
+        {
+          "quantity": "other",
+          "value": "%d laitetta estetty"
+        }
+      ]
+    }
+  ]
+}

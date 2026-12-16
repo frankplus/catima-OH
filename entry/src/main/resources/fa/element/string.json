@@ -1,0 +1,1076 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "کاتیما"
+    },
+    {
+      "name": "action_search",
+      "value": "جستجو"
+    },
+    {
+      "name": "action_add",
+      "value": "افزودن"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "برای افزودن کارت، روی دکمه + کلیک کنید یا از منوی ⋮ کارت‌ها را وارد کنید."
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "چند کارت ایجاد کنید و سپس آن‌ها را در اینجا به این گروه اختصاص دهید."
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "بدون نتیجه. سعی کنید جستجویتان را تغییر دهید."
+    },
+    {
+      "name": "storeName",
+      "value": "نام"
+    },
+    {
+      "name": "note",
+      "value": "یادداشت"
+    },
+    {
+      "name": "cardId",
+      "value": "شناسۀ کارت"
+    },
+    {
+      "name": "barcodeType",
+      "value": "نوع بارکد"
+    },
+    {
+      "name": "noBarcode",
+      "value": "بدون بارکد"
+    },
+    {
+      "name": "star",
+      "value": "افزودن به علاقمندی‌ها"
+    },
+    {
+      "name": "unstar",
+      "value": "حذف از علاقمندی‌ها"
+    },
+    {
+      "name": "cancel",
+      "value": "لغو"
+    },
+    {
+      "name": "save",
+      "value": "ذخیره"
+    },
+    {
+      "name": "edit",
+      "value": "ویرایش"
+    },
+    {
+      "name": "delete",
+      "value": "حذف"
+    },
+    {
+      "name": "confirm",
+      "value": "تایید"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "حذف کارت"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "این کارت برای همیشه حذف شود؟"
+    },
+    {
+      "name": "ok",
+      "value": "تایید"
+    },
+    {
+      "name": "share",
+      "value": "همرسانی"
+    },
+    {
+      "name": "sendLabel",
+      "value": "ارسال…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "ویرایش کارت"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "افزودن کارت"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "اسکن بارکد"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "میان‌بر کارت"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "ابتدا یک کارت بیافزایید"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "آن کارت پیدا نشد"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "ایمپورت ناموفق بود"
+    },
+    {
+      "name": "importFailed",
+      "value": "نمیتوان ایمپورت کرد"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "خروجی گرفته شده"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "خروجی گرفتن ناموفق بود"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "برای این اقدام دسترسی به حافظه مورد نیاز است…"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "داده در محلی که شما انتخاب میکنید نوشته خواهد شد."
+    },
+    {
+      "name": "receive",
+      "value": "دریافت"
+    },
+    {
+      "name": "continue_",
+      "value": "ادامه"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "اسکن‌کردن توصیه میشود"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "فیلد نباید خالی باشد"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "شناسۀ کارت نباید خالی باشد"
+    },
+    {
+      "name": "action_more_options",
+      "value": "گزینه‌های بیشتر"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "افزودن کارت بدون بارکد"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "شناسۀ عددی یا متن روی کارت خود را وارد کنید"
+    },
+    {
+      "name": "view_online",
+      "value": "مشاهدۀ آنلاین"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "مشاهده کارت‌های بایگانی شده"
+    },
+    {
+      "name": "action_display_options",
+      "value": "تنظیمات نمایش"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "مقدار نامعتبر"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "خروجی گیری لغو شد"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "یک فایل PDF انتخاب کنید"
+    },
+    {
+      "name": "exportName",
+      "value": "خروجی گرفتن"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "پشتیبان‌گیری داده هایتان اجازه میدهد آنها را به دستگاه دیگری منتقل کنید."
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "ایمپورت شده"
+    },
+    {
+      "name": "exportFailed",
+      "value": "نمیتوان خروجی گرفت"
+    },
+    {
+      "name": "importing",
+      "value": "درحال ایمپورت…"
+    },
+    {
+      "name": "exporting",
+      "value": "درحال خروجی گیری…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "دسترسی به دوربین برای این کار نیاز است…"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "خواندن کارتهای کاتیما"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "کارت های کاتیما و تمام جزئیاتشان از جمله یادداشت‌ها و عکس‌ها را بخوانید"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "نمیتوان به دوربین دسترسی پیدا کرد"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "برای اسکن بارکد ها، کاتیما نیاز دارد به دوربین شما دسترسی داشته باشد. اینجا بزنید تا تنظیمات دسترسی خود را تغییر دهید."
+    },
+    {
+      "name": "importExport",
+      "value": "واردات/صادرات"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "حریم شخصی"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "عمومی"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "نمایش کارت"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "تصویر بارکد %s"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "از فایل های سیستم"
+    },
+    {
+      "name": "about",
+      "value": "درباره"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "حق تکثیر © 2019–%d سیلویا وَن اُس و مشارکت کنندگان"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "حق نشر © سیلویا وَن اُس و مشارکت کنندگان"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "تجزیه URI ورودی ناموفق بود"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "یک فایل مشخص از فایل‌های سیستم انتخاب کنید."
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "ورود از فایل سیستم"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "انتخاب بارکد"
+    },
+    {
+      "name": "starImage",
+      "value": "ستاره موردعلاقه"
+    },
+    {
+      "name": "settings",
+      "value": "تنظیمات"
+    },
+    {
+      "name": "settings_theme",
+      "value": "تم"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "سیستم"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "تیره"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "روشن نگه داشتن صفحه نمایش"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "غیرفعال سازی مهلت صفحه نمایش هنگام مشاهده کارت"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "جلوگیری از قفل شدن صفحه"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "اجازه به برنامه های دیگر برای دسترسی به داده های من"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "برنامه ها باید برای گرفتن مجوز درخواست کنند"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "داده وارد شد"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "تصویر کوچک"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "روشن"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "برای کارکرد برخی اسکنر ها ضروری است"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "روشنایی صفحه"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "جلوگیری از قفل شدن صفحه هنگام مشاهده کارت"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "میخواهم یک کارت را با تو به اشتراک بگذارم"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "جابجایی میان کارت ها با استفاده از کلید های صدا"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "از کلید های صدا برای تغیر کارت نمایشی استفاده کنید"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "درباره %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "نسخه %s"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "انتخاب تاریخ انقضاء"
+    },
+    {
+      "name": "app_libraries",
+      "value": "کتابخانه های آزاد شخص ثالث: %s"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "بر اساس کارت وفاداری Keychain\nکپی رایت © 2016-2020 سازنده : Branden"
+    },
+    {
+      "name": "app_license",
+      "value": "نرم‌افزار آزاد با حقوق کپی‌لفت، تحت مجوز GPLv3+"
+    },
+    {
+      "name": "groups",
+      "value": "گروه‌ها"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "این گروه خالی است"
+    },
+    {
+      "name": "noGroups",
+      "value": "روی دکمه + اضافه کلیک کنید تا گروه‌هایی برای دسته‌بندی اضافه کنید."
+    },
+    {
+      "name": "editGroup",
+      "value": "ویرایش گروه: %s"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "فایل catima.zip خروجی خود را از Catima برای وارد کردن انتخاب کنید.\nآن را از منوی وارد/صادر کردن در یک اپلیکیشن دیگر Catima با فشردن دکمه صادرکردن ابتدا ایجاد کنید."
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "این نوع بارکد هنوز نمی‌تواند نمایش داده شود. ممکن است در نسخه آینده برنامه پشتیبانی شود."
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "فایل خروجی fidme-export-request-xxxxxx.zip خود را از FidMe برای وارد کردن انتخاب کنید، و سپس نوع بارکدها را به صورت دستی مشخص کنید.\nآن را از پروفایل FidMe خود با انتخاب گزینه حفاظت از داده و سپس فشار دادن گزینه استخراج داده من ابتدا ایجاد کنید."
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "خروج"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "موجودی: %s"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "همانند شناسه"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "تنظیم مقدار بارکد"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "داده‌ها صادر شدند"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "نام گروه را وارد کنید"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "وارد کردن از جاکلیدی کارت وفاداری"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "فایل خروجی LoyaltyCardKeychain.csv خود را از جاسوئیچی کارت وفاداری برای وارد کردن انتخاب کنید.\nآن را از منوی وارد/صادر‌کردن در جاسوئیچی کارت وفاداری با فشردن دکمه صادر‌کردن ابتدا ایجاد کنید."
+    },
+    {
+      "name": "app_resources",
+      "value": "منابع آزاد از طرف شخص ثالث: %s"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "نام گروه قبلاً استفاده شده"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "نام گروه نباید خالی باشد"
+    },
+    {
+      "name": "group_updated",
+      "value": "گروه به روز شد"
+    },
+    {
+      "name": "all",
+      "value": "همه"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "حذف گروه؟"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "نمی توان مدیر پرونده را باز کرد"
+    },
+    {
+      "name": "moveUp",
+      "value": "به بالا حرکت کن"
+    },
+    {
+      "name": "moveDown",
+      "value": "به پایین حرکت کن"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "بدون ذخیره ترک می‌کنید؟"
+    },
+    {
+      "name": "addManually",
+      "value": "بارکد را دستی وارد کنید"
+    },
+    {
+      "name": "addFromImage",
+      "value": "یک تصویر از گالری انتخاب کنید"
+    },
+    {
+      "name": "groupsList",
+      "value": "گروه‌ها: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "تاریخ انقضاء: %s"
+    },
+    {
+      "name": "card",
+      "value": "کارت"
+    },
+    {
+      "name": "editBarcode",
+      "value": "ویرایش بارکد"
+    },
+    {
+      "name": "expiryDate",
+      "value": "تاریخ انقضا"
+    },
+    {
+      "name": "never",
+      "value": "هرگز"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "بارکد را به بالای صفحه منتقل کنید"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "بارکدی پیدا نشد"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "نمی توان تصویر را خواند"
+    },
+    {
+      "name": "balance",
+      "value": "موجودی"
+    },
+    {
+      "name": "currency",
+      "value": "ارز"
+    },
+    {
+      "name": "points",
+      "value": "امتیاز‌ها"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "موجودی نامعتبر"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "وارد کردن داده ها از"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "جاکلیدی کارت وفاداری"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "خط مشی رازداری"
+    },
+    {
+      "name": "accept",
+      "value": "قبول"
+    },
+    {
+      "name": "importCatima",
+      "value": "واردات از کاتیما"
+    },
+    {
+      "name": "importFidme",
+      "value": "واردات از FidMe"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "واردات از صندوق کوپن"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "فایل خروجی vouchervault.json خود را از صندوق کوپن برای وارد کردن انتخاب کنید.\nآن را ابتدا با فشردن دکمه صادرکردن در صندوق کوپن ایجاد کنید."
+    },
+    {
+      "name": "barcodeId",
+      "value": "مقدار بارکد"
+    },
+    {
+      "name": "group_edit",
+      "value": "ویرایش گروه‌"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "منقضی شده: %s"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "اشکال در خواندن فایل"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "تکثیر کارت"
+    },
+    {
+      "name": "exportPassword",
+      "value": "خروجی گرفته شده را بوسیله پسورد حفاظت کنید (غیر اجباری)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "پسورد فایل خروجی"
+    },
+    {
+      "name": "importCancelled",
+      "value": "واردات کنسل شد"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "بازیابی فایل تصویر ناموفق بود"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "به ترجمه این برنامه کمک کنید"
+    },
+    {
+      "name": "importCards",
+      "value": "واردات کارت ها"
+    },
+    {
+      "name": "height",
+      "value": "ارتفاع"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "برای برخی از فروشگاه‌ها، مقدار بارکد با عدد نوشته شده روی کارت متفاوت است. به همین دلیل، وارد کردن دستی بارکد ممکن است همیشه کار نکند. اکیداً توصیه می‌شود که به جای آن، بارکد را با دوربین خود اسکن کنید. آیا هنوز می‌خواهید ادامه دهید؟"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "مشکلی پیش آمده"
+    },
+    {
+      "name": "welcome",
+      "value": "یه کتیما خوش آمدید"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "مقداری درست از تاریخ برگزینید"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "می‌خواهم چند کارت به شما بدهم"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "عکس نمایه"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "عکس پشتِ‌سر"
+    },
+    {
+      "name": "photos",
+      "value": "عکس‌ها"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "عکس روبه‌رو را بگذارید"
+    },
+    {
+      "name": "yes",
+      "value": "بله"
+    },
+    {
+      "name": "no",
+      "value": "نه"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "مقدار بارکد را به‌روز می‌کنید؟"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "شما شناسه را تغییر دادید. می‌خواهید بارکد را هم به‌روز کنید تا همین مقدار را به‌کار ببرید؟"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "نتوانستم نشانی هم‌رسانی‌پذیر بسازم."
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "چراغ‌قوه را روشن کنید"
+    },
+    {
+      "name": "settings_locale",
+      "value": "زبان"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "پس‌زمینه‌ی یک‌دست سیاه برای حالت تاریک"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "استفاده‌ی باتری را برای نمایشگرهای OLED کاهش می‌دهد"
+    },
+    {
+      "name": "setIcon",
+      "value": "قالب پیش‌نمایه را بگمارید"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "سیستم"
+    },
+    {
+      "name": "selectColor",
+      "value": "رنگ را برگزینید"
+    },
+    {
+      "name": "app_contributors",
+      "value": "با کمک او ممکن شد: %s"
+    },
+    {
+      "name": "sort",
+      "value": "مرتب‌کردن"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "نمایش اطلاعات"
+    },
+    {
+      "name": "credits",
+      "value": "اعتبارها"
+    },
+    {
+      "name": "archived",
+      "value": "کارت بایگانی شد"
+    },
+    {
+      "name": "unarchived",
+      "value": "کارت از بایگانی برچیده شد"
+    },
+    {
+      "name": "show_validity",
+      "value": "درستی را نشان دهید"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "مقدار برای نوع بارکد برگزیده درست نیست"
+    },
+    {
+      "name": "setBackImage",
+      "value": "عکس پشتِ‌سر را بگذارید"
+    },
+    {
+      "name": "removeImage",
+      "value": "عکس را برچینید"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "گذرواژه را وارد کنید"
+    },
+    {
+      "name": "previousCard",
+      "value": "پیشین"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "چراغ‌قوه را خاموش کنید"
+    },
+    {
+      "name": "updateBalance",
+      "value": "به‌روزرسانی موجودی"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "نام"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "به‌تازگی استفاده‌شده"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "انقضا"
+    },
+    {
+      "name": "sort_by",
+      "value": "مرتب کن با"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "اگر می‌خواهید پشتیبانی درخواست کنید، اطلاعات زیر را پر کنید:"
+    },
+    {
+      "name": "unarchive",
+      "value": "برچیدن بایگانی"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "به عکس پشتِ‌سر جابه‌جا کنید"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "ارتفاع بارگد را بگمارید"
+    },
+    {
+      "name": "donate",
+      "value": "کمک مالی کنید"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "برای ویرایش قاب پیش‌نمایه فشار داده و نگه‌دارید"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "زیر عکس پیش‌نمایه نام را نشان دهید"
+    },
+    {
+      "name": "show_note",
+      "value": "یادداشت را نشان دهید"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "نگاهی به کارت‌ها"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "ستون‌ها در حالت پرتره"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "خودکار"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "۲"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "۳"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "۴"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "۵"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "۶"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "نتوانستم یک برنامه‌ی انتخاب تصویر پشتیبانی‌شده بیابم"
+    },
+    {
+      "name": "show_balance",
+      "value": "موجودی را نشان دهید"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "ستون‌ها در حالت لنداسکیپ"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "۱"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "درست از"
+    },
+    {
+      "name": "reverse",
+      "value": "به‌ترتیب برعکس"
+    },
+    {
+      "name": "version_history",
+      "value": "تاریخچه‌ی نسخه"
+    },
+    {
+      "name": "license",
+      "value": "مجوز"
+    },
+    {
+      "name": "source_repository",
+      "value": "مخزن منبع"
+    },
+    {
+      "name": "report_error",
+      "value": "خطا را گزارش کنید"
+    },
+    {
+      "name": "translate_platform",
+      "value": "در وب‌لیت"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "یک کارت برگزینید"
+    },
+    {
+      "name": "options",
+      "value": "گزینه‌ها"
+    },
+    {
+      "name": "starred",
+      "value": "نشان‌شده"
+    },
+    {
+      "name": "on_github",
+      "value": "روی گیتهاب"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "و مصرف داده"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "به این برنامه رتبه بدهید"
+    },
+    {
+      "name": "on_google_play",
+      "value": "در گوگل‌پلی"
+    },
+    {
+      "name": "archive",
+      "value": "بایگانی"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "مقدار را وارد کنید"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "موجودی کنونی: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "موجودی تازه: %s"
+    },
+    {
+      "name": "validFromDate",
+      "value": "معتبر از"
+    },
+    {
+      "name": "anyDate",
+      "value": "هر تاریخی"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "درست از: %s"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "به عکس روبه‌رو جابه‌جا کنید"
+    },
+    {
+      "name": "nextCard",
+      "value": "پسین"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "نخست یک مرورگر وب نصب کنید"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "چقدر خرج یا دریافت کردید؟"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "به بارکد جابه‌جا کنید"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "یک کارت به روشی متفاوت بیافزایید"
+    },
+    {
+      "name": "takePhoto",
+      "value": "عکس بگیرید"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "۷"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "شماره شناسایی یا متنی که روی کارت شماست را وارد کنید و بارکدی را که شبیه بارکد روی کارت شماست فشار دهید."
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "نتوانستم یک مدیر فایل پشتیبانی‌شده پیدا کنم"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "از تصویر جلو استفاده کنید"
+    },
+    {
+      "name": "useBackImage",
+      "value": "از تصویر پشت استفاده کنید"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "صفحه %d"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "از کدام یک از بارکدهای پیدا شده می‌خواهید استفاده کنید؟"
+    },
+    {
+      "name": "width",
+      "value": "عرض"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "تنظیم عرض بارکد"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "این فایل پشتیبانی نمی‌شود"
+    },
+    {
+      "name": "spend",
+      "value": "خرج کردن"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "یک فایل دفترچه حساب (.pkpass) انتخاب کنید"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "به نظر نمی‌رسد دستگاه شما دوربین داشته باشد. اگر دارد، دستگاه را مجدداً راه‌اندازی کنید. در غیر این صورت، از دکمه گزینه‌های بیشتر در زیر برای افزودن بارکد به روش دیگری استفاده کنید."
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "بعد از اینکه چند کارت وفاداری در کاتیما اضافه کردید، آنها اینجا ظاهر می‌شوند. اگر کارت دارید، مطمئن شوید که همه آنها بایگانی نشده‌اند."
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "فهرست کارت"
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "کارت %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "کارت %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "لطفا دستگاه‌تان را نچرخوانید، زیرا کار در حال انجام را لغو میکند"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "توقف NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "NFC را متوقف می‌کند تا هنگام مشاهده کارت، پرداخت‌های NFC فعال نشوند."
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices",
+      "value": "دستگاه‌های Wear OS مسدودشده"
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary",
+      "value": "مدیریت دستگاه‌های Wear OS مسدودشده"
+    },
+    {
+      "name": "settings_wear_sync_no_blocked_devices",
+      "value": "هیچ دستگاه مسدودشده‌ای وجود ندارد"
+    }
+  ]
+}

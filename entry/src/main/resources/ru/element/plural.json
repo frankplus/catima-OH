@@ -1,0 +1,172 @@
+{
+  "plural": [
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d карта"
+        },
+        {
+          "quantity": "few",
+          "value": "%d карты"
+        },
+        {
+          "quantity": "many",
+          "value": "%d карт"
+        },
+        {
+          "quantity": "other",
+          "value": "%d карт"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d выбрана"
+        },
+        {
+          "quantity": "few",
+          "value": "%d выбраны"
+        },
+        {
+          "quantity": "many",
+          "value": "%d выбрано"
+        },
+        {
+          "quantity": "other",
+          "value": "%d выбрано"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Удалить эту %d карту безвозвратно?"
+        },
+        {
+          "quantity": "few",
+          "value": "Удалить эти %d карты безвозвратно?"
+        },
+        {
+          "quantity": "many",
+          "value": "Удалить эти %d карт безвозвратно?"
+        },
+        {
+          "quantity": "other",
+          "value": "Удалить эти %d карт безвозвратно?"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Удаление %d карты"
+        },
+        {
+          "quantity": "few",
+          "value": "Удаление %d карт"
+        },
+        {
+          "quantity": "many",
+          "value": "Удаление %d карт"
+        },
+        {
+          "quantity": "other",
+          "value": "Удаление %d карт"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s балл"
+        },
+        {
+          "quantity": "few",
+          "value": "%s балла"
+        },
+        {
+          "quantity": "many",
+          "value": "%s баллов"
+        },
+        {
+          "quantity": "other",
+          "value": "%s баллов"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d карта (%2$d архивирована)"
+        },
+        {
+          "quantity": "few",
+          "value": "%1$d карты (%2$d архивированы)"
+        },
+        {
+          "quantity": "many",
+          "value": "%1$d карт (%2$d архивировано)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d карт (%2$d архивировано)"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d доверенное устройство"
+        },
+        {
+          "quantity": "few",
+          "value": "%d доверенных устройства"
+        },
+        {
+          "quantity": "many",
+          "value": "%d доверенных устройств"
+        },
+        {
+          "quantity": "other",
+          "value": "%d доверенных устройств"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d заблокированное устройство"
+        },
+        {
+          "quantity": "few",
+          "value": "%d заблокированных устройства"
+        },
+        {
+          "quantity": "many",
+          "value": "%d заблокированных устройств"
+        },
+        {
+          "quantity": "other",
+          "value": "%d заблокированных устройств"
+        }
+      ]
+    }
+  ]
+}

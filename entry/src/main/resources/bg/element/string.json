@@ -1,0 +1,1204 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Добавяне"
+    },
+    {
+      "name": "action_search",
+      "value": "Търсене"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Изход"
+    },
+    {
+      "name": "confirm",
+      "value": "Потвърждаване"
+    },
+    {
+      "name": "delete",
+      "value": "Премахване"
+    },
+    {
+      "name": "edit",
+      "value": "Редактиране"
+    },
+    {
+      "name": "save",
+      "value": "Запазване"
+    },
+    {
+      "name": "cancel",
+      "value": "Отказ"
+    },
+    {
+      "name": "unstar",
+      "value": "Премахва от любими"
+    },
+    {
+      "name": "star",
+      "value": "Добавя към любими"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Липсва щрихкод"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Вид на щрихкода"
+    },
+    {
+      "name": "cardId",
+      "value": "Номер на карта"
+    },
+    {
+      "name": "note",
+      "value": "Бележка"
+    },
+    {
+      "name": "storeName",
+      "value": "Наименование"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Няма резултати. Променете критериите за търсене."
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Докоснете бутона +, за да добавите карта или внесете от менюто ⋮"
+    },
+    {
+      "name": "all",
+      "value": "Всички"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Грешка при отваряне управление на файлове"
+    },
+    {
+      "name": "app_license",
+      "value": "Свободен софтуер с авторски права, лицензиран под GPLv3+"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Снимка на предната страна"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Снимка на задната страна"
+    },
+    {
+      "name": "no",
+      "value": "Не"
+    },
+    {
+      "name": "yes",
+      "value": "Да"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Снимка на задната страна"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Снимка на предната страна"
+    },
+    {
+      "name": "photos",
+      "value": "Снимки"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Картата не е намерена"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Номерът е променен. Желаете ли същата стойност да бъде приложена и към щрихкода?"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Обновяване на щрихкода?"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Добавете карта"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Пряк път до карта"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Добавяне на карта"
+    },
+    {
+      "name": "removeImage",
+      "value": "Премахване на изображение"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Снимане"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Искам да споделя тези карти с вас"
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Стойността е неприемлива за избрания вид щрихкод"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Задаване на стойност"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Като номера"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Стойност на щрихкода"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Внасяне от Loyalty Card Keychain"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Изберете предварително изнесен файл от FidMe, който да внесете и ръчно изберете вида на щрихкодовете.\nСъздайте такъв файл от Data Protection в менюто на профила във FidMe и изберете „Extract my data“."
+    },
+    {
+      "name": "importFidme",
+      "value": "Внасяне от FidMe"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Данните ще бъдат запазени на място по ваш избор"
+    },
+    {
+      "name": "accept",
+      "value": "Приемане"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Политика за личните данни"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Loyalty Card Keychain"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Изключва светкавицата"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Включва светкавицата"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Въведете паролата"
+    },
+    {
+      "name": "points",
+      "value": "точки"
+    },
+    {
+      "name": "currency",
+      "value": "Валута"
+    },
+    {
+      "name": "balance",
+      "value": "Наличност"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Изображението е нечетимо"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Не е намерен щрихкод"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Премества щрихкода най-горе на екрана"
+    },
+    {
+      "name": "never",
+      "value": "Не изтича"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Определена дата"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Валидност до"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Редактиране на щрихкод"
+    },
+    {
+      "name": "card",
+      "value": "Карта"
+    },
+    {
+      "name": "groupsList",
+      "value": "Списъци: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Валидност до: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Изтекла: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Наличност: %s"
+    },
+    {
+      "name": "noGroups",
+      "value": "Докоснете бутона +, за да добавите списък"
+    },
+    {
+      "name": "groups",
+      "value": "Списъци"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Въведете име на списъка"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Искам да споделя тази карта с вас"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Максимална яркост на екрана"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Без изключване на екрана"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Без заключване на екрана"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Тъмна"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Светла"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Системна"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Тема"
+    },
+    {
+      "name": "settings",
+      "value": "Настройки"
+    },
+    {
+      "name": "starImage",
+      "value": "Звезда за любимо"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Миниатюра"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Избиране на щрихкод"
+    },
+    {
+      "name": "importing",
+      "value": "Внасяне…"
+    },
+    {
+      "name": "exporting",
+      "value": "Изнасяне…"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Данните не могат да бъдат изнесени"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Грешка при изнасяне"
+    },
+    {
+      "name": "importFailed",
+      "value": "Данните не могат да бъдат внесени"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Грешка при внасяне"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Резултат от изнасяне"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Резултат от внасяне"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Резервните копия на данните дават възможност да ги премествате на друго устройство"
+    },
+    {
+      "name": "exportName",
+      "value": "Изнасяне"
+    },
+    {
+      "name": "importExport",
+      "value": "Внасяне/изнасяне"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Изпращане…"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Снемане на щрихкод"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Променяне на карта"
+    },
+    {
+      "name": "share",
+      "value": "Споделя"
+    },
+    {
+      "name": "ok",
+      "value": "Добре"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Данните са внесени"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Внасяне на данни на"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Изберете предварително изнесен файл от Catima, който да внесете.\nСъздайте такъв файл от меню Внасяне/изнасяне от друго устройство с Catima като изберете Изнасяне."
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Избиране от файлова система"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Изберете определен файл от файловата система"
+    },
+    {
+      "name": "app_resources",
+      "value": "Ресурси: %s"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Библиотеки: %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Издание: %s"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "Относно %s"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Всички права запазени © 2019–%d Силвия ван Ос и сътрудници"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "На основата на Loyalty Card Keychain\n\nвсички права запазени © 2016–2020 Бранден Арчър"
+    },
+    {
+      "name": "about",
+      "value": "Относно"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Внасяне от файловата система"
+    },
+    {
+      "name": "importCatima",
+      "value": "Внасяне от Catima"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Данните са изнесени"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Изтриване на група?"
+    },
+    {
+      "name": "moveDown",
+      "value": "Преместване надолу"
+    },
+    {
+      "name": "moveUp",
+      "value": "Преместване нагоре"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Избор от галерията"
+    },
+    {
+      "name": "addManually",
+      "value": "Ръчно въвеждане"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Оставяте промените незапазени?"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Щрихкод от този вид не може да бъде показан. Може да бъде поддържан в следващо издание."
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Внасяне от Voucher Vault"
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Изберете предварително изнесен файл от Voucher Vault, който да внесете.\nСъздайте такъв файл от меню „Export“ във Voucher Vault."
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Изберете предварително изнесен файл от Loyalty Card Keychain, който да внесете.\nСъздайте такъв файл от меню Внасяне/изнасяне от друго устройство с Loyalty Card Keychain като изберете Изнасяне."
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Адресът за внасяне не може да бъде анализиран"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Грешка при създаване на адрес, който да споделите"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Премахване на карта"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Потвърждавате ли премахване на картата?"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Осъществено от: %s"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Система"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Език"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Групата е празна"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Изображение на щрихкод от вид %s"
+    },
+    {
+      "name": "sort_by",
+      "value": "Сортиране по"
+    },
+    {
+      "name": "reverse",
+      "value": "…в обратен ред"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Валидност"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Последно използване"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Наименование"
+    },
+    {
+      "name": "sort",
+      "value": "Сортиране"
+    },
+    {
+      "name": "credits",
+      "value": "Заслуги"
+    },
+    {
+      "name": "license",
+      "value": "Лиценз"
+    },
+    {
+      "name": "source_repository",
+      "value": "Хранилище на изходния код"
+    },
+    {
+      "name": "on_github",
+      "value": "в GitHub"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Оценете приложението"
+    },
+    {
+      "name": "report_error",
+      "value": "Докладване на грешка"
+    },
+    {
+      "name": "version_history",
+      "value": "История на изданията"
+    },
+    {
+      "name": "on_google_play",
+      "value": "в Google Play"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "и използване на данни"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Помогнете за превода на приложението"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Въведете парола"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Защитете архива с парола (по желание)"
+    },
+    {
+      "name": "setIcon",
+      "value": "Задаване на миниатюра"
+    },
+    {
+      "name": "editGroup",
+      "value": "Променяне на списъка: %s"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Има списък с това име"
+    },
+    {
+      "name": "group_updated",
+      "value": "Промените са запазени"
+    },
+    {
+      "name": "selectColor",
+      "value": "Избиране на цвят"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Името на списъка не трябва да е празно"
+    },
+    {
+      "name": "group_edit",
+      "value": "Редактиране на списък"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Създайте карти и ги зачислете към списък от тук"
+    },
+    {
+      "name": "translate_platform",
+      "value": "в Weblate"
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Избор на карта"
+    },
+    {
+      "name": "starred",
+      "value": "Със звезда"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Показване на информация"
+    },
+    {
+      "name": "options",
+      "value": "Настройки"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Черен фон за тъмната тема"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Ако искате да потърсите поддръжка, включете следната информация:"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Дублиране"
+    },
+    {
+      "name": "archive",
+      "value": "Архивиране"
+    },
+    {
+      "name": "unarchive",
+      "value": "Изваждане от архива"
+    },
+    {
+      "name": "archived",
+      "value": "Картата е архивирана"
+    },
+    {
+      "name": "unarchived",
+      "value": "Карта е извадена от архива"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Не е намерено поддържано приложение за избор на изображение"
+    },
+    {
+      "name": "previousCard",
+      "value": "Предишна"
+    },
+    {
+      "name": "nextCard",
+      "value": "Следваща"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Първо инсталирайте уеб браузър"
+    },
+    {
+      "name": "welcome",
+      "value": "Добре дошли при Катима"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Не е възможно извличане на изображение"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "За да сканирате щрихкодове с Catima е необходим достъп до камерата. За да промените разрешението докоснете тук."
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Колко е похарчено или получено?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Въведете стойност"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Нов баланс: %s"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Камерата е недостъпна"
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Текущ баланс: %s"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Обновяване на баланса"
+    },
+    {
+      "name": "importCards",
+      "value": "Внасяне на карти"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "За това действие е необходимо разрешение за четене на хранилището…"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "За това действие е необходимо разрешение за достъп до камерата…"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Валидност от"
+    },
+    {
+      "name": "anyDate",
+      "value": "Без значение от датата"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Валидност от: %s"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Определена дата"
+    },
+    {
+      "name": "height",
+      "value": "Височина"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Показване на предната страна"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Показване на задната страна"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Показване на щрихкода"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Задаване на височина на щрихкода"
+    },
+    {
+      "name": "donate",
+      "value": "Даряване"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Задръжте, за да промените миниатюрата"
+    },
+    {
+      "name": "show_note",
+      "value": "Бележка"
+    },
+    {
+      "name": "show_balance",
+      "value": "Баланс"
+    },
+    {
+      "name": "show_validity",
+      "value": "Валидност"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Наименование"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Четене на карти на Catima"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "четене на картите на Catima с всички подробности, включително бележки и изображения"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Синхронизиране чрез Gadgetbridge"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Необходимо за работата на някои скенери"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Без заключване на екрана при преглед на карта"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Разрешава на приложението Gadgetbridge да синхронизира картите с поддържаните часовници"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Намалява разхода на батерия от OLED дисплеи"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Преглед на карта"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Общи"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Поверителност"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Спира автоматичното заключване на екрана при преглед на карти"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Настройки на списъка"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Архивирани карти"
+    },
+    {
+      "name": "view_online",
+      "value": "Преглед"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Всички права запазени © Силвия ван Ос и сътрудници"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "Номера на картата не трябва да бъде празен"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Неприемлив баланс"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Добавяне на карта по друг начин"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Въведете номера или текста и изберете щрихкода, който прилича на този от картата."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Повече"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Въведете номера или текста от картата"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Добавяне на карта без щрихкод"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Полето не трябва да е празно"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "continue_",
+      "value": "Продължаване"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Препоръчително е да сканирате"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Стойностите от щрихкода и отбелязаните на картата числа в някои случаи се различават. По тази причина при ръчно въвеждане картата може да не работи. Препоръчително е да сканирате щрихкода с камерата. Желаете ли да продължите въпреки това?"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Неприемлива сума"
+    },
+    {
+      "name": "spend",
+      "value": "Похарчено"
+    },
+    {
+      "name": "receive",
+      "value": "Получено"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Страница %d"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Изберете PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Файлът не може да бъде прочетен"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Не е намерено приложение за управление на файлове"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Кой от намерените щрихкодове желаете да бъде използван?"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Изглежда, устройството няма камера. Ако има опитайте да рестартирате. В противен случай използвайте бутона „Още“, за да добавите шрихкод по друг начин."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Внасянето е спряно"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Изнасянето е спряно"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Използване на предната страна"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Използване на задната страна"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Сменяне на картите с бутоните за звука"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Бутоните за силата на звука сменят видимата карта"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Автоматично"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Колони в пейзажен изглед"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Колони в портретен изглед"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Списък с карти"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Възникна грешка"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Изберете файл на Passbook (.pkpass / pkpasses)"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Този вид файлове не се поддържат"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Начало валидност"
+    },
+    {
+      "name": "width",
+      "value": "Ширина"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Задаване ширина на щрихкода"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Списък с карти"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Когато добавите карти в Catima те ще се покажат тук. Ако имате карти уверете се, че са извън архива."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Карта %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Карта %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Не завъртайте устройството, защото това ще прекъсне действието"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "За съжаление %s се срина. Помогнете ни да оправим проблема като ни изпратите доклад за грешката."
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Доклад за срив на %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Питане преди изпращане на доклад за срив"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Когато е отметнато, при срив ще ви бъде предложено да докладвате за него. Докладите никога не се изпращат автоматично."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Ако е възможно добавете подробности за вашите действия:"
+    },
+    {
+      "name": "copy_value",
+      "value": "Копиране на стойността"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Копирано"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Няма стойност"
+    },
+    {
+      "name": "back",
+      "value": "Назад"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Кодиране на щрихкода"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Пауза на NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Спира NFC, за да бъдат предотвратени безконтактни плащания при преглед на карта"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC е на пауза"
+    },
+    {
+      "name": "change_settings",
+      "value": "Настройки"
+    },
+    {
+      "name": "nfc_block_system_error",
+      "value": "Грешка при спиране на NFC"
+    },
+    {
+      "name": "sort_by_most_recently_added",
+      "value": "Поредност на добавяне"
+    },
+    {
+      "name": "zoomFrontImage",
+      "value": "Увеличаване на предното изображение"
+    },
+    {
+      "name": "zoomBackImage",
+      "value": "Увеличаване на задното изображение"
+    },
+    {
+      "name": "show_card_id",
+      "value": "Показване номера на картата"
+    },
+    {
+      "name": "open_in_gallery",
+      "value": "Отваряне в галерията"
+    },
+    {
+      "name": "settings_wear_sync",
+      "value": "Синхронизиране с Wear OS"
+    },
+    {
+      "name": "settings_wear_sync_summary",
+      "value": "Разрешава на приложението за Wear OS да чете картите чрез Bluetooth"
+    },
+    {
+      "name": "wear_bt_pairing_message",
+      "value": "Разрешавате ли на устройството %1$s достъп до картите ви?"
+    },
+    {
+      "name": "wear_bt_pairing_allow",
+      "value": "Разрешаване"
+    },
+    {
+      "name": "wear_bt_pairing_block",
+      "value": "Забраняване"
+    },
+    {
+      "name": "wear_bt_pairing_mismatch_title",
+      "value": "Нова заявка за удостоверяване от %1$s"
+    },
+    {
+      "name": "settings_wear_sync_unpair_message",
+      "value": "Премахване на %1$s от Catima? Устройството няма да може да синхронизира карти."
+    },
+    {
+      "name": "settings_wear_sync_unblock_message",
+      "value": "Премахване на %1$s от черния списък? Устройството отново ще може да поиска достъп."
+    },
+    {
+      "name": "wear_bt_pairing_allowed",
+      "value": "На устройството %1$s е забранено да синхронизира."
+    },
+    {
+      "name": "settings_wear_sync_device_name",
+      "value": "%1$s (%2$s)"
+    },
+    {
+      "name": "wear_bt_pairing_blocked",
+      "value": "Устройството %1$s е забранено."
+    },
+    {
+      "name": "settings_category_title_smartwatch",
+      "value": "Поддръжка на интелигентни часовниции"
+    },
+    {
+      "name": "settings_wear_sync_tap_to_remove",
+      "value": "Докоснете устройство, за да го премахнете."
+    },
+    {
+      "name": "settings_wear_sync_unpair",
+      "value": "Премахване"
+    },
+    {
+      "name": "wear_bt_pairing_channel_name",
+      "value": "Сдвояване на Wear OS устройство"
+    },
+    {
+      "name": "wear_bt_pairing_title",
+      "value": "Устройството с Wear OS иска синхронизиране"
+    },
+    {
+      "name": "wear_bt_critical_error_channel_name",
+      "value": "Критична грешка на Wear OS при синхронизиране"
+    }
+  ]
+}

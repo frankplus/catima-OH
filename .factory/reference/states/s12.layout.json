@@ -1,0 +1,314 @@
+{
+ "display": {
+  "width": 1080,
+  "height": 2400
+ },
+ "tree": {
+  "type": "root",
+  "b": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "children": [
+   {
+    "type": "FrameLayout",
+    "id": "action_bar_root",
+    "b": [
+     0.0648,
+     0.0708,
+     0.9352,
+     0.9563
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "content",
+    "b": [
+     0.0648,
+     0.0708,
+     0.9352,
+     0.9563
+    ]
+   },
+   {
+    "type": "LinearLayoutCompat",
+    "id": "parentPanel",
+    "b": [
+     0.0648,
+     0.0708,
+     0.9352,
+     0.9563
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "topPanel",
+    "b": [
+     0.0648,
+     0.0708,
+     0.9352,
+     0.1433
+    ]
+   },
+   {
+    "type": "LinearLayout",
+    "id": "title_template",
+    "b": [
+     0.0648,
+     0.0708,
+     0.9352,
+     0.1258
+    ]
+   },
+   {
+    "type": "TextView",
+    "id": "alertTitle",
+    "text": "Language",
+    "b": [
+     0.1231,
+     0.0904,
+     0.3778,
+     0.1258
+    ],
+    "leaf": true
+   },
+   {
+    "type": "View",
+    "id": "titleDividerNoCustom",
+    "b": [
+     0.0648,
+     0.1258,
+     0.9352,
+     0.1433
+    ]
+   },
+   {
+    "type": "FrameLayout",
+    "id": "contentPanel",
+    "b": [
+     0.0648,
+     0.1433,
+     0.9352,
+     0.8729
+    ]
+   },
+   {
+    "type": "ListView",
+    "id": "select_dialog_listview",
+    "scroll": true,
+    "b": [
+     0.0648,
+     0.1433,
+     0.9352,
+     0.8729
+    ]
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "System",
+    "checked": true,
+    "b": [
+     0.0648,
+     0.1433,
+     0.9352,
+     0.1958
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "العربية",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.1958,
+     0.9352,
+     0.2483
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "беларуская",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.2483,
+     0.9352,
+     0.3008
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "български",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.3008,
+     0.9352,
+     0.3533
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "বাংলা",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.3533,
+     0.9352,
+     0.4058
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "বাংলা (ভারত)",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.4058,
+     0.9352,
+     0.4583
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "bosanski",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.4583,
+     0.9352,
+     0.5108
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "čeština",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.5108,
+     0.9352,
+     0.5633
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "dansk",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.5633,
+     0.9352,
+     0.6158
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Deutsch",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.6158,
+     0.9352,
+     0.6683
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "Ελληνικά (Ελλάδα)",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.6683,
+     0.9352,
+     0.7208
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "English",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.7208,
+     0.9352,
+     0.7733
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "esperanto",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.7733,
+     0.9352,
+     0.8258
+    ],
+    "leaf": true
+   },
+   {
+    "type": "CheckedTextView",
+    "id": "text1",
+    "text": "español",
+    "checked": false,
+    "b": [
+     0.0648,
+     0.8258,
+     0.9352,
+     0.8729
+    ],
+    "leaf": true
+   },
+   {
+    "type": "ScrollView",
+    "id": "buttonPanel",
+    "b": [
+     0.0648,
+     0.8729,
+     0.9352,
+     0.9563
+    ]
+   },
+   {
+    "type": "Button",
+    "id": "button2",
+    "text": "Cancel",
+    "click": true,
+    "b": [
+     0.7111,
+     0.8883,
+     0.8769,
+     0.9408
+    ]
+   }
+  ]
+ }
+}

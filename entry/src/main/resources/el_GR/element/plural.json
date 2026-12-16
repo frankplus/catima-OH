@@ -1,0 +1,108 @@
+{
+  "plural": [
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d επιλέγχθηκε"
+        },
+        {
+          "quantity": "other",
+          "value": "%d επιλέγχθηκαν"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s πόντος"
+        },
+        {
+          "quantity": "other",
+          "value": "%s πόντοι"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Διαγραφή %d κάρτας"
+        },
+        {
+          "quantity": "other",
+          "value": "Διαγραφή %d καρτών"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d κάρτα ( %2$d αρχειοθετήθηκε)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d κάρτες ( %2$d αρχειοθετήθηκαν)"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d κάρτα"
+        },
+        {
+          "quantity": "other",
+          "value": "%d κάρτες"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "Διαγραφή της κάρτας %d μόνιμα;"
+        },
+        {
+          "quantity": "other",
+          "value": "Διαγραφή των καρτρών %d μόνιμα;"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d συσκευή επιτρέπεται"
+        },
+        {
+          "quantity": "other",
+          "value": "%d συσκευές επιτρέπονται"
+        }
+      ]
+    },
+    {
+      "name": "settings_wear_sync_blocked_devices_summary_count",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d συσκευή αποκλεισμένη"
+        },
+        {
+          "quantity": "other",
+          "value": "%d συσκευές αποκλεισμένες"
+        }
+      ]
+    }
+  ]
+}

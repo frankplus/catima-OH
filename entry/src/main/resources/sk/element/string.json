@@ -1,0 +1,1112 @@
+{
+  "string": [
+    {
+      "name": "action_add",
+      "value": "Pridať"
+    },
+    {
+      "name": "noGiftCards",
+      "value": "Ak chcete pridať kartu, kliknite na tlačidlo + plus alebo ju importujte z ⋮ ponuky"
+    },
+    {
+      "name": "storeName",
+      "value": "Názov"
+    },
+    {
+      "name": "note",
+      "value": "Poznámka"
+    },
+    {
+      "name": "cardId",
+      "value": "ID karty"
+    },
+    {
+      "name": "cancel",
+      "value": "Zrušiť"
+    },
+    {
+      "name": "save",
+      "value": "Uložiť"
+    },
+    {
+      "name": "edit",
+      "value": "Upraviť"
+    },
+    {
+      "name": "delete",
+      "value": "Vymazať"
+    },
+    {
+      "name": "confirm",
+      "value": "Potvrdiť"
+    },
+    {
+      "name": "ok",
+      "value": "OK"
+    },
+    {
+      "name": "sendLabel",
+      "value": "Odoslať…"
+    },
+    {
+      "name": "editCardTitle",
+      "value": "Upraviť kartu"
+    },
+    {
+      "name": "addCardTitle",
+      "value": "Pridať kartu"
+    },
+    {
+      "name": "scanCardBarcode",
+      "value": "Skenovať čiarový kód"
+    },
+    {
+      "name": "cardShortcut",
+      "value": "Skratka karty"
+    },
+    {
+      "name": "noCardsMessage",
+      "value": "Najprv pridajte kartu"
+    },
+    {
+      "name": "noCardExistsError",
+      "value": "Nepodarilo sa nájsť túto kartu"
+    },
+    {
+      "name": "importExport",
+      "value": "Import/export"
+    },
+    {
+      "name": "exportName",
+      "value": "Export"
+    },
+    {
+      "name": "importExportHelp",
+      "value": "Zálohovanie vašich údajov umožňuje ich presun na iné zariadenie"
+    },
+    {
+      "name": "importSuccessfulTitle",
+      "value": "Úspešne importované"
+    },
+    {
+      "name": "importFailedTitle",
+      "value": "Import zlyhal"
+    },
+    {
+      "name": "importFailed",
+      "value": "Nemožno vykonať import"
+    },
+    {
+      "name": "exportSuccessfulTitle",
+      "value": "Úspešne exportované"
+    },
+    {
+      "name": "exportFailedTitle",
+      "value": "Export zlyhal"
+    },
+    {
+      "name": "exportFailed",
+      "value": "Nemožno vykonať export"
+    },
+    {
+      "name": "importing",
+      "value": "Importujem…"
+    },
+    {
+      "name": "exporting",
+      "value": "Exportujem…"
+    },
+    {
+      "name": "importOptionFilesystemTitle",
+      "value": "Import zo súborového systému"
+    },
+    {
+      "name": "importOptionFilesystemExplanation",
+      "value": "Vyberte uložený súbor"
+    },
+    {
+      "name": "importOptionFilesystemButton",
+      "value": "Zo súborového systému"
+    },
+    {
+      "name": "about",
+      "value": "O aplikácii"
+    },
+    {
+      "name": "app_license",
+      "value": "Slobodný softvér s copyleft licenciou GPLv3+"
+    },
+    {
+      "name": "about_title_fmt",
+      "value": "O %s"
+    },
+    {
+      "name": "debug_version_fmt",
+      "value": "Verzia: %s"
+    },
+    {
+      "name": "selectBarcodeTitle",
+      "value": "Vyberte čiarový kód"
+    },
+    {
+      "name": "thumbnailDescription",
+      "value": "Miniatúra"
+    },
+    {
+      "name": "settings",
+      "value": "Nastavenia"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness",
+      "value": "Zvýšiť jas obrazovky pri zobrazení čiarového kódu"
+    },
+    {
+      "name": "deleteTitle",
+      "value": "Odstrániť kartu"
+    },
+    {
+      "name": "deleteConfirmation",
+      "value": "Naozaj chcete túto kartu odstrániť?"
+    },
+    {
+      "name": "star",
+      "value": "Pridať k obľúbeným"
+    },
+    {
+      "name": "noBarcode",
+      "value": "Žiadny čiarový kód"
+    },
+    {
+      "name": "barcodeType",
+      "value": "Typ čiarových kódov"
+    },
+    {
+      "name": "noMatchingGiftCards",
+      "value": "Žiadne výsledky. Skúste zmeniť vyhľadávanie."
+    },
+    {
+      "name": "action_search",
+      "value": "Vyhľadávanie"
+    },
+    {
+      "name": "chooseImportType",
+      "value": "Importovať údaje z"
+    },
+    {
+      "name": "points",
+      "value": "Body"
+    },
+    {
+      "name": "currency",
+      "value": "Mena"
+    },
+    {
+      "name": "balance",
+      "value": "Zostatok"
+    },
+    {
+      "name": "errorReadingImage",
+      "value": "Obrázok sa nepodarilo prečítať"
+    },
+    {
+      "name": "noBarcodeFound",
+      "value": "Nenašiel sa žiadny čiarový kód"
+    },
+    {
+      "name": "moveBarcodeToTopOfScreen",
+      "value": "Presun čiarového kódu do hornej časti obrazovky"
+    },
+    {
+      "name": "chooseExpiryDate",
+      "value": "Zvoľte dátum skončenia platnosti"
+    },
+    {
+      "name": "never",
+      "value": "Nikdy"
+    },
+    {
+      "name": "addFromImage",
+      "value": "Vyberte obrázok z galérie"
+    },
+    {
+      "name": "addManually",
+      "value": "Zadajte čiarový kód ručne"
+    },
+    {
+      "name": "leaveWithoutSaveConfirmation",
+      "value": "Odísť bez uloženia?"
+    },
+    {
+      "name": "leaveWithoutSaveTitle",
+      "value": "Ukončiť"
+    },
+    {
+      "name": "moveDown",
+      "value": "Pohyb smerom nadol"
+    },
+    {
+      "name": "moveUp",
+      "value": "Pohyb smerom nahor"
+    },
+    {
+      "name": "failedOpeningFileManager",
+      "value": "Nepodarilo sa otvoriť správcu súborov"
+    },
+    {
+      "name": "deleteConfirmationGroup",
+      "value": "Vymazať skupinu?"
+    },
+    {
+      "name": "all",
+      "value": "Všetky"
+    },
+    {
+      "name": "noGroupCards",
+      "value": "Táto skupina je prázdna"
+    },
+    {
+      "name": "noGroups",
+      "value": "Kliknutím na tlačidlo + (plus) pridáte skupiny na kategorizáciu"
+    },
+    {
+      "name": "groups",
+      "value": "Skupiny"
+    },
+    {
+      "name": "enter_group_name",
+      "value": "Zadajte názov skupiny"
+    },
+    {
+      "name": "exportSuccessful",
+      "value": "Údaje exportované"
+    },
+    {
+      "name": "importSuccessful",
+      "value": "Údaje importované"
+    },
+    {
+      "name": "intent_import_card_from_url_share_text",
+      "value": "Zdieľam kartu"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card",
+      "value": "Nezamykať obrazovku"
+    },
+    {
+      "name": "settings_keep_screen_on",
+      "value": "Nevypínať obrazovku"
+    },
+    {
+      "name": "unstar",
+      "value": "Odstrániť z obľúbených"
+    },
+    {
+      "name": "settings_dark_theme",
+      "value": "Tmavá"
+    },
+    {
+      "name": "settings_light_theme",
+      "value": "Svetlá"
+    },
+    {
+      "name": "settings_system_theme",
+      "value": "Podľa nastavení systému"
+    },
+    {
+      "name": "settings_theme",
+      "value": "Téma"
+    },
+    {
+      "name": "starImage",
+      "value": "Obľúbená hviezda"
+    },
+    {
+      "name": "exportOptionExplanation",
+      "value": "Údaje budú uložené na vami zvolené miesto"
+    },
+    {
+      "name": "failedParsingImportUriError",
+      "value": "Nepodarilo sa analyzovať import URI"
+    },
+    {
+      "name": "share",
+      "value": "Zdieľať"
+    },
+    {
+      "name": "barcodeImageDescriptionWithType",
+      "value": "Obrázok čiarového kódu %s"
+    },
+    {
+      "name": "groupsList",
+      "value": "Skupiny: %s"
+    },
+    {
+      "name": "group_edit",
+      "value": "Upraviť skupinu"
+    },
+    {
+      "name": "group_name_already_in_use",
+      "value": "Tento názov skupiny sa už používa"
+    },
+    {
+      "name": "group_name_is_empty",
+      "value": "Názov skupiny nesmie byť prázdny"
+    },
+    {
+      "name": "group_updated",
+      "value": "Skupina bola aktualizovaná"
+    },
+    {
+      "name": "editGroup",
+      "value": "Úprava skupiny: %s"
+    },
+    {
+      "name": "expiryStateSentence",
+      "value": "Platí do: %s"
+    },
+    {
+      "name": "expiryStateSentenceExpired",
+      "value": "Platnosť vypršala: %s"
+    },
+    {
+      "name": "balanceSentence",
+      "value": "Zostatok: %s"
+    },
+    {
+      "name": "importCatima",
+      "value": "Import z aplikácie Catima"
+    },
+    {
+      "name": "app_libraries",
+      "value": "Knižnice tretích strán: %s"
+    },
+    {
+      "name": "app_resources",
+      "value": "Zdroje tretích strán: %s"
+    },
+    {
+      "name": "importCatimaMessage",
+      "value": "Vyberte svoj export z aplikácie Catima, ktorý chcete importovať. \nVytvorte ho z ponuky Import/export inej aplikácie Catima tak, že stlačíte tlačidlo Exportovať."
+    },
+    {
+      "name": "accept",
+      "value": "Prijať"
+    },
+    {
+      "name": "importLoyaltyCardKeychain",
+      "value": "Import z aplikácie Loyalty Card Keychain"
+    },
+    {
+      "name": "importFidme",
+      "value": "Import z aplikácie FidMe"
+    },
+    {
+      "name": "turn_flashlight_on",
+      "value": "Zapnúť svetlo"
+    },
+    {
+      "name": "sort_by_name",
+      "value": "Názov"
+    },
+    {
+      "name": "sort_by_most_recently_used",
+      "value": "Naposledy použité"
+    },
+    {
+      "name": "reverse",
+      "value": "…v obrátenom poradí"
+    },
+    {
+      "name": "on_github",
+      "value": "na GitHube"
+    },
+    {
+      "name": "sort_by_expiry",
+      "value": "Koniec platnosti"
+    },
+    {
+      "name": "sort_by",
+      "value": "Zoradiť podľa"
+    },
+    {
+      "name": "version_history",
+      "value": "História verzií"
+    },
+    {
+      "name": "source_repository",
+      "value": "Repozitár zdrojového kódu"
+    },
+    {
+      "name": "on_google_play",
+      "value": "na Google Play"
+    },
+    {
+      "name": "report_error",
+      "value": "Nahlásiť chybu"
+    },
+    {
+      "name": "translate_platform",
+      "value": "na Weblate"
+    },
+    {
+      "name": "showMoreInfo",
+      "value": "Zobraziť podrobnosti"
+    },
+    {
+      "name": "yes",
+      "value": "Áno"
+    },
+    {
+      "name": "selectColor",
+      "value": "Vybrať farbu"
+    },
+    {
+      "name": "setIcon",
+      "value": "Nastavenie miniatúry"
+    },
+    {
+      "name": "sort",
+      "value": "Zoradiť"
+    },
+    {
+      "name": "help_translate_this_app",
+      "value": "Pomôžte preložiť túto aplikáciu"
+    },
+    {
+      "name": "license",
+      "value": "Licencia"
+    },
+    {
+      "name": "credits",
+      "value": "Poďakovanie"
+    },
+    {
+      "name": "card",
+      "value": "Karta"
+    },
+    {
+      "name": "rate_this_app",
+      "value": "Ohodnoťte túto aplikáciu"
+    },
+    {
+      "name": "exportPassword",
+      "value": "Nastavte heslo na ochranu exportu (voliteľné)"
+    },
+    {
+      "name": "exportPasswordHint",
+      "value": "Zadajte heslo"
+    },
+    {
+      "name": "failedGeneratingShareURL",
+      "value": "Nepodarilo sa vygenerovať zdieľateľnú adresu URL"
+    },
+    {
+      "name": "turn_flashlight_off",
+      "value": "Vypnúť svetlo"
+    },
+    {
+      "name": "settings_locale",
+      "value": "Jazyk"
+    },
+    {
+      "name": "settings_system_locale",
+      "value": "Systém"
+    },
+    {
+      "name": "app_copyright_old",
+      "value": "Na základe Loyalty Card Keychain\n\ncopyright © 2016–2020 Branden Archer"
+    },
+    {
+      "name": "expiryDate",
+      "value": "Platnosť"
+    },
+    {
+      "name": "editBarcode",
+      "value": "Upraviť čiarový kód"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "Zásady ochrany osobných údajov"
+    },
+    {
+      "name": "importVoucherVault",
+      "value": "Import z Voucher Vault"
+    },
+    {
+      "name": "barcodeId",
+      "value": "Hodnota čiarového kódu"
+    },
+    {
+      "name": "sameAsCardId",
+      "value": "Rovnaké ako ID"
+    },
+    {
+      "name": "setBarcodeId",
+      "value": "Nastavenie hodnoty čiarového kódu"
+    },
+    {
+      "name": "unsupportedBarcodeType",
+      "value": "Tento typ čiarového kódu zatiaľ nie je možné zobraziť. Možno bude podporovaný v novšej verzii aplikácie."
+    },
+    {
+      "name": "wrongValueForBarcodeType",
+      "value": "Hodnota nie je platná pre vybraný typ čiarového kódu"
+    },
+    {
+      "name": "frontImageDescription",
+      "value": "Obrázok prednej strany"
+    },
+    {
+      "name": "backImageDescription",
+      "value": "Obrázok zadnej strany"
+    },
+    {
+      "name": "photos",
+      "value": "Fotky"
+    },
+    {
+      "name": "setFrontImage",
+      "value": "Nastaviť obrázok prednej strany"
+    },
+    {
+      "name": "setBackImage",
+      "value": "Nastaviť obrázok zadnej strany"
+    },
+    {
+      "name": "removeImage",
+      "value": "Odstrániť obrázok"
+    },
+    {
+      "name": "takePhoto",
+      "value": "Urobiť fotku"
+    },
+    {
+      "name": "updateBarcodeQuestionTitle",
+      "value": "Aktualizovať hodnotu čiarového kódu?"
+    },
+    {
+      "name": "updateBarcodeQuestionText",
+      "value": "Zmenili ste ID. Chcete aktualizovať aj čiarový kód, aby používal rovnakú hodnotu?"
+    },
+    {
+      "name": "no",
+      "value": "Nie"
+    },
+    {
+      "name": "passwordRequired",
+      "value": "Zadajte heslo"
+    },
+    {
+      "name": "noGiftCardsGroup",
+      "value": "Zatiaľ nemáte žiadne vernostné karty. Keď nejaké pridáte, môžete ich priradiť ku skupine tu"
+    },
+    {
+      "name": "noCameraPermissionDirectToSystemSetting",
+      "value": "Na skenovanie čiarových kódov potrebuje Catima prístup k fotoaparátu. Ťuknite sem a zmeňte nastavenia oprávnení."
+    },
+    {
+      "name": "importCards",
+      "value": "Importovať karty"
+    },
+    {
+      "name": "app_loyalty_card_keychain",
+      "value": "Kľúčenka vernostných kariet"
+    },
+    {
+      "name": "settings_oled_dark",
+      "value": "Čisto čierne pozadie pre tmavú tému"
+    },
+    {
+      "name": "failedToRetrieveImageFile",
+      "value": "Nepodarilo sa získať súbor obrázku"
+    },
+    {
+      "name": "updateBalance",
+      "value": "Aktualizovať zostatok"
+    },
+    {
+      "name": "and_data_usage",
+      "value": "a využitie dát"
+    },
+    {
+      "name": "options",
+      "value": "Možnosti"
+    },
+    {
+      "name": "starred",
+      "value": "S hviezdičkou"
+    },
+    {
+      "name": "duplicateCard",
+      "value": "Duplikovať"
+    },
+    {
+      "name": "archive",
+      "value": "Archivovať"
+    },
+    {
+      "name": "unarchive",
+      "value": "Vrátiť z archívu"
+    },
+    {
+      "name": "archived",
+      "value": "Karta archivovaná"
+    },
+    {
+      "name": "unarchived",
+      "value": "Karta vrátená z archívu"
+    },
+    {
+      "name": "previousCard",
+      "value": "Predošlá"
+    },
+    {
+      "name": "nextCard",
+      "value": "Nasledujúca"
+    },
+    {
+      "name": "updateBalanceTitle",
+      "value": "Koľko ste minuli alebo prjali?"
+    },
+    {
+      "name": "updateBalanceHint",
+      "value": "Zadajte čiastku"
+    },
+    {
+      "name": "failedToOpenUrl",
+      "value": "Najprv nainštalujte webový prehliadač"
+    },
+    {
+      "name": "welcome",
+      "value": "Vitajte v Catima"
+    },
+    {
+      "name": "validFromDate",
+      "value": "Platnosť od"
+    },
+    {
+      "name": "anyDate",
+      "value": "Akýkoľvek dátum"
+    },
+    {
+      "name": "chooseValidFromDate",
+      "value": "Zvoliť dátum platné od"
+    },
+    {
+      "name": "validFromSentence",
+      "value": "Platnosť od: %s"
+    },
+    {
+      "name": "cameraPermissionRequired",
+      "value": "Pre túto akciu je potrebné oprávnenie na prístup k fotoaparátu…"
+    },
+    {
+      "name": "importLoyaltyCardKeychainMessage",
+      "value": "Vyberte svoj export z aplikácie Loyalty Card Keychain, ktorý chcete importovať. \nVytvorte ho z ponuky Import/Export v aplikácii Loyalty Card Keychain tak, že tam stlačíte tlačidlo Exportovať."
+    },
+    {
+      "name": "importVoucherVaultMessage",
+      "value": "Vyberte svoj export z aplikácie Voucher Vault pre import.\nNajprv ho vytvorte stlačením tlačidla Export v aplikácii Voucher Vault."
+    },
+    {
+      "name": "shortcutSelectCard",
+      "value": "Vybrať kartu"
+    },
+    {
+      "name": "include_if_asking_support",
+      "value": "Ak chcete požiadať o podporu, uveďte nasledujúce informácie:"
+    },
+    {
+      "name": "cameraPermissionDeniedTitle",
+      "value": "Nepodarilo sa získať prístup k fotoaparátu"
+    },
+    {
+      "name": "storageReadPermissionRequired",
+      "value": "Pre túto akciu je potrebné oprávnenie na čítanie úložiska…"
+    },
+    {
+      "name": "importFidmeMessage",
+      "value": "Vyberte svoj export zo služby FidMe pre import a potom vyberte typy čiarových kódov ručne.\nVytvorte ho z profilu FidMe tak, že vyberiete položku Ochrana údajov a potom stlačíte tlačidlo Extrahovať moje údaje."
+    },
+    {
+      "name": "currentBalanceSentence",
+      "value": "Aktuálny zostatok: %s"
+    },
+    {
+      "name": "intent_import_card_from_url_share_multiple_text",
+      "value": "Chcem sa s vami zdielať karty"
+    },
+    {
+      "name": "app_contributors",
+      "value": "Podporili: %s"
+    },
+    {
+      "name": "newBalanceSentence",
+      "value": "Nový zostatok: %s"
+    },
+    {
+      "name": "failedLaunchingPhotoPicker",
+      "value": "Nepodarilo sa nájsť podporovanú aplikáciu pre výber obrázkov"
+    },
+    {
+      "name": "show_note",
+      "value": "Zobraziť poznámku"
+    },
+    {
+      "name": "icon_header_click_text",
+      "value": "Dlhým stlačením upravíte miniatúru"
+    },
+    {
+      "name": "settings_category_title_general",
+      "value": "Všeobecné"
+    },
+    {
+      "name": "settings_category_title_privacy",
+      "value": "Súkromie"
+    },
+    {
+      "name": "settings_keep_screen_on_summary",
+      "value": "Ponechať obrazovku aktívnu počas prezerania karty"
+    },
+    {
+      "name": "settings_display_barcode_max_brightness_summary",
+      "value": "Pre zaistenie čitateľnosti pre niektoré skenery"
+    },
+    {
+      "name": "settings_allow_content_provider_read_summary",
+      "value": "Aplikácie budú musieť stále žiadať o povolenie, aby im bol udelený prístup"
+    },
+    {
+      "name": "setBarcodeHeight",
+      "value": "Nastavenie výšky čiarového kódu"
+    },
+    {
+      "name": "show_balance",
+      "value": "Ukážte zostatok"
+    },
+    {
+      "name": "show_name_below_image_thumbnail",
+      "value": "Zobraziť názov pod miniatúrou obrázka"
+    },
+    {
+      "name": "show_validity",
+      "value": "Zobraziť platnosť"
+    },
+    {
+      "name": "permissionReadCardsLabel",
+      "value": "Čítanie kariet Catima"
+    },
+    {
+      "name": "permissionReadCardsDescription",
+      "value": "čítať svoje Catima karty a všetky jeho podrobnosti, vrátane poznámky a obrázkov"
+    },
+    {
+      "name": "switchToBackImage",
+      "value": "Prepnutie na zadný obrázok"
+    },
+    {
+      "name": "height",
+      "value": "Výška"
+    },
+    {
+      "name": "switchToFrontImage",
+      "value": "Prepnutie na predný obrázok"
+    },
+    {
+      "name": "settings_disable_lockscreen_while_viewing_card_summary",
+      "value": "Zakázanie zamknutia obrazovky počas prezerania karty"
+    },
+    {
+      "name": "settings_allow_content_provider_read_title",
+      "value": "Povolenie prístupu k mojim údajom iným aplikáciám"
+    },
+    {
+      "name": "settings_oled_dark_summary",
+      "value": "Znižuje spotrebu batérie na obrazovkách typu OLED"
+    },
+    {
+      "name": "switchToBarcode",
+      "value": "Prepnutie na čiarový kód"
+    },
+    {
+      "name": "settings_category_title_cards",
+      "value": "Zobrazenie karty"
+    },
+    {
+      "name": "donate",
+      "value": "Darujte"
+    },
+    {
+      "name": "card_id_must_not_be_empty",
+      "value": "ID karty nesmie byť prázdne"
+    },
+    {
+      "name": "balanceParsingFailed",
+      "value": "Neplatný zostatok"
+    },
+    {
+      "name": "add_a_card_in_a_different_way",
+      "value": "Pridať kartu iným spôsobom"
+    },
+    {
+      "name": "view_online",
+      "value": "Zobraziť online"
+    },
+    {
+      "name": "manually_enter_barcode_instructions",
+      "value": "Zadajte číslo ID alebo text na karte a stlačte čiarový kód, ktorý vyzerá ako ten na vašej karte."
+    },
+    {
+      "name": "action_more_options",
+      "value": "Viac možností"
+    },
+    {
+      "name": "enter_card_id",
+      "value": "Zadajte číslo ID alebo text na karte"
+    },
+    {
+      "name": "action_display_options",
+      "value": "Možnosti zobrazenia"
+    },
+    {
+      "name": "addWithoutBarcode",
+      "value": "Pridať kartu bez čiarového kódu"
+    },
+    {
+      "name": "app_copyright_short",
+      "value": "Copyright © Sylvia van Os a prispievatelia"
+    },
+    {
+      "name": "field_must_not_be_empty",
+      "value": "Pole nesmie byť prázdne"
+    },
+    {
+      "name": "app_copyright_fmt",
+      "value": "Copyright © 2019–%d Sylvia van Os a prispievatelia"
+    },
+    {
+      "name": "show_archived_cards",
+      "value": "Zobraziť archivované karty"
+    },
+    {
+      "name": "app_name",
+      "value": "Catima"
+    },
+    {
+      "name": "continue_",
+      "value": "Pokračovať"
+    },
+    {
+      "name": "spend",
+      "value": "Utratené"
+    },
+    {
+      "name": "receive",
+      "value": "Prijaté"
+    },
+    {
+      "name": "amountParsingFailed",
+      "value": "Neplatná hodnota"
+    },
+    {
+      "name": "add_manually_warning_title",
+      "value": "Skenovanie je odporúčané"
+    },
+    {
+      "name": "add_manually_warning_message",
+      "value": "Pri niektorých kartách sa hodnota čiarového kódu líši od čísla uvedeného na karte. Z tohto dôvodu nemusí manuálne zadanie čiarového kódu vždy fungovať. Odporúčame naskenovať čiarový kód pomocou fotoaparátu. Chcete napriek tomu pokračovať?"
+    },
+    {
+      "name": "addFromPdfFile",
+      "value": "Vyberte súbor PDF"
+    },
+    {
+      "name": "errorReadingFile",
+      "value": "Súbor sa nepodarilo prečítať"
+    },
+    {
+      "name": "failedLaunchingFileManager",
+      "value": "Nepodarilo sa nájsť podporovaného správcu súborov"
+    },
+    {
+      "name": "multipleBarcodesFoundPleaseChooseOne",
+      "value": "Ktorý z nájdených čiarových kódov chcete použiť?"
+    },
+    {
+      "name": "pageWithNumber",
+      "value": "Stránka %d"
+    },
+    {
+      "name": "noCameraFoundGuideText",
+      "value": "Zdá sa, že Vaše zariadenie nemá fotoaparát. Ak ho má, skúste zariadenie reštartovať. V opačnom prípade, použite tlačidlo Viac možností na pridanie čiarového kódu iným spôsobom."
+    },
+    {
+      "name": "importCancelled",
+      "value": "Import zrušený"
+    },
+    {
+      "name": "exportCancelled",
+      "value": "Export zrušený"
+    },
+    {
+      "name": "useFrontImage",
+      "value": "Použiť obrázok prednej strany"
+    },
+    {
+      "name": "useBackImage",
+      "value": "Použiť obrázok zadnej strany"
+    },
+    {
+      "name": "generic_error_please_retry",
+      "value": "Niečo sa pokazilo"
+    },
+    {
+      "name": "settings_category_title_cards_overview",
+      "value": "Prehľad kariet"
+    },
+    {
+      "name": "width",
+      "value": "Šírka"
+    },
+    {
+      "name": "setBarcodeWidth",
+      "value": "Nastaviť šírku čiarového kódu"
+    },
+    {
+      "name": "unsupportedFile",
+      "value": "Tento súbor nie je podporovaný"
+    },
+    {
+      "name": "sort_by_valid_from",
+      "value": "Platné od"
+    },
+    {
+      "name": "settings_column_count_portrait",
+      "value": "Stĺpce v režime na výšku"
+    },
+    {
+      "name": "settings_column_count_landscape",
+      "value": "Stĺpce v režime na šírku"
+    },
+    {
+      "name": "settings_automatic_column_count",
+      "value": "Automatické"
+    },
+    {
+      "name": "settings_column_count_1",
+      "value": "1"
+    },
+    {
+      "name": "settings_column_count_2",
+      "value": "2"
+    },
+    {
+      "name": "settings_column_count_3",
+      "value": "3"
+    },
+    {
+      "name": "settings_column_count_4",
+      "value": "4"
+    },
+    {
+      "name": "settings_column_count_5",
+      "value": "5"
+    },
+    {
+      "name": "settings_column_count_6",
+      "value": "6"
+    },
+    {
+      "name": "settings_column_count_7",
+      "value": "7"
+    },
+    {
+      "name": "addFromPkpass",
+      "value": "Vyberte súbor Passbook (.pkpass / .pkpasses)"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation",
+      "value": "Zmena kariet pomocou tlačidiel hlasitosti"
+    },
+    {
+      "name": "settings_use_volume_keys_navigation_summary",
+      "value": "Pre posúvanie medzi kartami používať tlačidlá hlasitosti"
+    },
+    {
+      "name": "card_list_widget_name",
+      "value": "Zoznam kariet"
+    },
+    {
+      "name": "card_list_widget_empty",
+      "value": "Po pridaní vernostných kariet do Catima sa zobrazia tu. Ak máte karty, uistite sa, že nie sú všetky archivované."
+    },
+    {
+      "name": "cardWithNumber",
+      "value": "Karta %d"
+    },
+    {
+      "name": "cardWithNumberAndLocale",
+      "value": "Karta %d (%s)"
+    },
+    {
+      "name": "pleaseDoNotRotateTheDevice",
+      "value": "Neotáčajte zariadenie, inak akciu prerušíte"
+    },
+    {
+      "name": "acra_catima_has_crashed",
+      "value": "Ospravedlňujeme sa, aplikácia %s spadla. Pomôžte nám tento problém opraviť zaslaním hlásenia o chybe."
+    },
+    {
+      "name": "acra_explain_crash",
+      "value": "Ak je to možné, uveďte viac podrobností o tom, čo ste práve robili:"
+    },
+    {
+      "name": "acra_crash_email_subject",
+      "value": "Hlásenie o páde aplikácie %s"
+    },
+    {
+      "name": "pref_enable_acra",
+      "value": "Poskytovať možnosť zasielať hlásenia o chybách"
+    },
+    {
+      "name": "pref_enable_acra_summary",
+      "value": "Keď túto možnosť zapnete, pri páde aplikácie vás požiadame o zaslanie hlásenia o chybe. Tie sa nikdy nezasielajú automaticky."
+    },
+    {
+      "name": "copy_value",
+      "value": "Kopírovať hodnotu"
+    },
+    {
+      "name": "copied_to_clipboard",
+      "value": "Skopírované do schránky"
+    },
+    {
+      "name": "nothing_to_copy",
+      "value": "Nenašla sa žiadna hodnota"
+    },
+    {
+      "name": "barcodeEncoding",
+      "value": "Kódovanie čiarového kódu"
+    },
+    {
+      "name": "back",
+      "value": "Späť"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card",
+      "value": "Pozastaviť NFC"
+    },
+    {
+      "name": "settings_disable_nfc_while_viewing_card_summary",
+      "value": "Pozastaví NFC pre zabránenie spustenia NFC platieb pri zobrazovaní karty"
+    },
+    {
+      "name": "nfc_blocked_while_viewing_card",
+      "value": "NFC je pozastavené"
+    },
+    {
+      "name": "change_settings",
+      "value": "Zmenit nastavenie"
+    }
+  ]
+}

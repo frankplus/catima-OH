@@ -1,0 +1,82 @@
+{
+  "plural": [
+    {
+      "name": "deleteCardsTitle",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "حذف %d کارت"
+        },
+        {
+          "quantity": "other",
+          "value": "حذف %d کارت(ها)"
+        }
+      ]
+    },
+    {
+      "name": "deleteCardsConfirmation",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "این %d کارت برای همیشه حذف شود؟"
+        },
+        {
+          "quantity": "other",
+          "value": "این %d کارت برای همیشه حذف شوند؟"
+        }
+      ]
+    },
+    {
+      "name": "selectedCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d انتخاب شد"
+        },
+        {
+          "quantity": "other",
+          "value": "%d انتخاب شد"
+        }
+      ]
+    },
+    {
+      "name": "balancePoints",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%s نقطه"
+        },
+        {
+          "quantity": "other",
+          "value": "%s نقطه"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCount",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%d کارت"
+        },
+        {
+          "quantity": "other",
+          "value": "%d کارت"
+        }
+      ]
+    },
+    {
+      "name": "groupCardCountWithArchived",
+      "value": [
+        {
+          "quantity": "one",
+          "value": "%1$d کارت (%2$d بایگانی شده)"
+        },
+        {
+          "quantity": "other",
+          "value": "%1$d کارت‌ (%2$d بایگانی شده‌)"
+        }
+      ]
+    }
+  ]
+}
