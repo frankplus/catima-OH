@@ -25,11 +25,11 @@ function formatting(ctx: common.Context): PassFormatting {
 
 /** The cards in the pass file at this URI (a file the app was opened with or the user picked). */
 export async function loadPassResults(ui: UIContext, uri: string): Promise<PassResult[]> {
-  const file = fileIo.openSync(uri, fileIo.OpenMode.READ_ONLY);
+  const file: fileIo.File = await fileIo.open(uri, fileIo.OpenMode.READ_ONLY);
   try {
     return await parsePassFile(readAllFd(file.fd), formatting(hostContext(ui)));
   } finally {
-    fileIo.closeSync(file);
+    await fileIo.close(file);
   }
 }
 
