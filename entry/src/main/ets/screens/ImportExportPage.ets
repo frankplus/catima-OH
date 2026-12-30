@@ -75,18 +75,19 @@ export struct ImportExportPage {
       return;
     }
     this.busy = true;
-    let file: fileIo.File | null = null;
     try {
-      file = fileIo.openSync(uris[0], fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
-      await exportTo(this.ctx(), file.fd, password);
+      const file: fileIo.File = await fileIo.open(uris[0],
+        fileIo.OpenMode.READ_WRITE | fileIo.OpenMode.CREATE | fileIo.OpenMode.TRUNC);
+      try {
+        await exportTo(this.ctx(), file.fd, password);
+      } finally {
+        await fileIo.close(file);
+      }
       this.showResult('exportSuccessfulTitle', 'exportSuccessful', '');
     } catch (e) {
       hilog.error(0x0001, 'ImportExport', 'export: %{public}s', errText(e));
       this.showResult('exportFailedTitle', 'exportFailed', errText(e));
     } finally {
-      if (file !== null) {
-        fileIo.closeSync(file);
-      }
       this.busy = false;
     }
   }

@@ -46,11 +46,11 @@ async function decodeSource(source: image.ImageSource, maxSize: number): Promise
 
 /** Decodes an image file (a picker's media URI, or a path in the sandbox) downscaled to maxSize. */
 export async function decodeImageUri(uri: string, maxSize: number): Promise<image.PixelMap> {
-  const file = fs.openSync(uri, fs.OpenMode.READ_ONLY);
+  const file: fs.File = await fs.open(uri, fs.OpenMode.READ_ONLY);
   try {
     return await decodeSource(image.createImageSource(file.fd), maxSize);
   } finally {
-    fs.closeSync(file);
+    await fs.close(file);
   }
 }
 
